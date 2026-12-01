@@ -621,7 +621,7 @@
     if (r.duct) {
       lines.push('덕트 Ad = min(Sd×' + f2(i.ductRatio) + ', S_N×0.5) = min(' + f2(i.sd * i.ductRatio) + ', ' + f2(r.opening.mouthArea * 0.5) + ') = ' + f2(r.duct.targetArea) + ' cm² → 덕트 높이 hd = ' + r.duct.h + ' mm');
       lines.push('DDBH 외형 용적 최적 = Sd × 2/3 × ∛(t/15) = ' + f1(r.volumeRange[1]) + ' L (최소 ×0.85 = ' + f1(r.volumeRange[0]) + ', 최대 ×1.15 = ' + f1(r.volumeRange[2]) + ')');
-      lines.push('  ※ 원문 식은 "[板厚/3]"로 적혀 있지만 원문 예제(17.5L)는 /15 로만 맞아 /15 를 씁니다. 원문 기준은 외형(外身) 용적입니다.');
+      lines.push('  ※ 원문 식은 "[판 두께/3]"으로 적혀 있지만 원문 예제(17.5L)는 /15 로만 맞아 /15 를 씁니다. 원문 기준은 외형 용적입니다.');
     }
     return '<pre>' + esc(lines.join('\n')) + '</pre>' +
       '<p>좌표: 내부 앞·위 모서리가 원점, x = 앞→뒤, y = 위→아래. 홀수 칸은 뒤로, 짝수 칸은 앞으로 흐릅니다. 칸 1~k 는 공기실 뒷벽(x = dc+t)에서 시작하고, 칸 k 아래 칸막이가 공기실 바닥을 겸합니다. ' +

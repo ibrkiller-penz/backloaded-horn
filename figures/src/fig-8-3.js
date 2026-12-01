@@ -8,7 +8,7 @@ const fig = new Fig('8-3', '그림 8-3. 두 가지 K', 470);
 const x0 = 70, x1 = 650, sx = (x1 - x0) / Ltot, yc = 196, sy = 6.2;
 const X = cm => x0 + cm * sx;
 
-fig.text(x0 - 50, 26, `위: spc 「ビックリ係数」 K칸 — 칸이 바뀔 때마다 면적 ×K칸 (보통 1.3~1.5)`, { size: 't-m', bold: true, cls: 'c-accent' });
+fig.text(x0 - 50, 26, `위: spc 칸 배율 계수 K칸 — 칸이 바뀔 때마다 면적 ×K칸 (보통 1.3~1.5)`, { size: 't-m', bold: true, cls: 'c-accent' });
 
 // 칸 계단 (각 칸 면적 일정) + 매끈한 지수 곡선
 const up = [], dn = [];
