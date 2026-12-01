@@ -71,5 +71,5 @@ f.text(tox + (r.Di + 2 * t) * ts + 10, toy + 20, '확대한 곳', { cls: 'c-mute
 f.text(tox + (r.Di + 2 * t) * ts + 10, toy + 36, '(왼쪽 = 앞)', { cls: 'c-mute' });
 
 f.text(ix, 30, '꺾임 하나를 크게 — 위 칸에서 아래 칸으로 넘어가는 중심선', { size: 't-m', bold: true });
-f.tag('설계 프로그램 기본값(Alpair5 v2, BH) 치수로 그림', ix, 50);
+f.tag('설계 프로그램 기본값(Alpair5 v2, 백로디드 혼) 치수로 그림', ix, 50);
 f.save();

@@ -1,10 +1,10 @@
-// 그림 2-1. 부품 이름표가 붙은 BH 단면 — 설계 프로그램 기본값(Alpair5 v2, BH, 12mm)을 축척 그대로
+// 그림 2-1. 부품 이름표가 붙은 백로디드 혼 단면 — 설계 프로그램 기본값(Alpair5 v2, 백로디드 혼, 12mm)을 축척 그대로
 'use strict';
 const { Fig, loadEngine, drawSection } = require('./_team2-lib');
 const E = loadEngine();
 const r = E.computeDesign({ unitId: 'alpair5v2', type: 'BH', t: 12 });
 const t = r.input.t, s = 1.05, ox = 175, oy = 46;
-const f = new Fig('2-1', '그림 2-1. 부품 이름표가 붙은 BH 단면', 528);
+const f = new Fig('2-1', '그림 2-1. 부품 이름표가 붙은 백로디드 혼 단면', 528);
 const { X, Y } = drawSection(f, r, { s, ox, oy });
 const R = X(r.Di + t), L = X(-t), B = Y(r.Hi + t), T = Y(-t);
 
@@ -62,5 +62,5 @@ f.text(L, B + 32, '← 앞 (배플)', { cls: 'c-mute' });
 f.text(R, B + 32, '뒤 →', { cls: 'c-mute', anchor: 'end' });
 f.text(L, B + 56, `중심선(주황 점선) — 혼 길이 L = 중심선 선분의 합 ≈ ${(Math.round(r.L / 10) / 100).toFixed(2)}m`, { size: 't-m' });
 f.text(L, B + 76, `외형 ${r.outer.W} × ${r.outer.H} × ${r.outer.D}mm (폭 × 높이 × 깊이) · 판 ${t}mm · 회색 채움 = 판재 단면`, { cls: 'c-mute' });
-f.tag('설계 프로그램 기본값(Alpair5 v2, BH)을 축척 그대로 그림', L, B + 96);
+f.tag('설계 프로그램 기본값(Alpair5 v2, 백로디드 혼)을 축척 그대로 그림', L, B + 96);
 f.save();

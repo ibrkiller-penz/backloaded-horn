@@ -55,7 +55,7 @@ const uy = top + 44;
   f.arrowPath([[x + 20, uy], [x + 30, top + 90], [x + 40, top + 140], [x + 30, top + BH - 26], [x - 24, top + BH - 26]], 'c-rear', { w: 2 });
   name(x + BW / 2, '④ TQWP', '넓어지는 관, 유닛 옆면');
 }
-// ⑤ BH (공기실 + 스로트 + 넓어지는 접힌 혼)
+// ⑤ 백로디드 혼 (공기실 + 스로트 + 넓어지는 접힌 혼)
 {
   const x = xs[4], y = top, cw = x + T + 30;
   box(x, { frontGap: [y + 106, y + BH - T] }); unit(x + T, y + 54);
@@ -65,7 +65,7 @@ const uy = top + 44;
   B(cw + T + 16, y + 54, x + BW - T - cw - T - 16, T); // P2
   B(x + T, y + 100, BW - 2 * T - 18, T); // P3 = 공기실 바닥
   f.arrowPath([[cw, y + 14], [x + BW - T - 7, y + 14], [x + BW - T - 7, y + 41], [cw + T + 8, y + 41], [cw + T + 8, y + 80], [x + BW - T - 9, y + 80], [x + BW - T - 9, y + 140], [x - 24, y + 140]], 'c-rear', { w: 2 });
-  name(x + BW / 2, '⑤ BH', '공기실 + 넓어지는 관');
+  name(x + BW / 2, '⑤ 백로디드 혼', '공기실 + 넓어지는 관');
 }
 f.text(10, 26, '주황 화살표 = 뒷소리가 가는 길 (유닛은 모두 왼쪽 배플에)', { size: 't-m' });
 f.tag('개념도(실측 아님) · 왼쪽 = 앞', 710, 26, 'end');

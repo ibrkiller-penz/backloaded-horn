@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 528" class="fig" role="img" aria-labelledby="t-2-1">
-<title id="t-2-1">그림 2-1. 부품 이름표가 붙은 BH 단면</title>
+<title id="t-2-1">그림 2-1. 부품 이름표가 붙은 백로디드 혼 단면</title>
 <rect x="187.6" y="58.6" width="90.3" height="101.85" class="c-chamber stroke-none"/>
 <rect x="290.5" y="58.6" width="197.4" height="17.85" class="c-rear stroke-none" fill-opacity="0.14"/>
 <rect x="290.5" y="76.45" width="197.4" height="12.6" class="c-rear stroke-none" fill-opacity="0.14"/>
@@ -81,5 +81,5 @@
 <text x="500.5" y="451.8" class="c-mute t-s stroke-none" text-anchor="end">뒤 →</text>
 <text x="175" y="475.8" class="c-ink t-m stroke-none">중심선(주황 점선) — 혼 길이 L = 중심선 선분의 합 ≈ 1.51m</text>
 <text x="175" y="495.8" class="c-mute t-s stroke-none">외형 160 × 356 × 310mm (폭 × 높이 × 깊이) · 판 12mm · 회색 채움 = 판재 단면</text>
-<text x="175" y="515.8" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH)을 축척 그대로 그림</text>
+<text x="175" y="515.8" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, 백로디드 혼)을 축척 그대로 그림</text>
 </svg>

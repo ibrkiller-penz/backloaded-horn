@@ -1,4 +1,4 @@
-// 그림 A-1. 설계 결과 측면 단면도 — 설계 프로그램 기본값(Alpair5 v2, BH, 12mm) 전체 치수
+// 그림 A-1. 설계 결과 측면 단면도 — 설계 프로그램 기본값(Alpair5 v2, 백로디드 혼, 12mm) 전체 치수
 // 부품 번호는 설계 프로그램 재단표(engine cutList) 순서를 따름.
 'use strict';
 const { Fig, loadEngine, drawSection } = require('./_team2-lib');
@@ -75,5 +75,5 @@ f.lines(L, sbY + 24, [
   '배선은 스로트로 공기실에 들어감 — 공기실 뒷벽에 구멍 없음 · 원 숫자 = 재단표 부품 번호'
 ], { lh: 17 });
 f.text(10, 20, `외형 ${r.outer.W} × ${r.outer.H} × ${r.outer.D}mm · 판 ${t}mm`, { size: 't-m', bold: true });
-f.tag('설계 프로그램 기본값(Alpair5 v2, BH) 출력으로 그림', 710, 20, 'end');
+f.tag('설계 프로그램 기본값(Alpair5 v2, 백로디드 혼) 출력으로 그림', 710, 20, 'end');
 f.save();

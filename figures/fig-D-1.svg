@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 536" class="fig" role="img" aria-labelledby="t-D-1 d-D-1">
 <title id="t-D-1">그림 D-1. 연표</title>
-<desc id="d-D-1">1924 지수 혼, 1934 Voigt 파이프. BH 계보: 표준형(1950년대?) → 덤프드(1970년대) → 댐프 덕트(1980년대), 갈래 ① 백로드 바스레프(2000년대?), ② 트윈로드 혼(1990년대, Technics SST-1) → 스태거드 트리플(2000년대), ③ 트윈로드 → 스태거 댐프 덕트(2010년대). 1980~90년대 나가오카 작품, 2001년부터 spc가 계보 정리·자작 응용.</desc>
+<desc id="d-D-1">1924 지수 혼, 1934 Voigt 파이프. 백로디드 혼 계보: 표준형(1950년대?) → 덤프드(1970년대) → 댐프 덕트(1980년대), 갈래 ① 백로드 바스레프(2000년대?), ② 트윈로드 혼(1990년대, Technics SST-1) → 스태거드 트리플(2000년대), ③ 트윈로드 → 스태거 댐프 덕트(2010년대). 1980~90년대 나가오카 작품, 2001년부터 spc가 계보 정리·자작 응용.</desc>
 <line x1="60" y1="44" x2="698" y2="44" class="c-ink fill-none" stroke-width="1.6"/>
 <line x1="60" y1="39" x2="60" y2="49" class="c-ink fill-none" stroke-width="1.4"/>
 <text x="60" y="34" class="c-mute t-s" text-anchor="middle">1920</text>
@@ -40,7 +40,7 @@
 <text x="99.2" y="97" class="c-ink t-m">1924 지수 혼의 장점 발표 (Hanna &amp; Slepian) [19]</text>
 <circle cx="148.2" cy="120" r="7" class="c-ink stroke-none"/>
 <text x="162.2" y="125" class="c-ink t-m">1934 Voigt 파이프 (테이퍼드 1/4파장 파이프) [20]</text>
-<text x="16" y="160" class="c-ink t-m t-b">BH 형식 계보 (spc 정리 [5])</text>
+<text x="16" y="160" class="c-ink t-m t-b">백로디드 혼 계보 [5]</text>
 <path d="M249 196 H375" class="c-rear fill-none" stroke-width="2.2"/>
 <path d="M375 196 H438" class="c-rear fill-none" stroke-width="2.2"/>
 <path d="M249 196 C279 196, 269 256, 299 256 H564" class="c-rear fill-none" stroke-width="2.2"/>
@@ -54,19 +54,19 @@
 <circle cx="501" cy="316" r="7" class="c-rear stroke-none"/>
 <circle cx="564" cy="316" r="7" class="c-rear stroke-none"/>
 <circle cx="627" cy="372" r="7" class="c-rear stroke-none"/>
-<text x="249" y="166" class="c-ink t-m" text-anchor="middle"><tspan x="249" dy="0">표준형 BH</tspan><tspan x="249" dy="17">1950년대?</tspan></text>
-<text x="375" y="222" class="c-ink t-m" text-anchor="middle"><tspan x="375" dy="0">덤프드 BH</tspan><tspan x="375" dy="17">1970년대</tspan></text>
-<text x="444" y="166" class="c-ink t-m"><tspan x="444" dy="0">댐프 덕트 BH</tspan><tspan x="444" dy="17">1980년대</tspan></text>
+<text x="249" y="166" class="c-ink t-m" text-anchor="middle"><tspan x="249" dy="0">표준형</tspan><tspan x="249" dy="17">1950년대?</tspan></text>
+<text x="375" y="222" class="c-ink t-m" text-anchor="middle"><tspan x="375" dy="0">덤프드</tspan><tspan x="375" dy="17">1970년대</tspan></text>
+<text x="444" y="166" class="c-ink t-m"><tspan x="444" dy="0">댐프 덕트</tspan><tspan x="444" dy="17">1980년대</tspan></text>
 <text x="312" y="216" class="c-mute t-s" text-anchor="middle">정상 진화</text>
 <text x="578" y="261" class="c-ink t-m"><tspan x="578" dy="0">① 백로드 바스레프</tspan><tspan x="578" dy="17">2000년대?</tspan></text>
 <rect x="578" y="282" width="84" height="20" class="c-mute fill-none" stroke-width="1" rx="10"/>
 <text x="620" y="296" class="c-mute t-s" text-anchor="middle">더블 BR 요소</text>
 <text x="487" y="308" class="c-ink t-m" text-anchor="end">② 트윈로드 혼 (1990년대)</text>
 <text x="487" y="336" class="c-mute t-s" text-anchor="end">Technics SST-1</text>
-<text x="578" y="321" class="c-ink t-m"><tspan x="578" dy="0">스태거드 트리플 BH</tspan><tspan x="578" dy="17">2000년대</tspan></text>
-<text x="617" y="398" class="c-ink t-m" text-anchor="middle"><tspan x="617" dy="0">③ 스태거 댐프 덕트 BH</tspan><tspan x="617" dy="17">2010년대</tspan></text>
+<text x="578" y="321" class="c-ink t-m"><tspan x="578" dy="0">스태거드 트리플</tspan><tspan x="578" dy="17">2000년대</tspan></text>
+<text x="617" y="398" class="c-ink t-m" text-anchor="middle"><tspan x="617" dy="0">③ 스태거 댐프 덕트</tspan><tspan x="617" dy="17">2010년대</tspan></text>
 <rect x="438" y="446" width="63" height="16" class="c-accent stroke-none" fill-opacity="0.35" rx="3"/>
-<text x="432" y="459" class="c-ink t-m" text-anchor="end">1980~90년대 나가오카 테츠오의 BH 작품이 자작계에 퍼짐 [13]</text>
+<text x="432" y="459" class="c-ink t-m" text-anchor="end">1980~90년대 나가오카 테츠오의 작품이 자작계에 퍼짐 [13]</text>
 <rect x="570.3" y="474" width="119.7" height="16" class="c-accent stroke-none" fill-opacity="0.35" rx="3"/>
 <line x1="683.7" y1="482" x2="695" y2="482" class="c-accent fill-none" stroke-width="2" /><polygon points="702,482 694,485.8 694,478.2" class="c-accent stroke-none"/>
 <text x="564.3" y="487" class="c-ink t-m" text-anchor="end">2001~ spc.jpn.org: 계보를 정리하고 DDBH·스태거드를 자작 설계로 응용</text>

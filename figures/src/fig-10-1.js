@@ -7,7 +7,7 @@ var s = '';
 // 1) 카드 7장 (2열)
 var cards = [
   ['fs (f0)', '유닛이 혼자 가장 잘 울리는 주파수', '공기실에 넣으면 올라감'],
-  ['Qts (Qo)', '울림의 날카로움 · 낮을수록 제동 강함', '낮을수록 BH에 유리'],
+  ['Qts (Qo)', '울림의 날카로움 · 낮을수록 제동 강함', '낮을수록 백로디드 혼에 유리'],
   ['Qes', '전기적 제동의 몫 · Bl 클수록 작음', 'Qts를 주로 결정'],
   ['Vas', '서스펜션 부드러움을 공기 부피로', 'Vas/Va 가 공진 상승 정도를 정함'],
   ['Sd', '실효 진동판 면적', '모든 설계식의 출발점'],
@@ -22,9 +22,8 @@ cards.forEach(function (c, i) {
   s += L.text(x + 12, y + (sym[1] ? 30 : 37), sym[0], 't-m t-b c-front');
   if (sym[1]) s += L.text(x + 12, y + 47, sym[1], 't-s c-front');
   s += L.text(x + 108, y + 24, c[1], 't-s c-ink');
-  s += L.rect(x + 108, y + 33, 26, 18, 'c-rear stroke-none', ' rx="3" fill-opacity="0.18"');
-  s += L.text(x + 121, y + 46, 'BH', 't-s t-b c-rear', 'middle');
-  s += L.text(x + 140, y + 46, c[2], 't-s c-ink');
+  s += L.text(x + 108, y + 46, '→', 't-s t-b c-rear');
+  s += L.text(x + 124, y + 46, c[2], 't-s c-ink');
 });
 
 // 2) 구동력 띠
@@ -80,9 +79,9 @@ pts.forEach(function (p) {
 
 // 꼬리표
 var fy = dirY + 44;
-s += L.tag(10, fy, '경험적 구분 — 절대 기준 아님 (Fostex는 Qts 0.45인 FE88-Sol로도 BH 예제를 냄)');
+s += L.tag(10, fy, '경험적 구분 — 절대 기준 아님 (Fostex는 Qts 0.45인 FE88-Sol로도 백로디드 혼 예제를 냄)');
 s += L.text(10, fy + 17, '경계 0.55: 이 사이트의 기준 — 부록 A 예제 Alpair5v2(★)가 "보통"에 들도록 잡음', 't-s c-mute');
 s += L.text(710, fy + 17, '자료 [7][14][18], ★ 데이터시트', 't-s c-mute', 'end');
 
 L.write('10-1', L.svg('10-1', 'T/S 파라미터 카드와 구동력 띠', fy + 28, s,
-  'T/S 파라미터 일곱 가지의 뜻과 BH에서의 의미, 그리고 Qts 0.3과 0.55로 나눈 구동력 띠(강함·보통·약함)에 실제 유닛 여섯 개의 Qts를 찍은 그림.'));
+  'T/S 파라미터 일곱 가지의 뜻과 백로디드 혼에서의 의미, 그리고 Qts 0.3과 0.55로 나눈 구동력 띠(강함·보통·약함)에 실제 유닛 여섯 개의 Qts를 찍은 그림.'));

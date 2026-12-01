@@ -158,5 +158,5 @@
 <text x="112" y="610.2" class="c-ink t-s stroke-none">주황 점선 = 혼 중심선 약 1.51m · 검은 점선 = 배선(뒷판 안쪽 → 천판 아래 칸 1 → 스로트 → 유닛)</text>
 <text x="112" y="627.2" class="c-ink t-s stroke-none">배선은 스로트로 공기실에 들어감 — 공기실 뒷벽에 구멍 없음 · 원 숫자 = 재단표 부품 번호</text>
 <text x="10" y="20" class="c-ink t-m t-b stroke-none">외형 160 × 356 × 310mm · 판 12mm</text>
-<text x="710" y="20" class="tag t-s stroke-none" text-anchor="end">설계 프로그램 기본값(Alpair5 v2, BH) 출력으로 그림</text>
+<text x="710" y="20" class="tag t-s stroke-none" text-anchor="end">설계 프로그램 기본값(Alpair5 v2, 백로디드 혼) 출력으로 그림</text>
 </svg>

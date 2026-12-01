@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>백로디드 혼 설계기 — 백로디드 혼 교실</title>
-<meta name="description" content="유닛과 판 두께를 넣으면 백로디드 혼(BH·DDBH) 인클로저의 칸 높이, 공기실, 혼 길이, 재단표, 판재 배치도를 계산합니다.">
+<meta name="description" content="유닛과 판 두께를 넣으면 백로디드 혼(표준·DDBH) 인클로저의 칸 높이, 공기실, 혼 길이, 재단표, 판재 배치도를 계산합니다.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/designer.css">
@@ -15,7 +15,7 @@
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 <header class="sh">
   <div class="sh-row">
-    <a class="sh-brand" href="index.html"><svg class="sh-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="11" r="3.4" fill="currentColor"/><path d="M15 9h10M15 9v5h10M10 18h15v6H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="sh-name">백로디드 혼 교실</span><span class="sh-short">BH 교실</span></a>
+    <a class="sh-brand" href="index.html"><svg class="sh-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="11" r="3.4" fill="currentColor"/><path d="M15 9h10M15 9v5h10M10 18h15v6H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="sh-name">백로디드 혼 교실</span><span class="sh-short">백로디드 혼 교실</span></a>
     <div class="sh-path" role="group" aria-label="읽는 길">
       <span class="sh-path-label">읽는 길</span>
       <button type="button" data-path="make" aria-pressed="false">바로 만들기</button>
@@ -106,7 +106,7 @@
         <div class="field">
           <span class="label">방식</span>
           <div class="seg" role="radiogroup" aria-label="방식">
-            <label><input type="radio" name="type" value="BH" checked><span>BH (표준)</span></label>
+            <label><input type="radio" name="type" value="BH" checked><span>백로디드 혼 (표준)</span></label>
             <label><input type="radio" name="type" value="DDBH"><span>DDBH (덤프 덕트)</span></label>
           </div>
           <p class="help">DDBH는 개구에 덕트를 달아 혼 버릇을 줄이고 100Hz 아래를 보강. 대신 개방감은 조금 물러납니다.</p>
@@ -125,7 +125,7 @@
         <div class="field">
           <label for="throat">스로트 조리개율 <output id="throatOut" class="out"></output></label>
           <input id="throat" name="throat" type="range" min="0.6" max="1.0" step="0.01">
-          <p class="help">혼 입구 = Sd × 이 값. 작으면 혼이 덜 울리고 담백, 크면 저음 양이 늘고 크로스오버가 올라갑니다. BH 0.7~0.9 권장. 조리개율을 줄일 때 공기실까지 줄이면 유닛에 무리가 갑니다.</p>
+          <p class="help">혼 입구 = Sd × 이 값. 작으면 혼이 덜 울리고 담백, 크면 저음 양이 늘고 크로스오버가 올라갑니다. 표준 백로디드 혼은 0.7~0.9 권장. 조리개율을 줄일 때 공기실까지 줄이면 유닛에 무리가 갑니다.</p>
         </div>
         <div class="field">
           <label for="chamber">공기실 배율 <output id="chamberOut" class="out"></output></label>
@@ -192,7 +192,7 @@
     <div id="errors"></div>
 
     <div class="cards" id="cards"></div>
-    <p class="caption lowfreq-note">저음 쪽 지표 세 개는 서로 다른 물리량입니다. <b>1/4파장 기준 주파수 f¼</b>는 같은 길이 곧은 관의 첫 공명으로 잡은 spc 경험칙이고, 넓어지는 혼은 실제 첫 공진이 이보다 높게 나올 수 있습니다. <b>확대율 컷오프 fc</b>는 혼이 넓어지는 빠르기로 정해지는 이론 하한, <b>개구 크기 기준 한계</b>는 개구가 혼 끝 역할을 하려면 필요한 크기 기준(자유 공간, 바닥 위는 ÷√2)입니다. 실제 BH 개구는 이론상 혼이 되기엔 작아서, 저음은 주로 1/4파장 근처 공명과 바닥·벽 경계면으로 나옵니다.</p>
+    <p class="caption lowfreq-note">저음 쪽 지표 세 개는 서로 다른 물리량입니다. <b>1/4파장 기준 주파수 f¼</b>는 같은 길이 곧은 관의 첫 공명으로 잡은 spc 경험칙이고, 넓어지는 혼은 실제 첫 공진이 이보다 높게 나올 수 있습니다. <b>확대율 컷오프 fc</b>는 혼이 넓어지는 빠르기로 정해지는 이론 하한, <b>개구 크기 기준 한계</b>는 개구가 혼 끝 역할을 하려면 필요한 크기 기준(자유 공간, 바닥 위는 ÷√2)입니다. 실제 백로디드 혼 개구는 이론상 혼이 되기엔 작아서, 저음은 주로 1/4파장 근처 공명과 바닥·벽 경계면으로 나옵니다.</p>
 
     <section class="panel">
       <h2>점검</h2>

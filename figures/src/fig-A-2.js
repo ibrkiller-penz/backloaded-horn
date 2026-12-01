@@ -1,4 +1,4 @@
-// 그림 A-2. 정면도 — 설계 프로그램 기본값(Alpair5 v2, BH, 12mm): 외형·배플·구멍·나사 원·개구
+// 그림 A-2. 정면도 — 설계 프로그램 기본값(Alpair5 v2, 백로디드 혼, 12mm): 외형·배플·구멍·나사 원·개구
 'use strict';
 const { Fig, loadEngine } = require('./_team2-lib');
 const E = loadEngine();
@@ -86,5 +86,5 @@ f.lines(ox2, 420, [
   `구멍 중심: 바깥 위면에서 ${hc.fromOuterTop}mm = 배플 윗변에서 ${hc.fromBaffleTop}mm, 가로 가운데`,
   `(배플 기준 ${hc.fromBaffleSide}mm, 바깥 기준 ${cx}mm). 구멍 지름은 추정값 — 실물로 확인`
 ], { lh: 17, cls: 'c-ink' });
-f.tag('설계 프로그램 기본값(Alpair5 v2, BH) 출력으로 그림', ox2, 470);
+f.tag('설계 프로그램 기본값(Alpair5 v2, 백로디드 혼) 출력으로 그림', ox2, 470);
 f.save();

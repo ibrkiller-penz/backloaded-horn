@@ -25,7 +25,7 @@ const phases = ['설계할 때', '만들 때', '마무리·측정'];
 
 const b = [];
 const X = 16, Wd = 688, RH = 29;
-b.push(T(X + 20, 40, 'BH 제작 실수 방지 체크리스트', { size: 'l', b: true }));
+b.push(T(X + 20, 40, '백로디드 혼 제작 실수 방지 체크리스트', { size: 'l', b: true }));
 b.push(T(X + Wd - 20, 40, '이름 ____________  날짜 ________', { size: 'm', a: 'end', cls: 'c-mute' }));
 b.push(L(X + 14, 56, X + Wd - 14, 56, 'c-ink fill-none', SW(1)));
 let y = 64, last = -1;

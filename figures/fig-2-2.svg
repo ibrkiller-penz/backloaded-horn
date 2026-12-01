@@ -68,5 +68,5 @@
 <text x="70" y="334" class="c-mute t-s stroke-none">중심선 거리 (m)</text>
 <text x="70" y="24" class="c-ink t-m stroke-none">폭은 어디서나 내폭 136mm로 같고, 높이만 칸마다 자랍니다 (칸당 ×1.4).</text>
 <text x="70" y="368" class="c-mute t-s stroke-none">세로는 가로의 약 5배로 늘려 그림 · 칸 경계 = 꺾임 중심선의 가운데 · 색은 그림 2-1과 같음</text>
-<text x="70" y="386" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH)으로 계산</text>
+<text x="70" y="386" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, 백로디드 혼)으로 계산</text>
 </svg>

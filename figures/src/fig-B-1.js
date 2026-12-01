@@ -29,7 +29,7 @@ b.push(R(ix + 10, 84, iw - 20, 20, W, SW(1) + ' rx="3"'), T(ix + 16, 98, 'MarkAu
 });
 b.push(T(ix + 10, 202, '▸ 유닛 T/S 값 (fs, Qts, Vas …)', { size: 's' }));
 b.push(T(ix + 10, 226, '2. 방식과 혼', { size: 's', b: true }));
-b.push(R(ix + 10, 232, 80, 16, 'c-accent fill-none', SW(1.2) + ' rx="3"'), T(ix + 50, 244, 'BH', { size: 's', a: 'middle', b: true }), R(ix + 90, 232, 80, 16, W, SW(1) + ' rx="3"'), T(ix + 130, 244, 'DDBH', { size: 's', a: 'middle' }));
+b.push(R(ix + 10, 232, 80, 16, 'c-accent fill-none', SW(1.2) + ' rx="3"'), T(ix + 50, 244, '백로디드 혼', { size: 's', a: 'middle', b: true }), R(ix + 90, 232, 80, 16, W, SW(1) + ' rx="3"'), T(ix + 130, 244, 'DDBH', { size: 's', a: 'middle' }));
 frame(ix, 260, iw, 110);
 b.push(T(ix + 10, 280, '칸 수 N 6 · K칸 1.4', { size: 's' }), T(ix + 10, 300, '조리개율 0.8 · 공기실 1.0', { size: 's' }));
 b.push(T(ix + 10, 324, '3. 상자와 판재', { size: 's', b: true }));

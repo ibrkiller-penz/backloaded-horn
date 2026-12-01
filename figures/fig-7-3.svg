@@ -94,8 +94,8 @@
 <line x1="620" y1="254" x2="650" y2="254" class="c-mute fill-none" stroke-width="1.6" stroke-dasharray="5 4"/>
 <text x="656" y="258" class="c-mute stroke-none t-s">모델 1</text>
 <text x="10" y="528" class="c-ink stroke-none t-s">f1 = 실제 첫 공진 (곧은 관이면 c/4L). f1에서는 관 입력 임피던스가 커져 콘 움직임이 억눌림</text>
-<text x="10" y="548" class="c-ink stroke-none t-m t-b">실제 BH: f1은 f¼(340/4L)의 약 1.35~1.55배 (이상 지수 혼, 그림 6-3)</text>
+<text x="10" y="548" class="c-ink stroke-none t-m t-b">실제 백로디드 혼: f1은 f¼(340/4L)의 약 1.35~1.55배 (이상 지수 혼, 그림 6-3)</text>
 <text x="10" y="568" class="c-ink stroke-none t-s">확대 혼은 공진 간격이 홀수배(3f1, 5f1)에서 벗어남. 위상 +180°와 −180°는 같은 역상</text>
 <text x="8" y="616" class="tag c-mute stroke-none t-s">이상 계산 — 손실을 조금 넣은 곧은 관 (U_out = U_in / cos kL, αL = 0.1·√(f/f1))</text>
-<text x="8" y="634" class="tag c-mute stroke-none t-s">실제 BH는 시뮬레이션(Hornresp)·측정으로 확인</text>
+<text x="8" y="634" class="tag c-mute stroke-none t-s">실제 백로디드 혼은 시뮬레이션(Hornresp)·측정으로 확인</text>
 </svg>

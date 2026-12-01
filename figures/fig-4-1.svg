@@ -66,7 +66,7 @@
 <rect x="592" y="160" width="62" height="6" class="c-board" stroke-width="0.5"/>
 <polyline points="622,74 665,74 665,101 636,101 636,140 663,140 663,200 567.64,200" class="c-rear fill-none" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="562,200 570.38,195.73 570.38,204.27" class="c-rear stroke-none"/>
-<text x="632" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">⑤ BH</text>
+<text x="632" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">⑤ 백로디드 혼</text>
 <text x="632" y="284" class="c-mute t-s stroke-none" text-anchor="middle">공기실 + 넓어지는 관</text>
 <text x="10" y="26" class="c-ink t-m stroke-none">주황 화살표 = 뒷소리가 가는 길 (유닛은 모두 왼쪽 배플에)</text>
 <text x="710" y="26" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님) · 왼쪽 = 앞</text>

@@ -71,5 +71,5 @@ f.lines(rx, y, [
 ], { lh: 17 });
 
 f.text(10, 24, `측판 A 안쪽 면 (${D} × ${H}mm) — 단위 mm`, { size: 't-m', bold: true });
-f.tag('설계 프로그램 기본값(Alpair5 v2, BH)의 금긋기 표로 그림', X(0), Y(H) + 60);
+f.tag('설계 프로그램 기본값(Alpair5 v2, 백로디드 혼)의 금긋기 표로 그림', X(0), Y(H) + 60);
 f.save();

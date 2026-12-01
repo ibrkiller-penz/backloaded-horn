@@ -96,5 +96,5 @@
 <text x="10" y="26" class="c-ink t-l t-b stroke-none">유닛을 45° 돌려 장착 (나사가 배플 윗변에서 떨어지게)</text>
 <text x="290" y="420" class="c-ink t-s stroke-none">구멍 중심: 바깥 위면에서 64mm = 배플 윗변에서 52mm, 가로 가운데</text>
 <text x="290" y="437" class="c-ink t-s stroke-none">(배플 기준 68mm, 바깥 기준 80mm). 구멍 지름은 추정값 — 실물로 확인</text>
-<text x="290" y="470" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH) 출력으로 그림</text>
+<text x="290" y="470" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, 백로디드 혼) 출력으로 그림</text>
 </svg>

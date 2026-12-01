@@ -27,15 +27,15 @@ function unitCircle(cx, cy) {
 
 const yA = 92, yB = 202, yC = 318;
 tube(yA, x0, 74, 22, false, '테이퍼드 TL', '좁아지는 관');
-f.text(x0 + 160, yA + 54, '왼쪽 넓음 → 오른쪽 좁음 (BH와 반대 방향)', { cls: 'c-ink' });
+f.text(x0 + 160, yA + 54, '왼쪽 넓음 → 오른쪽 좁음 (백로디드 혼과 반대 방향)', { cls: 'c-ink' });
 
 const tq = tube(yB, x0, 20, 82, false, 'TQWP', '넓어지는 관');
 unitCircle(x0 + 34, tq.top[3][1] - 13);
 f.text(x0 + 52, tq.top[3][1] - 20, '관 옆면(닫힌 끝 근처)', { cls: 'c-mute' });
 
-// BH: 공기실 + 유닛이 왼쪽 끝 앞에
+// 백로디드 혼: 공기실 + 유닛이 왼쪽 끝 앞에
 const bx = x0 + 70;
-tube(yC, bx, 14, 82, true, 'BH', '공기실 + 관', true);
+tube(yC, bx, 14, 82, true, '백로디드 혼', '공기실 + 관', true);
 f.rect(x0, yC - 30, bx - x0 - 4, 60, 'c-chamber stroke-none');
 f.pline([[bx - 4, yC - 30], [x0, yC - 30], [x0, yC + 30], [bx - 4, yC + 30]], 'c-board', { w: 4 });
 f.line(bx - 4, yC - 30, bx - 4, yC - 9, 'c-board', { w: 5 });
@@ -47,7 +47,8 @@ f.text(bx + 4, yC - 24, '스로트', { cls: 'c-mute' });
 // 같은 방향 묶음
 const bxr = x1 + 50;
 f.pline([[bxr, yB - 34], [bxr + 8, yB - 34], [bxr + 8, yC + 34], [bxr, yC + 34]], 'c-accent', { w: 1.6 });
-f.text(bxr + 14, (yB + yC) / 2 - 22, 'TQWP와 BH는', { size: 't-m', bold: true });
+f.text(bxr + 14, (yB + yC) / 2 - 40, 'TQWP와', { size: 't-m', bold: true });
+f.text(bxr + 14, (yB + yC) / 2 - 22, '백로디드 혼은', { size: 't-m', bold: true });
 f.text(bxr + 14, (yB + yC) / 2 - 4, '같은 방향으로', { size: 't-m', bold: true });
 f.text(bxr + 14, (yB + yC) / 2 + 14, '넓어짐', { size: 't-m', bold: true });
 f.text(bxr + 14, (yB + yC) / 2 + 36, '차이: 유닛 결합', { cls: 'c-ink' });

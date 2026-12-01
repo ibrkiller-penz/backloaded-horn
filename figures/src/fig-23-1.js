@@ -1,4 +1,4 @@
-// 그림 23-1. 기본 6칸 BH 의 앞소리·개구 소리·합 (근사 계산) — 역상 대역 표시
+// 그림 23-1. 기본 6칸 백로디드 혼의 앞소리·개구 소리·합 (근사 계산) — 역상 대역 표시
 'use strict';
 var K = require('./_tail-lib.js'), L = K.L, TF = K.TF;
 var m = TF.metrics(TF.sysBase(2)), r = m.r;
@@ -25,5 +25,5 @@ s += L.rect(540, ly - 7, 22, 14, 'c-bad stroke-none', ' fill-opacity="0.18"') + 
 s += L.tag(60, ly + 26, '근사 계산 곡선 — 1차원 평면파 모형, 설계 프로그램 기본값(Alpair5 v2, 6칸), 흡음재 없음');
 s += L.text(60, ly + 44, '가장 깊은 골 ' + m.min.spl.toFixed(0) + 'dB(' + Math.round(m.min.f) + 'Hz), 100~400Hz 에서 기준(' + m.ref.toFixed(0) + 'dB)보다 3dB 넘게 꺼진 폭 ' + m.belowOct.toFixed(2) + '옥타브 (계산)', 't-s c-mute');
 console.log('runs', JSON.stringify(runs.map(function (q) { return [Math.round(q[0]), Math.round(q[1])]; })));
-L.write('23-1', L.svg('23-1', '기본 6칸 BH의 앞소리·개구 소리·합 (근사 계산)', ly + 56, s,
+L.write('23-1', L.svg('23-1', '기본 6칸 백로디드 혼의 앞소리·개구 소리·합 (근사 계산)', ly + 56, s,
   '가로 주파수 30Hz~1kHz 로그 축, 세로 음압. 유닛 앞소리, 개구 소리, 둘의 합 세 곡선. 개구 소리가 앞소리와 역상인 대역을 붉은 띠로 표시했고, 그 띠 안에서 합 곡선에 깊은 골이 생긴다.'));
