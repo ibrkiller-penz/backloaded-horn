@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 642" class="fig" role="img" aria-labelledby="t-A-3">
+<title id="t-A-3">그림 A-3. 판재 배치도 (참고용)</title>
+<text x="20" y="26" class="c-ink t-m t-b stroke-none">판재 1220 × 2440mm, 판 12mm — 1조(2개) 분량, 1장</text>
+<text x="20" y="46" class="c-mute t-s stroke-none">톱날 두께 3mm 간격 · 사용률 약 36% · 칸 안 숫자 = 재단표 부품 번호</text>
+<rect x="20" y="70" width="680" height="340" class="c-paper stroke-none"/>
+<rect x="20" y="70" width="680" height="340" class="c-ink fill-none" stroke-width="1.4"/>
+<rect x="20" y="70" width="99.21" height="86.39" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="69.61" y="118.2" class="c-ink t-m t-b stroke-none" text-anchor="middle">1</text>
+<rect x="120.05" y="70" width="99.21" height="86.39" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="169.66" y="118.2" class="c-ink t-m t-b stroke-none" text-anchor="middle">1</text>
+<rect x="220.1" y="70" width="99.21" height="86.39" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="269.7" y="118.2" class="c-ink t-m t-b stroke-none" text-anchor="middle">1</text>
+<rect x="320.15" y="70" width="99.21" height="86.39" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="369.75" y="118.2" class="c-ink t-m t-b stroke-none" text-anchor="middle">1</text>
+<rect x="420.2" y="70" width="92.52" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="466.46" y="93.95" class="c-ink t-m t-b stroke-none" text-anchor="middle">5</text>
+<rect x="513.56" y="70" width="92.52" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="559.82" y="93.95" class="c-ink t-m t-b stroke-none" text-anchor="middle">5</text>
+<rect x="606.92" y="70" width="86.39" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="650.11" y="93.95" class="c-ink t-m t-b stroke-none" text-anchor="middle">2</text>
+<rect x="20" y="157.23" width="86.39" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="63.2" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">2</text>
+<rect x="107.23" y="157.23" width="86.39" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="150.43" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">3</text>
+<rect x="194.46" y="157.23" width="86.39" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="237.66" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">3</text>
+<rect x="281.69" y="157.23" width="68.56" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="315.97" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">8</text>
+<rect x="351.08" y="157.23" width="68.56" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="385.36" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">8</text>
+<rect x="420.48" y="157.23" width="67.72" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="454.34" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">4</text>
+<rect x="489.03" y="157.23" width="67.72" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="522.89" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">4</text>
+<rect x="557.59" y="157.23" width="64.38" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="589.78" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">9</text>
+<rect x="622.8" y="157.23" width="64.38" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="654.99" y="181.18" class="c-ink t-m t-b stroke-none" text-anchor="middle">9</text>
+<rect x="20" y="195.97" width="58.25" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="49.12" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">10</text>
+<rect x="79.08" y="195.97" width="58.25" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="108.2" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">10</text>
+<rect x="138.16" y="195.97" width="46.82" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="161.57" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">6</text>
+<rect x="185.82" y="195.97" width="46.82" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="209.23" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">6</text>
+<rect x="233.48" y="195.97" width="44.59" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="255.77" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">7</text>
+<rect x="278.9" y="195.97" width="44.59" height="37.9" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="301.2" y="219.92" class="c-ink t-m t-b stroke-none" text-anchor="middle">7</text>
+<rect x="324.33" y="195.97" width="37.9" height="22.3" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="343.28" y="212.11" class="c-ink t-m t-b stroke-none" text-anchor="middle">11</text>
+<rect x="363.07" y="195.97" width="37.9" height="22.3" class="c-board" stroke-width="0.8" fill-opacity="0.28"/>
+<text x="382.02" y="212.11" class="c-ink t-m t-b stroke-none" text-anchor="middle">11</text>
+<text x="700" y="426" class="c-dim t-s stroke-none" text-anchor="end">2440</text>
+<text x="20" y="448" class="c-ink t-m t-b stroke-none">부품 (가로 × 세로 mm, 1조 수량)</text>
+<text x="20" y="472" class="c-ink t-s t-b stroke-none">1</text>
+<text x="44" y="472" class="c-ink t-s stroke-none">측판  310 × 356  × 4</text>
+<text x="20" y="494" class="c-ink t-s t-b stroke-none">2</text>
+<text x="44" y="494" class="c-ink t-s stroke-none">천판  136 × 310  × 2</text>
+<text x="20" y="516" class="c-ink t-s t-b stroke-none">3</text>
+<text x="44" y="516" class="c-ink t-s stroke-none">지판  136 × 310  × 2</text>
+<text x="20" y="538" class="c-ink t-s t-b stroke-none">4</text>
+<text x="44" y="538" class="c-ink t-s stroke-none">배플  136 × 243  × 2</text>
+<text x="20" y="560" class="c-ink t-s t-b stroke-none">5</text>
+<text x="44" y="560" class="c-ink t-s stroke-none">뒷판  136 × 332  × 2</text>
+<text x="20" y="582" class="c-ink t-s t-b stroke-none">6</text>
+<text x="44" y="582" class="c-ink t-s stroke-none">칸막이 P1  136 × 168  × 2</text>
+<text x="370" y="472" class="c-ink t-s t-b stroke-none">7</text>
+<text x="394" y="472" class="c-ink t-s stroke-none">칸막이 P2  136 × 160  × 2</text>
+<text x="370" y="494" class="c-ink t-s t-b stroke-none">8</text>
+<text x="394" y="494" class="c-ink t-s stroke-none">칸막이 P3 (공기실 바닥)  136 × 246  × 2</text>
+<text x="370" y="516" class="c-ink t-s t-b stroke-none">9</text>
+<text x="394" y="516" class="c-ink t-s stroke-none">칸막이 P4  136 × 231  × 2</text>
+<text x="370" y="538" class="c-ink t-s t-b stroke-none">10</text>
+<text x="394" y="538" class="c-ink t-s stroke-none">칸막이 P5  136 × 209  × 2</text>
+<text x="370" y="560" class="c-ink t-s t-b stroke-none">11</text>
+<text x="394" y="560" class="c-ink t-s stroke-none">공기실 뒷벽  136 × 80  × 2</text>
+<text x="20" y="632" class="tag t-s stroke-none">참고용 — 실제 배치는 목재상과 협의 (설계 프로그램 배치 출력)</text>
+</svg>

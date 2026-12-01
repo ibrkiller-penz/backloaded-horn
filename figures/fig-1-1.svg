@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" class="fig" role="img" aria-labelledby="t-1-1">
+<title id="t-1-1">그림 1-1. 앞소리와 뒷소리</title>
+<text x="18" y="28" class="c-ink t-l t-b stroke-none">순간 A</text>
+<text x="372" y="28" class="c-ink t-l t-b stroke-none">순간 B (반 주기 뒤)</text>
+<line x1="28" y1="95" x2="28" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="35" y1="95" x2="35" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="42" y1="95" x2="42" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="49" y1="95" x2="49" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="56" y1="95" x2="56" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="63" y1="95" x2="63" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="70" y1="95" x2="70" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="77" y1="95" x2="77" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="84" y1="95" x2="84" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="91" y1="95" x2="91" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="98" y1="95" x2="98" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="105" y1="95" x2="105" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="112" y1="95" x2="112" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="119" y1="95" x2="119" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="126" y1="95" x2="126" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="133" y1="95" x2="133" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="140" y1="95" x2="140" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="147" y1="95" x2="147" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="154" y1="95" x2="154" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="161" y1="95" x2="161" y2="235" class="c-front fill-none" stroke-width="2"/>
+<line x1="270" y1="95" x2="270" y2="235" class="c-rear-light fill-none" stroke-width="1.4"/>
+<line x1="287" y1="95" x2="287" y2="235" class="c-rear-light fill-none" stroke-width="1.4"/>
+<line x1="304" y1="95" x2="304" y2="235" class="c-rear-light fill-none" stroke-width="1.4"/>
+<line x1="321" y1="95" x2="321" y2="235" class="c-rear-light fill-none" stroke-width="1.4"/>
+<line x1="338" y1="95" x2="338" y2="235" class="c-rear-light fill-none" stroke-width="1.4"/>
+<polygon points="184,103 224,151 224,179 184,227" class="c-ink fill-none" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.5"/>
+<polygon points="175,103 218.6,151 218.6,179 175,227" class="c-ink" stroke-width="1.8" fill-opacity="0.15"/>
+<line x1="181" y1="97" x2="181" y2="233" class="c-ink fill-none" stroke-width="4"/>
+<polyline points="181,97 230,139" class="c-ink fill-none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="181,233 230,191" class="c-ink fill-none" stroke-width="1" stroke-linejoin="round"/>
+<rect x="228" y="139" width="32" height="52" class="c-ink" stroke-width="1" fill-opacity="0.8"/>
+<text x="244" y="211" class="c-mute t-s stroke-none" text-anchor="middle">자석</text>
+<line x1="204" y1="83" x2="171.64" y2="83" class="c-ink fill-none" stroke-width="2"/>
+<polygon points="166,83 174.38,78.73 174.38,87.27" class="c-ink stroke-none"/>
+<text x="189" y="73" class="c-ink t-s t-b stroke-none" text-anchor="middle">콘이 앞으로</text>
+<text x="99" y="267" class="c-front t-l t-b stroke-none" text-anchor="middle">+</text>
+<text x="307" y="267" class="c-rear t-l t-b stroke-none" text-anchor="middle">−</text>
+<text x="99" y="285" class="c-mute t-s stroke-none" text-anchor="middle">압축 (촘촘)</text>
+<text x="307" y="285" class="c-mute t-s stroke-none" text-anchor="middle">희박 (성김)</text>
+<text x="99" y="72" class="c-front t-m t-b stroke-none" text-anchor="middle">앞소리</text>
+<text x="307" y="72" class="c-rear t-m t-b stroke-none" text-anchor="middle">뒷소리</text>
+<line x1="382" y1="95" x2="382" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="399" y1="95" x2="399" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="416" y1="95" x2="416" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="433" y1="95" x2="433" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="450" y1="95" x2="450" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="467" y1="95" x2="467" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="484" y1="95" x2="484" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="501" y1="95" x2="501" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="518" y1="95" x2="518" y2="235" class="c-front-light fill-none" stroke-width="1.4"/>
+<line x1="624" y1="95" x2="624" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="631" y1="95" x2="631" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="638" y1="95" x2="638" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="645" y1="95" x2="645" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="652" y1="95" x2="652" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="659" y1="95" x2="659" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="666" y1="95" x2="666" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="673" y1="95" x2="673" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="680" y1="95" x2="680" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="687" y1="95" x2="687" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<line x1="694" y1="95" x2="694" y2="235" class="c-rear fill-none" stroke-width="2"/>
+<polygon points="538,103 578,151 578,179 538,227" class="c-ink fill-none" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.5"/>
+<polygon points="547,103 583.4,151 583.4,179 547,227" class="c-ink" stroke-width="1.8" fill-opacity="0.15"/>
+<line x1="535" y1="97" x2="535" y2="233" class="c-ink fill-none" stroke-width="4"/>
+<polyline points="535,97 584,139" class="c-ink fill-none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="535,233 584,191" class="c-ink fill-none" stroke-width="1" stroke-linejoin="round"/>
+<rect x="582" y="139" width="32" height="52" class="c-ink" stroke-width="1" fill-opacity="0.8"/>
+<text x="598" y="211" class="c-mute t-s stroke-none" text-anchor="middle">자석</text>
+<line x1="528" y1="83" x2="560.36" y2="83" class="c-ink fill-none" stroke-width="2"/>
+<polygon points="566,83 557.62,87.27 557.62,78.73" class="c-ink stroke-none"/>
+<text x="543" y="73" class="c-ink t-s t-b stroke-none" text-anchor="middle">콘이 뒤로</text>
+<text x="453" y="267" class="c-front t-l t-b stroke-none" text-anchor="middle">−</text>
+<text x="661" y="267" class="c-rear t-l t-b stroke-none" text-anchor="middle">+</text>
+<text x="453" y="285" class="c-mute t-s stroke-none" text-anchor="middle">희박 (성김)</text>
+<text x="661" y="285" class="c-mute t-s stroke-none" text-anchor="middle">압축 (촘촘)</text>
+<text x="453" y="72" class="c-front t-m t-b stroke-none" text-anchor="middle">앞소리</text>
+<text x="661" y="72" class="c-rear t-m t-b stroke-none" text-anchor="middle">뒷소리</text>
+<line x1="360" y1="44" x2="360" y2="300" class="c-grid fill-none" stroke-width="1"/>
+<text x="360" y="318" class="c-ink t-m t-b stroke-none" text-anchor="middle">같은 순간 앞은 +, 뒤는 − (극성 반대)</text>
+<text x="706" y="28" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님) · 왼쪽 = 앞</text>
+</svg>

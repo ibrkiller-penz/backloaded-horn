@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" class="fig" role="img" aria-labelledby="t-16-1">
+<title id="t-16-1">그림 16-1. 마킹 도면 (측판 A)</title>
+<rect x="74" y="64" width="356.5" height="13.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="74" y="459.6" width="356.5" height="13.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="74" y="77.8" width="13.8" height="279.45" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="416.7" y="77.8" width="13.8" height="381.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="200.5" y="97.35" width="193.2" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="232.7" y="137.6" width="184" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="87.8" y="189.35" width="282.9" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="151.05" y="256.05" width="265.65" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="87.8" y="343.45" width="240.35" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="186.7" y="97.35" width="13.8" height="92" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="74" y="64" width="356.5" height="409.4" class="c-ink fill-none" stroke-width="1.6"/>
+<line x1="58" y1="64" x2="58" y2="473.4" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="54" y1="64" x2="74" y2="64" class="c-dim fill-none" stroke-width="0.8"/>
+<text x="52" y="68" class="c-dim t-s stroke-none" text-anchor="end">0</text>
+<line x1="54" y1="97.35" x2="199.5" y2="97.35" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="101.35" class="c-dim t-s stroke-none" text-anchor="end">29</text>
+<line x1="54" y1="137.6" x2="231.7" y2="137.6" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="141.6" class="c-dim t-s stroke-none" text-anchor="end">64</text>
+<line x1="54" y1="189.35" x2="86.8" y2="189.35" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="193.35" class="c-dim t-s stroke-none" text-anchor="end">109</text>
+<line x1="54" y1="256.05" x2="150.05" y2="256.05" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="260.05" class="c-dim t-s stroke-none" text-anchor="end">167</text>
+<line x1="54" y1="343.45" x2="86.8" y2="343.45" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="347.45" class="c-dim t-s stroke-none" text-anchor="end">243</text>
+<line x1="54" y1="473.4" x2="74" y2="473.4" class="c-dim fill-none" stroke-width="0.8"/>
+<text x="52" y="477.4" class="c-dim t-s stroke-none" text-anchor="end">356</text>
+<text x="58" y="38" class="c-dim t-s stroke-none" text-anchor="middle">y (위에서)</text>
+<text x="297.1" y="125.15" class="c-ink t-s t-b stroke-none" text-anchor="middle">P1  x 110 ~ 278</text>
+<text x="324.7" y="165.4" class="c-ink t-s t-b stroke-none" text-anchor="middle">P2  x 138 ~ 298</text>
+<text x="229.25" y="217.15" class="c-ink t-s t-b stroke-none" text-anchor="middle">P3  x 12 ~ 258</text>
+<text x="283.88" y="283.85" class="c-ink t-s t-b stroke-none" text-anchor="middle">P4  x 67 ~ 298</text>
+<text x="207.98" y="371.25" class="c-ink t-s t-b stroke-none" text-anchor="middle">P5  x 12 ~ 221</text>
+<text x="180.7" y="116.9" class="c-ink t-s t-b stroke-none" text-anchor="end">공기실 뒷벽 →</text>
+<text x="180.7" y="133" class="c-ink t-s stroke-none" text-anchor="end">x 98~110</text>
+<text x="180.7" y="160.6" class="c-ink t-s stroke-none" text-anchor="end">y 29~109</text>
+<text x="252.25" y="74.9" class="c-ink t-s stroke-none" text-anchor="middle">천판 자리</text>
+<text x="252.25" y="470.5" class="c-ink t-s stroke-none" text-anchor="middle">지판 자리</text>
+<text x="84.9" y="294" class="c-ink t-s stroke-none" text-anchor="middle" transform="rotate(-90 84.9 294)">배플 자리</text>
+<text x="427.6" y="294" class="c-ink t-s stroke-none" text-anchor="middle" transform="rotate(-90 427.6 294)">뒷판 자리</text>
+<text x="93.8" y="397.25" class="c-mute t-s stroke-none">← 개구 (배플 없음)</text>
+<text x="93.8" y="182.45" class="c-mute t-s stroke-none">(공기실 자리)</text>
+<line x1="74" y1="475.4" x2="74" y2="494.4" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="430.5" y1="475.4" x2="430.5" y2="494.4" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="77" y1="491.4" x2="427.5" y2="491.4" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="430.5,491.4 426.04,493.67 426.04,489.13" class="c-dim stroke-none"/>
+<polygon points="74,491.4 78.46,489.13 78.46,493.67" class="c-dim stroke-none"/>
+<text x="252.25" y="487.4" class="c-dim t-s stroke-none" text-anchor="middle">310</text>
+<text x="74" y="511.4" class="c-mute t-s stroke-none">← 앞 (배플 쪽)</text>
+<text x="430.5" y="511.4" class="c-mute t-s stroke-none" text-anchor="end">뒤 (뒷판 쪽) →</text>
+<text x="74" y="54" class="c-dim t-s stroke-none">x (앞면에서) →</text>
+<text x="452.5" y="84" class="c-ink t-m t-b stroke-none">띠마다 붙는 곳</text>
+<text x="452.5" y="106" class="c-ink t-s t-b stroke-none">P1</text>
+<text x="452.5" y="122" class="c-mute t-s stroke-none">뒷벽에 맞댐 · 뒤 20 띄움</text>
+<text x="452.5" y="144" class="c-ink t-s t-b stroke-none">P2</text>
+<text x="452.5" y="160" class="c-mute t-s stroke-none">앞 28 띄움 · 뒷판에 맞댐</text>
+<text x="452.5" y="182" class="c-ink t-s t-b stroke-none">P3 (공기실 바닥)</text>
+<text x="452.5" y="198" class="c-mute t-s stroke-none">배플에 맞댐 · 뒤 40 띄움</text>
+<text x="452.5" y="220" class="c-ink t-s t-b stroke-none">P4</text>
+<text x="452.5" y="236" class="c-mute t-s stroke-none">앞 55 띄움 · 뒷판에 맞댐</text>
+<text x="452.5" y="258" class="c-ink t-s t-b stroke-none">P5</text>
+<text x="452.5" y="274" class="c-mute t-s stroke-none">배플에 맞댐 · 뒤 77 띄움</text>
+<text x="452.5" y="296" class="c-ink t-s t-b stroke-none">공기실 뒷벽</text>
+<text x="452.5" y="312" class="c-mute t-s stroke-none">P3 위에 얹음</text>
+<text x="452.5" y="328" class="c-mute t-s stroke-none">천판에서 17 띄움(스로트)</text>
+<text x="452.5" y="358" class="c-ink t-s stroke-none">띠 = 판 두께 12mm</text>
+<text x="452.5" y="375" class="c-ink t-s stroke-none">위쪽 선에 칸막이 윗면을 맞춤</text>
+<text x="452.5" y="392" class="c-ink t-s stroke-none">좌표 = 바깥면 기준 (프로그램</text>
+<text x="452.5" y="409" class="c-ink t-s stroke-none">금긋기 표와 같음)</text>
+<text x="452.5" y="426" class="c-ink t-s stroke-none">내부 좌표 + 12 = 바깥 좌표</text>
+<text x="10" y="24" class="c-ink t-m t-b stroke-none">측판 A 안쪽 면 (310 × 356mm) — 단위 mm</text>
+<text x="74" y="533.4" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH)의 금긋기 표로 그림</text>
+</svg>

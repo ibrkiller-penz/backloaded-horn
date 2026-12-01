@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" class="fig" role="img" aria-labelledby="t-2-2">
+<title id="t-2-2">그림 2-2. 접힌 혼을 펼치면</title>
+<rect x="70" y="159" width="78.02" height="34" class="c-rear stroke-none" fill-opacity="0.22000000000000003"/>
+<rect x="148.02" y="153" width="75.75" height="46" class="c-rear stroke-none" fill-opacity="0.28"/>
+<rect x="223.77" y="143" width="75.65" height="66" class="c-rear stroke-none" fill-opacity="0.34"/>
+<rect x="299.42" y="130" width="112.77" height="92" class="c-rear stroke-none" fill-opacity="0.4"/>
+<rect x="412.19" y="112" width="112.77" height="128" class="c-rear stroke-none" fill-opacity="0.46"/>
+<rect x="524.96" y="87" width="115.04" height="178" class="c-rear stroke-none" fill-opacity="0.52"/>
+<polyline points="70,159 148.02,159 148.02,153 223.77,153 223.77,143 299.42,143 299.42,130 412.19,130 412.19,112 524.96,112 524.96,87 640,87" class="c-ink fill-none" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="70,193 148.02,193 148.02,199 223.77,199 223.77,209 299.42,209 299.42,222 412.19,222 412.19,240 524.96,240 524.96,265 640,265" class="c-ink fill-none" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="70" y1="159" x2="70" y2="193" class="c-ink fill-none" stroke-width="2.5"/>
+<line x1="70" y1="176" x2="640" y2="176" class="c-rear fill-none" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="109.01" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 1</text>
+<text x="109.01" y="78" class="c-mute t-s stroke-none" text-anchor="middle">17mm</text>
+<line x1="148.02" y1="50" x2="148.02" y2="284" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="185.89" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 2</text>
+<text x="185.89" y="78" class="c-mute t-s stroke-none" text-anchor="middle">23mm</text>
+<line x1="223.77" y1="50" x2="223.77" y2="284" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="261.59" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 3</text>
+<text x="261.59" y="78" class="c-mute t-s stroke-none" text-anchor="middle">33mm</text>
+<line x1="299.42" y1="50" x2="299.42" y2="284" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="355.8" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 4</text>
+<text x="355.8" y="78" class="c-mute t-s stroke-none" text-anchor="middle">46mm</text>
+<line x1="412.19" y1="50" x2="412.19" y2="284" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="468.57" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 5</text>
+<text x="468.57" y="78" class="c-mute t-s stroke-none" text-anchor="middle">64mm</text>
+<line x1="524.96" y1="50" x2="524.96" y2="284" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="582.48" y="62" class="c-ink t-m t-b stroke-none" text-anchor="middle">칸 6</text>
+<text x="582.48" y="78" class="c-mute t-s stroke-none" text-anchor="middle">89mm</text>
+<line x1="68" y1="159" x2="53" y2="159" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="68" y1="193" x2="53" y2="193" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="56" y1="162" x2="56" y2="190" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="56,193 53.73,188.54 58.27,188.54" class="c-dim stroke-none"/>
+<polygon points="56,159 58.27,163.46 53.73,163.46" class="c-dim stroke-none"/>
+<text x="52" y="180" class="c-dim t-s stroke-none" text-anchor="end">17</text>
+<line x1="642" y1="87" x2="657" y2="87" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="642" y1="265" x2="657" y2="265" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="654" y1="90" x2="654" y2="262" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="654,265 651.73,260.54 656.27,260.54" class="c-dim stroke-none"/>
+<polygon points="654,87 656.27,91.46 651.73,91.46" class="c-dim stroke-none"/>
+<text x="658" y="180" class="c-dim t-s stroke-none">89</text>
+<text x="66" y="228" class="c-ink t-m t-b stroke-none">스로트</text>
+<text x="66" y="244" class="c-mute t-s stroke-none">23.1cm²</text>
+<line x1="74" y1="214" x2="72" y2="195" class="c-ink fill-none" stroke-width="0.6"/>
+<text x="670" y="202" class="c-ink t-m t-b stroke-none">개구</text>
+<text x="670" y="220" class="c-ink t-m t-b stroke-none">121cm²</text>
+<line x1="680" y1="176" x2="709.64" y2="176" class="c-rear fill-none" stroke-width="3"/>
+<polygon points="716,176 706.56,180.81 706.56,171.19" class="c-rear stroke-none"/>
+<line x1="70" y1="300" x2="640" y2="300" class="c-ink fill-none" stroke-width="1"/>
+<line x1="70" y1="300" x2="70" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="70" y="319" class="c-ink t-s stroke-none" text-anchor="middle">0.0</text>
+<line x1="145.75" y1="300" x2="145.75" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="145.75" y="319" class="c-ink t-s stroke-none" text-anchor="middle">0.2</text>
+<line x1="221.5" y1="300" x2="221.5" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="221.5" y="319" class="c-ink t-s stroke-none" text-anchor="middle">0.4</text>
+<line x1="297.24" y1="300" x2="297.24" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="297.24" y="319" class="c-ink t-s stroke-none" text-anchor="middle">0.6</text>
+<line x1="372.99" y1="300" x2="372.99" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="372.99" y="319" class="c-ink t-s stroke-none" text-anchor="middle">0.8</text>
+<line x1="448.74" y1="300" x2="448.74" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="448.74" y="319" class="c-ink t-s stroke-none" text-anchor="middle">1.0</text>
+<line x1="524.49" y1="300" x2="524.49" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="524.49" y="319" class="c-ink t-s stroke-none" text-anchor="middle">1.2</text>
+<line x1="600.23" y1="300" x2="600.23" y2="305" class="c-ink fill-none" stroke-width="1"/>
+<text x="600.23" y="319" class="c-ink t-s stroke-none" text-anchor="middle">1.4</text>
+<line x1="640" y1="296" x2="640" y2="305" class="c-ink fill-none" stroke-width="1.5"/>
+<text x="640" y="334" class="c-ink t-m t-b stroke-none" text-anchor="middle">L = 1.51m</text>
+<text x="70" y="334" class="c-mute t-s stroke-none">중심선 거리 (m)</text>
+<text x="70" y="24" class="c-ink t-m stroke-none">폭은 어디서나 내폭 136mm로 같고, 높이만 칸마다 자랍니다 (칸당 ×1.4).</text>
+<text x="70" y="368" class="c-mute t-s stroke-none">세로는 가로의 약 5배로 늘려 그림 · 칸 경계 = 꺾임 중심선의 가운데 · 색은 그림 2-1과 같음</text>
+<text x="70" y="386" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH)으로 계산</text>
+</svg>

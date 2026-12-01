@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" class="fig" role="img" aria-labelledby="t-12-5">
+<title id="t-12-5">그림 12-5. 중심선 길이 재기</title>
+<defs><clipPath id="clip-12-5"><rect x="24" y="70" width="340" height="320"/></clipPath></defs>
+<g clip-path="url(#clip-12-5)">
+<rect x="104" y="70" width="172" height="12" class="c-chamber stroke-none"/>
+<rect x="300" y="70" width="64" height="12" class="c-rear stroke-none" fill-opacity="0.26"/>
+<rect x="104" y="82" width="260" height="24" class="c-rear stroke-none" fill-opacity="0.26"/>
+<rect x="104" y="106" width="260" height="92" class="c-rear stroke-none" fill-opacity="0.32"/>
+<rect x="104" y="198" width="260" height="24" class="c-rear stroke-none" fill-opacity="0.32"/>
+<rect x="104" y="222" width="260" height="128" class="c-rear stroke-none" fill-opacity="0.38"/>
+<rect x="104" y="350" width="260" height="24" class="c-rear stroke-none" fill-opacity="0.38"/>
+<rect x="104" y="374" width="260" height="16" class="c-rear stroke-none" fill-opacity="0.44"/>
+<rect x="80" y="70" width="24" height="304" class="c-board" stroke-width="0.6"/>
+<rect x="276" y="70" width="24" height="12" class="c-board" stroke-width="0.6"/>
+<rect x="104" y="82" width="260" height="24" class="c-board" stroke-width="0.6"/>
+<rect x="214" y="198" width="150" height="24" class="c-board" stroke-width="0.6"/>
+<rect x="104" y="350" width="260" height="24" class="c-board" stroke-width="0.6"/>
+</g>
+<rect x="24" y="70" width="340" height="320" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="4 3"/>
+<polyline points="362,152 159,152 159,286 350.07,286" class="c-rear fill-none" stroke-width="2.4" stroke-dasharray="7 4" stroke-linejoin="round"/>
+<polygon points="356,286 347.2,290.49 347.2,281.51" class="c-rear stroke-none"/>
+<circle cx="159" cy="152" r="4" class="c-rear stroke-none"/>
+<circle cx="159" cy="286" r="4" class="c-rear stroke-none"/>
+<line x1="334" y1="106" x2="379" y2="106" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="334" y1="198" x2="379" y2="198" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="376" y1="109" x2="376" y2="195" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="376,198 373.73,193.54 378.27,193.54" class="c-dim stroke-none"/>
+<polygon points="376,106 378.27,110.46 373.73,110.46" class="c-dim stroke-none"/>
+<text x="380" y="156" class="c-dim t-s stroke-none">h_i = 46</text>
+<line x1="334" y1="222" x2="379" y2="222" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="334" y1="350" x2="379" y2="350" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="376" y1="225" x2="376" y2="347" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="376,350 373.73,345.54 378.27,345.54" class="c-dim stroke-none"/>
+<polygon points="376,222 378.27,226.46 373.73,226.46" class="c-dim stroke-none"/>
+<text x="380" y="290" class="c-dim t-s stroke-none">h_i+1 = 64</text>
+<text x="380" y="172" class="c-dim t-s stroke-none">(칸 4)</text>
+<text x="380" y="306" class="c-dim t-s stroke-none">(칸 5)</text>
+<line x1="107" y1="210" x2="211" y2="210" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="214,210 209.54,212.27 209.54,207.73" class="c-dim stroke-none"/>
+<polygon points="104,210 108.46,207.73 108.46,212.27" class="c-dim stroke-none"/>
+<text x="167" y="202" class="c-dim t-m t-b stroke-none">g = 55</text>
+<line x1="107" y1="336" x2="156" y2="336" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="159,336 154.54,338.27 154.54,333.73" class="c-dim stroke-none"/>
+<polygon points="104,336 108.46,333.73 108.46,338.27" class="c-dim stroke-none"/>
+<text x="131.5" y="332" class="c-dim t-s stroke-none" text-anchor="middle">g/2</text>
+<text x="169" y="249" class="c-rear t-m t-b stroke-none">67mm</text>
+<text x="169" y="265" class="c-mute t-s stroke-none">(세로 선분)</text>
+<text x="224" y="146" class="c-ink t-s stroke-none">칸 4 중심선 (가로)</text>
+<text x="224" y="280" class="c-ink t-s stroke-none">칸 5 중심선 (가로)</text>
+<text x="76" y="408" class="c-mute t-s stroke-none">배플</text>
+<text x="220" y="234" class="c-mute t-s stroke-none">칸막이 P4 끝</text>
+<text x="474" y="92" class="c-ink t-m t-b stroke-none">혼 길이 = 모든 중심선 선분의 합</text>
+<text x="474" y="116" class="c-ink t-s stroke-none">칸마다 가로 선분(칸 높이의 가운데)과</text>
+<text x="474" y="134" class="c-ink t-s stroke-none">꺾임마다 세로 선분을 차례로 더합니다.</text>
+<text x="474" y="172" class="c-ink t-m t-b stroke-none">g = (h_i + h_i+1) / 2</text>
+<text x="474" y="190" class="c-mute t-s stroke-none">(설계 프로그램 규칙)</text>
+<text x="474" y="214" class="c-ink t-s stroke-none">이 그림(기본값 칸 4→5):</text>
+<text x="474" y="232" class="c-ink t-s stroke-none">g = (46 + 64) / 2 = 55mm</text>
+<text x="474" y="250" class="c-ink t-s stroke-none">세로 선분 = 199 − 132 = 67mm</text>
+<text x="474" y="268" class="c-ink t-s stroke-none">꺾임 중심선은 배플에서 g/2 = 27.5mm</text>
+<text x="474" y="286" class="c-ink t-s stroke-none">전체 합 L = 1.505m</text>
+<rect x="504.32" y="334.32" width="30.96" height="34.92" class="c-chamber stroke-none"/>
+<rect x="539.6" y="334.32" width="67.68" height="6.12" class="c-rear stroke-none" fill-opacity="0.14"/>
+<rect x="539.6" y="340.44" width="67.68" height="4.32" class="c-rear stroke-none" fill-opacity="0.14"/>
+<rect x="539.6" y="344.76" width="67.68" height="8.28" class="c-rear stroke-none" fill-opacity="0.2"/>
+<rect x="539.6" y="353.04" width="67.68" height="4.32" class="c-rear stroke-none" fill-opacity="0.2"/>
+<rect x="539.6" y="357.36" width="67.68" height="11.88" class="c-rear stroke-none" fill-opacity="0.26"/>
+<rect x="504.32" y="369.24" width="102.96" height="4.32" class="c-rear stroke-none" fill-opacity="0.26"/>
+<rect x="504.32" y="373.56" width="102.96" height="16.56" class="c-rear stroke-none" fill-opacity="0.32"/>
+<rect x="504.32" y="390.12" width="102.96" height="4.32" class="c-rear stroke-none" fill-opacity="0.32"/>
+<rect x="504.32" y="394.44" width="102.96" height="23.04" class="c-rear stroke-none" fill-opacity="0.38"/>
+<rect x="504.32" y="417.48" width="102.96" height="4.32" class="c-rear stroke-none" fill-opacity="0.38"/>
+<rect x="504.32" y="421.8" width="102.96" height="32.04" class="c-rear stroke-none" fill-opacity="0.44"/>
+<rect x="500" y="330" width="111.6" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="500" y="453.84" width="111.6" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="500" y="334.32" width="4.32" height="87.48" class="c-board" stroke-width="0.6"/>
+<rect x="607.28" y="334.32" width="4.32" height="119.52" class="c-board" stroke-width="0.6"/>
+<rect x="535.28" y="340.44" width="4.32" height="28.8" class="c-board" stroke-width="0.6"/>
+<rect x="539.6" y="340.44" width="60.48" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="549.68" y="353.04" width="57.6" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="504.32" y="369.24" width="88.56" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="524.12" y="390.12" width="83.16" height="4.32" class="c-board" stroke-width="0.6"/>
+<rect x="504.32" y="417.48" width="75.24" height="4.32" class="c-board" stroke-width="0.6"/>
+<polyline points="535.28,337.38 603.68,337.38 603.68,348.9 544.64,348.9 544.64,363.3 600.08,363.3 600.08,381.84 514.22,381.84 514.22,405.96 593.42,405.96 593.42,437.82 500,437.82" class="c-rear fill-none" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<rect x="489.92" y="367.08" width="61.2" height="57.6" class="c-ink fill-none" stroke-width="1.2"/>
+<text x="621.6" y="350" class="c-mute t-s stroke-none">확대한 곳</text>
+<text x="621.6" y="366" class="c-mute t-s stroke-none">(왼쪽 = 앞)</text>
+<text x="24" y="30" class="c-ink t-m t-b stroke-none">꺾임 하나를 크게 — 위 칸에서 아래 칸으로 넘어가는 중심선</text>
+<text x="24" y="50" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH) 치수로 그림</text>
+</svg>

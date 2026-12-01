@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" class="fig" role="img" aria-labelledby="t-5-1"><title id="t-5-1">그림 5-1. 공기실은 용수철, 스로트는 혼 입구 저항</title>
+<text x="24" y="26" class="c-ink stroke-none t-m t-b">물리 그림 (옆에서 본 단면)</text>
+<polygon points="200,74 366,74 366,330 362,320.4 358,310.9 354,301.5 350,292.3 346,283.3 342,274.4 338,265.7 334,257.2 330,248.8 326,240.6 322,232.6 318,224.7 314,217 310,209.5 306,202.2 302,195.1 298,188.1 294,181.4 290,174.8 286,168.4 282,162.3 278,156.3 274,150.6 270,145.1 266,139.8 262,134.7 258,129.9 254,125.3 250,120.9 246,116.9 242,113.1 238,109.6 234,106.4 230,103.5 226,101 222,98.9 218,97.3 214,96.2 212,96 200,96" class="c-rear stroke-none" fill-opacity="0.16" stroke-linejoin="round"/>
+<path d="M366 330L362 320.4L358 310.9L354 301.5L350 292.3L346 283.3L342 274.4L338 265.7L334 257.2L330 248.8L326 240.6L322 232.6L318 224.7L314 217L310 209.5L306 202.2L302 195.1L298 188.1L294 181.4L290 174.8L286 168.4L282 162.3L278 156.3L274 150.6L270 145.1L266 139.8L262 134.7L258 129.9L254 125.3L250 120.9L246 116.9L242 113.1L238 109.6L234 106.4L230 103.5L226 101L222 98.9L218 97.3L214 96.2L212 96" class="c-rear fill-none" stroke-width="1.2" stroke-dasharray="4 3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="48" y="74" width="152" height="256" class="c-chamber stroke-none" fill-opacity="0.75"/>
+<rect x="36" y="62" width="12" height="280" class="c-board stroke-none"/>
+<rect x="36" y="62" width="330" height="12" class="c-board stroke-none"/>
+<rect x="36" y="330" width="176" height="12" class="c-board stroke-none"/>
+<rect x="200" y="96" width="12" height="234" class="c-board stroke-none"/>
+<polygon points="48,147 84,187 84,223 48,263" class="c-ink fill-none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="84" y="189" width="20" height="32" class="c-board stroke-none"/>
+<text x="52" y="132" class="c-ink stroke-none t-s">유닛 콘</text>
+<path d="M106 205L114 205L118.2 194L126.7 216L135.1 194L143.6 216L152 194L160.4 216L168.9 194L177.3 216L185.8 194L190 205L198 205" class="c-ink fill-none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="236" class="c-ink stroke-none t-s t-b">공기 용수철</text>
+<text x="100" y="252" class="c-ink stroke-none t-s">C = V/ρc²</text>
+<text x="150" y="116" class="c-ink stroke-none t-m t-b" text-anchor="middle">공기실</text>
+<path d="M96 150L98.1 149.6L100.2 149.3L102.3 148.9L104.4 148.4L106.4 147.9L108.4 147.4L110.3 146.8L112.2 146.1L114 145.3L115.8 144.4L117.5 143.4L119.1 142.3L120.6 141.1L122.1 139.8L123.5 138.5L124.8 137L126.1 135.4L127.3 133.8L128.5 132.1L129.7 130.3L130.8 128.5L131.8 126.7L132.9 124.8L133.9 122.9L135 121.1L136.1 119.2L137.2 117.4L138.3 115.6L139.4 113.9L140.7 112.2L141.9 110.6L143.2 109.1L144.6 107.7L146.1 106.4L146.5 106.1L148.2 105L149.8 104L151.6 103.1L153.4 102.3L155.3 101.6L157.3 101L159.3 100.5L161.3 100.1L163.4 99.8L165.5 99.5L167.6 99.3L169.8 99L172 98.9L174.1 98.7L176.3 98.5L178.5 98.2L180.6 98L182.7 97.6L184.7 97.3L186.8 96.8L188.7 96.2L190.6 95.6L192.5 94.8L194.3 94L196 93L197.6 92L199.2 90.8L200.8 89.5L202.2 88.1L203.6 86.6L205 85.1L206.3 83.5L207.6 81.8L205.4 82.1L207.5 81.7L209.6 81.2L211.7 80.7L213.8 80.1L216 79.6L218.1 79.1L220.2 78.7L222.3 78.2L224.4 77.9L226.5 77.7L228.5 77.5L230.5 77.5L232.5 77.5L234.5 77.7L236.5 78.1L238.4 78.5L240.3 79.1L242.2 79.7L244.1 80.5L245.9 81.4L247.7 82.5L249.5 83.5L251.3 84.7L253.1 85.9L254.8 87.2L256.6 88.5L258.3 89.9L260.1 91.2L261.8 92.5L263.6 93.7L265.4 94.9L267.2 96.1L269 97.1L267 96.3L268.3 97.9L269.7 99.4L271.1 100.8L272.6 102.1L274.2 103.3L275.8 104.5L277.5 105.5L279.3 106.4L281.1 107.2L283.1 107.9L285 108.5L287 109L289.1 109.5L291.2 109.9L293.3 110.3L295.5 110.7L297.6 111L299.8 111.4L302 111.7L304.1 112.1L306.2 112.5L308.3 113L310.3 113.5L312.3 114.1L314.2 114.8L316 115.6L317.8 116.5L319.5 117.5L321.2 118.6L322.7 119.8L324.2 121.1L325.7 122.5L327 124L328.3 125.6L329.6 127.3L330.8 129L332 130.8L333.1 132.6L334.2 134.5L335.3 136.4L336.4 138.3L337.5 140.2L338.6 142" class="c-rear fill-none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="330" y1="132" x2="345.5" y2="146.1" class="c-rear fill-none" stroke-width="3"/>
+<polygon points="352,152 340.5,148.3 347.2,140.9" class="c-rear stroke-none" stroke-linejoin="round"/>
+<g opacity="0.55">
+<path d="M100 298L102 302.1L104 302.7L106 299.2L108 294.7L110 293L112 295.7L114 300.3L116 303L118 301.3L120 296.8L122 293.3L124 293.9L126 298L128 302.1L130 302.7L132 299.2L134 294.7L136 293L138 295.7L140 300.3L142 303L144 301.3L146 296.8L148 293.3L150 293.9L152 298L154 302.1L156 302.7L158 299.2L160 294.7L162 293L164 295.7L166 300.3L168 303L170 301.3L172 296.8L174 293.3L176 293.9" class="c-rear fill-none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 298 C194 298 194 318 176 318 L112 318" class="c-rear fill-none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="130" y1="318" x2="111.2" y2="318" class="c-rear fill-none" stroke-width="2.4"/>
+<polygon points="104,318 113,314 113,322.1" class="c-rear stroke-none" stroke-linejoin="round"/>
+<text x="96" y="282" class="c-rear stroke-none t-s t-b">높은 음(짧은 파형)</text>
+<line x1="256" y1="44" x2="219.1" y2="72.1" class="c-ink fill-none" stroke-width="1.2"/>
+<polygon points="214,76 218.2,68.3 222.5,74" class="c-ink stroke-none" stroke-linejoin="round"/>
+<text x="214" y="40" class="c-ink stroke-none t-s t-b">스로트 = 혼 입구 저항  R = ρc/S0</text>
+<text x="340" y="200" class="c-rear stroke-none t-s t-b" text-anchor="middle">혼 통로</text>
+<text x="340" y="216" class="c-rear stroke-none t-s" text-anchor="middle">→ 개구</text>
+<text x="216" y="262" class="c-rear stroke-none t-s t-b">낮은 음(긴 파형)</text>
+<text x="216" y="278" class="c-rear stroke-none t-s">스로트 지나 혼으로</text>
+<text x="24" y="370" class="c-ink stroke-none t-s">낮은 음: 공기가 스로트를 지나 혼으로 흘러 들어감 (진한 주황)</text>
+<text x="24" y="388" class="c-ink stroke-none t-s">높은 음: 공기실 안에서 눌렸다 펴지기만 함 (옅은 주황)</text>
+<text x="410" y="26" class="c-ink stroke-none t-m t-b">등가 회로</text>
+<line x1="456" y1="92" x2="628" y2="92" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="456" y1="262" x2="628" y2="262" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="456" y1="92" x2="456" y2="158" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="456" y1="196" x2="456" y2="262" class="c-ink fill-none" stroke-width="1.8"/>
+<circle cx="456" cy="177" r="19" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="456" y1="190" x2="456" y2="169.4" class="c-ink fill-none" stroke-width="1.8"/>
+<polygon points="456,163 459.6,171 452.4,171" class="c-ink stroke-none" stroke-linejoin="round"/>
+<text x="456" y="288" class="c-ink stroke-none t-s" text-anchor="middle">콘 속도원 U</text>
+<text x="456" y="304" class="c-mute stroke-none t-s" text-anchor="middle">(콘이 미는 공기)</text>
+<line x1="542" y1="92" x2="542" y2="170" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="542" y1="184" x2="542" y2="262" class="c-ink fill-none" stroke-width="1.8"/>
+<line x1="524" y1="170" x2="560" y2="170" class="c-ink fill-none" stroke-width="3"/>
+<line x1="524" y1="184" x2="560" y2="184" class="c-ink fill-none" stroke-width="3"/>
+<rect x="508" y="146" width="68" height="62" rx="6" class="c-chamber stroke-none" fill-opacity="0.35"/>
+<text x="518" y="136" class="c-ink stroke-none t-s t-b">C = V/ρc²</text>
+<text x="542" y="226" class="c-ink stroke-none t-s" text-anchor="middle">공기실</text>
+<path d="M628 92L628 150L638 156L618 165L638 174L618 183L638 192L618 201L628 210L628 262" class="c-rear fill-none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="648" y="168" class="c-ink stroke-none t-s t-b">R = ρc/S0</text>
+<text x="648" y="184" class="c-rear stroke-none t-s">혼 (스로트)</text>
+<line x1="654" y1="200" x2="654" y2="231.6" class="c-rear fill-none" stroke-width="2"/>
+<polygon points="654,238 650.4,230 657.6,230" class="c-rear stroke-none" stroke-linejoin="round"/>
+<text x="662" y="228" class="c-rear stroke-none t-s t-b">U_R</text>
+<text x="410" y="326" class="c-ink stroke-none t-s t-b">R에 흐르는 몫 U_R = 혼으로 가는 소리</text>
+<text x="410" y="344" class="c-ink stroke-none t-s">U_R / U = 1 / (1 + jωRC)  → 1차 로우패스</text>
+<text x="410" y="362" class="c-ink stroke-none t-s">높은 음일수록 C(공기실) 쪽으로 흐름</text>
+<text x="410" y="388" class="c-ink stroke-none t-m t-b">f = c·S0/(2πV) ≈ 5.5·S0/V</text>
+<text x="412" y="406" class="c-mute stroke-none t-s">(이상화 꺾임, S0: cm², V: L)</text>
+<line x1="392" y1="16" x2="392" y2="410" class="c-grid fill-none" stroke-width="1"/>
+<text x="24" y="430" class="tag c-mute stroke-none t-s">개념도(실측 아님)</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" class="fig" role="img" aria-labelledby="t-16-5">
+<title id="t-16-5">그림 16-5. 유닛 테: 얹기 / 턱 가공 / 이중 배플 (단면)</title>
+<rect x="86" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="86" y="116" width="24" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="86" y="300" width="24" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="84" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="76" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="78,146 112.3,200 112.3,240 78,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="112.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="16" y="50" class="c-ink t-m t-b stroke-none">① 얹기 (프로그램 기본)</text>
+<line x1="42" y1="78" x2="71.57" y2="116.53" class="c-bad fill-none" stroke-width="2"/>
+<polygon points="75,121 66.52,116.95 73.29,111.76" class="c-bad stroke-none"/>
+<text x="16" y="74" class="c-bad t-s t-b stroke-none">단차 → 고음 회절</text>
+<rect x="326" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<polygon points="326,116 350,116 350,140 336,140 336,119 326,119" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<polygon points="336,300 350,300 350,336 326,336 326,321 336,321" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="334" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="326" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="328,146 362.3,200 362.3,240 328,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="362.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="256" y="50" class="c-ink t-m t-b stroke-none">② 턱 가공</text>
+<line x1="328" y1="117.5" x2="298" y2="79" class="c-warn fill-none" stroke-width="1.2"/>
+<circle cx="328" cy="117.5" r="2.5" class="c-warn stroke-none"/>
+<text x="256" y="74" class="c-warn t-s t-b stroke-none">턱 위 배플 약 2mm (부록 A)</text>
+<line x1="326" y1="338" x2="326" y2="351" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="336" y1="338" x2="336" y2="351" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="326" y1="348" x2="336" y2="348" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="324" y1="351" x2="328" y2="345" class="c-dim fill-none" stroke-width="1"/>
+<line x1="334" y1="351" x2="338" y2="345" class="c-dim fill-none" stroke-width="1"/>
+<text x="340" y="352" class="c-dim t-s stroke-none">턱 깊이</text>
+<text x="266" y="370" class="c-warn t-s stroke-none">자석 여유 65 → 60mm (턱 깊이만큼 줄어듦)</text>
+<rect x="566" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="566" y="116" width="24" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="566" y="300" width="24" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="554" y="92" width="12" height="27" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="554" y="321" width="12" height="15" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="564" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="556" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="558,146 592.3,200 592.3,240 558,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="592.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="496" y="50" class="c-ink t-m t-b stroke-none">③ 이중 배플</text>
+<text x="550" y="358" class="c-ink t-s stroke-none">앞판 구멍 φ101</text>
+<text x="550" y="374" class="c-ink t-s stroke-none">원래 배플 구멍 φ80</text>
+<line x1="554" y1="82" x2="566" y2="82" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="552" y1="85" x2="556" y2="79" class="c-dim fill-none" stroke-width="1"/>
+<line x1="564" y1="85" x2="568" y2="79" class="c-dim fill-none" stroke-width="1"/>
+<text x="550" y="76" class="c-ink t-s stroke-none" text-anchor="end">앞판</text>
+<text x="496" y="400" class="c-ink t-s stroke-none">외형 깊이 + 앞판 두께</text>
+<text x="496" y="417" class="c-ink t-s stroke-none">개구 자리도 앞판에서 비움</text>
+<text x="496" y="434" class="c-ink t-s stroke-none">자석 여유 그대로</text>
+<text x="16" y="400" class="c-mute t-s stroke-none">유닛 위치 계산의 기준</text>
+<text x="16" y="417" class="c-mute t-s stroke-none">(부록 A: 플랜지 윗단 14mm)</text>
+<text x="10" y="24" class="c-mute t-s stroke-none">같은 축척 · 배플 12 · 구멍 φ80 · 테 φ100 · 테·가스켓 두께는 개략</text>
+<text x="470" y="24" class="c-ok t-m t-b stroke-none">부록 A 예제는 ③ 권장</text>
+<line x1="90" y1="520" x2="600" y2="520" class="c-grid fill-none" stroke-width="1"/>
+<line x1="90" y1="460" x2="90" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="90" y="534" class="c-mute t-s stroke-none" text-anchor="middle">3k</text>
+<line x1="227.32" y1="460" x2="227.32" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="227.32" y="534" class="c-mute t-s stroke-none" text-anchor="middle">5k</text>
+<line x1="413.66" y1="460" x2="413.66" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="413.66" y="534" class="c-mute t-s stroke-none" text-anchor="middle">10k</text>
+<line x1="600" y1="460" x2="600" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="600" y="534" class="c-mute t-s stroke-none" text-anchor="middle">20k</text>
+<polyline points="90,486 94.25,489.01 98.5,491.53 102.75,493.14 107,493.65 111.25,493.13 115.5,491.89 119.75,490.36 124,489.03 128.25,488.29 132.5,488.31 136.75,489.04 141,490.19 145.25,491.33 149.5,491.96 153.75,491.71 158,490.37 162.25,488 166.5,484.92 170.75,481.6 175,478.62 179.25,476.46 183.5,475.46 187.75,475.67 192,476.92 196.25,478.8 200.5,480.83 204.75,482.53 209,483.58 213.25,483.88 217.5,483.58 221.75,483 226,482.62 230.25,482.85 234.5,483.99 238.75,486.11 243,489 247.25,492.27 251.5,495.36 255.75,497.74 260,498.99 264.25,498.91 268.5,497.56 272.75,495.27 277,492.51 281.25,489.81 285.5,487.61 289.75,486.18 294,485.53 298.25,485.44 302.5,485.53 306.75,485.36 311,484.56 315.25,482.95 319.5,480.59 323.75,477.77 328,474.97 332.25,472.72 336.5,471.52 340.75,471.66 345,473.2 349.25,475.9 353.5,479.34 357.75,482.97 362,486.24 366.25,488.76 370.5,490.35 374.75,491.08 379,491.25 383.25,491.26 387.5,491.53 391.75,492.37 396,493.86 400.25,495.83 404.5,497.94 408.75,499.68 413,500.55 417.25,500.18 421.5,498.41 425.75,495.36 430,491.39 434.25,487.04 438.5,482.9 442.75,479.49 447,477.12 451.25,475.88 455.5,475.58 459.75,475.87 464,476.3 468.25,476.48 472.5,476.18 476.75,475.39 481,474.33 485.25,473.41 489.5,473.1 493.75,473.82 498,475.81 502.25,479.06 506.5,483.31 510.75,488.06 515,492.72 519.25,496.71 523.5,499.57 527.75,501.1 532,501.34 536.25,500.6 540.5,499.3 544.75,497.92 549,496.81 553.25,496.17 557.5,495.92 561.75,495.8 566,495.4 570.25,494.3 574.5,492.19 578.75,488.96 583,484.78 587.25,480.03 591.5,475.29 595.75,471.16 600,468.17" class="c-mute fill-none" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="90,486 94.25,486.15 98.5,486.3 102.75,486.45 107,486.59 111.25,486.73 115.5,486.87 119.75,487 124,487.13 128.25,487.25 132.5,487.36 136.75,487.47 141,487.57 145.25,487.66 149.5,487.73 153.75,487.8 158,487.86 162.25,487.91 166.5,487.95 170.75,487.98 175,487.99 179.25,488 183.5,487.99 187.75,487.98 192,487.95 196.25,487.91 200.5,487.86 204.75,487.8 209,487.73 213.25,487.65 217.5,487.56 221.75,487.46 226,487.35 230.25,487.24 234.5,487.12 238.75,486.99 243,486.85 247.25,486.72 251.5,486.57 255.75,486.43 260,486.28 264.25,486.13 268.5,485.98 272.75,485.83 277,485.68 281.25,485.54 285.5,485.39 289.75,485.25 294,485.11 298.25,484.98 302.5,484.86 306.75,484.74 311,484.62 315.25,484.52 319.5,484.42 323.75,484.34 328,484.26 332.25,484.19 336.5,484.13 340.75,484.08 345,484.04 349.25,484.02 353.5,484 357.75,484 362,484.01 366.25,484.03 370.5,484.06 374.75,484.1 379,484.15 383.25,484.21 387.5,484.28 391.75,484.36 396,484.45 400.25,484.55 404.5,484.66 408.75,484.78 413,484.9 417.25,485.03 421.5,485.16 425.75,485.3 430,485.44 434.25,485.59 438.5,485.73 442.75,485.88 447,486.03 451.25,486.18 455.5,486.33 459.75,486.48 464,486.62 468.25,486.76 472.5,486.9 476.75,487.03 481,487.16 485.25,487.28 489.5,487.39 493.75,487.49 498,487.59 502.25,487.67 506.5,487.75 510.75,487.82 515,487.88 519.25,487.92 523.5,487.96 527.75,487.98 532,488 536.25,488 540.5,487.99 544.75,487.97 549,487.94 553.25,487.9 557.5,487.85 561.75,487.78 566,487.71 570.25,487.63 574.5,487.53 578.75,487.43 583,487.33 587.25,487.21 591.5,487.09 595.75,486.96 600,486.82" class="c-rear fill-none" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="608" y="476" class="c-mute t-s stroke-none">얹기: 들쭉날쭉</text>
+<text x="608" y="494" class="c-rear t-s t-b stroke-none">매립: 평탄</text>
+<text x="90" y="450" class="c-ink t-m t-b stroke-none">풀레인지 = 트위터와 같은 조건 (3kHz 위)</text>
+<text x="84" y="494" class="c-mute t-s stroke-none" text-anchor="end">dB</text>
+<text x="710" y="550" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님)</text>
+</svg>

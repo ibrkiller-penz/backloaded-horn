@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" class="fig" role="img" aria-labelledby="t-sample">
+<title id="t-sample">견본: 계약서 §2 그림 클래스 색 확인용 (사이트에 싣지 않음)</title>
+<defs>
+  <pattern id="absorb-sample" width="8" height="8" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="4" r="1.4" class="c-absorb"/>
+  </pattern>
+</defs>
+<!-- 격자 -->
+<g class="c-grid fill-none" stroke-width="1">
+  <line x1="20" y1="40" x2="700" y2="40"/><line x1="20" y1="80" x2="700" y2="80"/><line x1="20" y1="120" x2="700" y2="120"/>
+</g>
+<!-- 채움 견본: 공기실, 판재, 흡음재 -->
+<rect x="20" y="150" width="120" height="70" class="c-chamber" stroke-width="1.5"/>
+<text x="80" y="240" class="t-s c-chamber" text-anchor="middle">c-chamber</text>
+<rect x="160" y="150" width="120" height="16" class="c-board"/>
+<rect x="160" y="204" width="120" height="16" class="c-board"/>
+<text x="220" y="240" class="t-s" text-anchor="middle">c-board</text>
+<rect x="300" y="150" width="120" height="70" fill="url(#absorb-sample)" class="c-mute fill-none" stroke-width="1"/>
+<rect x="300" y="150" width="120" height="70" fill="url(#absorb-sample)"/>
+<text x="360" y="240" class="t-s" text-anchor="middle">c-absorb (점무늬)</text>
+<!-- 선 견본 -->
+<path d="M20 60 C 120 20, 220 100, 320 60" class="c-front fill-none" stroke-width="2.5"/>
+<polygon points="320,60 308,52 308,68" class="c-front stroke-none"/>
+<text x="330" y="64" class="t-m c-front">c-front 앞소리</text>
+<path d="M20 100 C 120 60, 220 140, 320 100" class="c-rear fill-none" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="330" y="104" class="t-m c-rear">c-rear 뒷소리·혼</text>
+<line x1="470" y1="20" x2="470" y2="130" class="c-accent" stroke-width="2"/>
+<text x="476" y="30" class="t-s c-accent t-b">c-accent fx</text>
+<!-- 치수선 -->
+<g class="c-dim" stroke-width="0.8">
+  <line x1="440" y1="200" x2="560" y2="200"/>
+  <line x1="440" y1="192" x2="440" y2="208"/><line x1="560" y1="192" x2="560" y2="208"/>
+</g>
+<text x="500" y="195" class="t-s c-dim" text-anchor="middle">120 (c-dim)</text>
+<!-- 판정 -->
+<rect x="580" y="150" width="120" height="22" class="c-ok stroke-none" fill-opacity="0.18"/>
+<text x="590" y="166" class="t-s c-ok t-b">c-ok 초록</text>
+<text x="590" y="192" class="t-s c-warn t-b">c-warn 주황</text>
+<text x="590" y="216" class="t-s c-bad t-b">c-bad 빨강</text>
+<text x="20" y="20" class="t-l t-b c-ink">c-ink 본문 글자 (t-l, t-b)</text>
+<text x="20" y="280" class="t-s c-mute">c-mute 보조 글자</text>
+<text x="700" y="290" class="tag" text-anchor="end">개념도(실측 아님)</text>
+</svg>

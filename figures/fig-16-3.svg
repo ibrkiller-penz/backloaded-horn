@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 508" class="fig" role="img" aria-labelledby="t-16-3 d-16-3">
+<title id="t-16-3">그림 16-3. 새는 곳 지도와 필렛</title>
+<desc id="d-16-3">측면 단면에 틈이 생기기 쉬운 여섯 곳(칸막이와 측판 이음, 공기실 뒷벽 위아래, 배플 아래 끝, 터미널, 배선 구멍, 유닛 가스켓)을 빨간 점으로 표시하고, 모서리 확대 단면으로 틈 난 이음과 연속 본드·필렛을 비교.</desc>
+<text x="16" y="26" class="c-ink t-l t-b">틈 = 소리 지름길 → 연속 본드·필렛·실리콘</text>
+<rect x="124.2" y="59" width="184" height="15.6" class="c-rear stroke-none" fill-opacity="0.14"/><rect x="135.2" y="85.7" width="173" height="21.2" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="135.2" y="117.9" width="173" height="30.4" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="45" y="159.3" width="263.1" height="42.3" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="45" y="212.7" width="263.1" height="58.9" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="45" y="282.6" width="263.1" height="81.9" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="289.8" y="74.7" width="18.4" height="11" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="45" y="106.9" width="115.9" height="11" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="271.4" y="148.3" width="36.8" height="11" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="45" y="201.6" width="50.6" height="11" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="237.3" y="271.6" width="70.8" height="11" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="45" y="59" width="79.1" height="89.2" class="c-chamber stroke-none"/><rect x="34" y="48" width="285.2" height="11" class="c-board stroke-none"/><rect x="34" y="364.5" width="285.2" height="11" class="c-board stroke-none"/><rect x="34" y="59" width="11" height="223.6" class="c-board stroke-none"/><rect x="308.2" y="59" width="11" height="305.4" class="c-board stroke-none"/><rect x="124.2" y="74.7" width="11" height="73.6" class="c-board stroke-none"/><rect x="135.2" y="74.7" width="154.6" height="11" class="c-board stroke-none"/><rect x="161" y="106.9" width="147.2" height="11" class="c-board stroke-none"/><rect x="45" y="148.3" width="226.3" height="11" class="c-board stroke-none"/><rect x="95.6" y="201.6" width="212.5" height="11" class="c-board stroke-none"/><rect x="45" y="271.6" width="192.3" height="11" class="c-board stroke-none"/><rect x="34" y="48" width="285.2" height="327.5" class="c-ink fill-none" stroke-width="1" stroke-opacity="0.35"/><rect x="28.5" y="60.9" width="5.5" height="92" class="c-ink stroke-none" fill-opacity="0.75"/><polyline points="34,71 52.8,94.9 52.8,118.8 34,142.8" class="c-ink fill-none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="52.8" y="92.2" width="11.5" height="29.4" class="c-ink stroke-none" fill-opacity="0.75"/>
+<text x="34" y="393.5" class="c-mute t-s">← 앞(배플)</text>
+<text x="319.2" y="393.5" class="c-mute t-s" text-anchor="end">뒤 →</text>
+<circle cx="234.6" cy="112.4" r="5.5" class="c-bad stroke-none"/>
+<circle cx="234.6" cy="112.4" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="201.4" cy="207.2" r="5.5" class="c-bad stroke-none"/>
+<circle cx="201.4" cy="207.2" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="129.7" cy="148.3" r="5.5" class="c-bad stroke-none"/>
+<circle cx="129.7" cy="148.3" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="135.2" cy="80.2" r="5.5" class="c-bad stroke-none"/>
+<circle cx="135.2" cy="80.2" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="39.5" cy="282.6" r="5.5" class="c-bad stroke-none"/>
+<circle cx="39.5" cy="282.6" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="313.7" cy="95.8" r="5.5" class="c-bad stroke-none"/>
+<circle cx="313.7" cy="95.8" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="313.7" cy="117.9" r="5.5" class="c-bad stroke-none"/>
+<circle cx="313.7" cy="117.9" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="31.2" cy="151" r="5.5" class="c-bad stroke-none"/>
+<circle cx="31.2" cy="151" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="250.6" cy="100.4" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="250.6" y="104.9" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<circle cx="217.4" cy="195.2" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="217.4" y="199.7" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<circle cx="113.7" cy="162.3" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="113.7" y="166.8" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<circle cx="149.2" cy="68.2" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="149.2" y="72.7" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<circle cx="25.5" cy="300.6" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="25.5" y="305.1" class="c-bad t-s t-b" text-anchor="middle">3</text>
+<circle cx="331.7" cy="99.8" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="331.7" y="104.3" class="c-bad t-s t-b" text-anchor="middle">4</text>
+<circle cx="331.7" cy="123.9" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="331.7" y="128.4" class="c-bad t-s t-b" text-anchor="middle">5</text>
+<circle cx="17.2" cy="169" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="17.2" y="173.5" class="c-bad t-s t-b" text-anchor="middle">6</text>
+<text x="360" y="62" class="c-ink t-m t-b">틈 생기기 쉬운 곳</text>
+<circle cx="371" cy="84" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="88.5" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<text x="388" y="89" class="c-ink t-m">칸막이와 측판 이음 (띠 전체, 양쪽 측판)</text>
+<circle cx="371" cy="110" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="114.5" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<text x="388" y="115" class="c-ink t-m">공기실 뒷벽 아래(P3)·위쪽(P1 맞댐)</text>
+<circle cx="371" cy="136" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="140.5" class="c-bad t-s t-b" text-anchor="middle">3</text>
+<text x="388" y="141" class="c-ink t-m">배플 아래 끝 (P5와 만나는 곳)</text>
+<circle cx="371" cy="162" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="166.5" class="c-bad t-s t-b" text-anchor="middle">4</text>
+<text x="388" y="167" class="c-ink t-m">터미널 둘레</text>
+<circle cx="371" cy="188" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="192.5" class="c-bad t-s t-b" text-anchor="middle">5</text>
+<text x="388" y="193" class="c-ink t-m">배선 구멍 (선 통과 뒤 메움)</text>
+<circle cx="371" cy="214" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="218.5" class="c-bad t-s t-b" text-anchor="middle">6</text>
+<text x="388" y="219" class="c-ink t-m">유닛 가스켓 (유닛과 배플 사이)</text>
+<text x="360" y="252" class="c-mute t-s">지름 몇 mm 틈도 공기실·혼 압력을 빼서 저음을 잃음</text>
+<rect x="354" y="266" width="360" height="196" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="366" y="284" class="c-ink t-m t-b">모서리 확대 단면</text>
+<rect x="370" y="388" width="140" height="26" class="c-board stroke-none"/>
+<rect x="430" y="304" width="26" height="77" class="c-board stroke-none"/>
+<line x1="376" y1="384.5" x2="500" y2="384.5" class="c-bad fill-none" stroke-width="2" /><polygon points="508,384.5 499,388.8 499,380.2" class="c-bad stroke-none"/>
+<text x="440" y="438" class="c-bad t-m t-b" text-anchor="middle">나쁜 예: 이음에 틈</text>
+<line x1="486" y1="316" x2="498" y2="328" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="498" y1="316" x2="486" y2="328" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="546" y="388" width="150" height="26" class="c-board stroke-none"/>
+<rect x="608" y="304" width="26" height="84" class="c-board stroke-none"/>
+<line x1="608" y1="388" x2="634" y2="388" class="c-ok fill-none" stroke-width="4"/>
+<path d="M608 370 Q607 387 590 388 L608 388 Z" class="c-ok stroke-none"/>
+<path d="M634 370 Q635 387 652 388 L634 388 Z" class="c-ok stroke-none"/>
+<line x1="650" y1="380" x2="666" y2="354" class="c-ink fill-none" stroke-width="1"/>
+<text x="654" y="350" class="c-ink t-m t-b">필렛</text>
+<line x1="590" y1="382" x2="568" y2="354" class="c-ink fill-none" stroke-width="1"/>
+<text x="578" y="350" class="c-ink t-s" text-anchor="end">연속 본드</text>
+<text x="620" y="438" class="c-ok t-m t-b" text-anchor="middle">좋은 예</text>
+<polyline points="673,322 678.6,327.6 688.4,315.7" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706" y="284" class="tag" text-anchor="end">개념도(실측 아님)</text>
+<text x="16" y="496" class="c-mute t-s">측판 B를 덮기 전에 측판 A 쪽 안쪽 모서리에 필렛을 먼저 남겨 둡니다. 조립 뒤에는 밖에서 이음매를 따라 틈을 확인합니다.</text>
+</svg>

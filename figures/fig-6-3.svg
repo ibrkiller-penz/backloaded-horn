@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" class="fig" role="img" aria-labelledby="t-6-3"><title id="t-6-3">그림 6-3. 같은 길이, 다른 확대율 → 다른 첫 공진</title>
+<text x="28" y="26" class="c-ink stroke-none t-m t-b">펼친 관 (왼쪽 막힘, 오른쪽 열림)</text>
+<rect x="30" y="65" width="10" height="38" class="c-board stroke-none"/>
+<rect x="40" y="69" width="340" height="30" class="c-rear" fill-opacity="0.2" stroke-width="1.6"/>
+<text x="40" y="59" class="c-ink stroke-none t-m">곧은 관 (단면 일정)</text>
+<polygon points="40,181 43.4,180.9 46.8,180.7 50.2,180.6 53.6,180.4 57,180.3 60.4,180.1 63.8,180 67.2,179.8 70.6,179.6 74,179.5 77.4,179.3 80.8,179.2 84.2,179 87.6,178.8 91,178.7 94.4,178.5 97.8,178.3 101.2,178.2 104.6,178 108,177.8 111.4,177.6 114.8,177.5 118.2,177.3 121.6,177.1 125,176.9 128.4,176.7 131.8,176.5 135.2,176.4 138.6,176.2 142,176 145.4,175.8 148.8,175.6 152.2,175.4 155.6,175.2 159,175 162.4,174.8 165.8,174.6 169.2,174.4 172.6,174.2 176,173.9 179.4,173.7 182.8,173.5 186.2,173.3 189.6,173.1 193,172.9 196.4,172.6 199.8,172.4 203.2,172.2 206.6,172 210,171.7 213.4,171.5 216.8,171.2 220.2,171 223.6,170.8 227,170.5 230.4,170.3 233.8,170 237.2,169.8 240.6,169.5 244,169.3 247.4,169 250.8,168.7 254.2,168.5 257.6,168.2 261,167.9 264.4,167.7 267.8,167.4 271.2,167.1 274.6,166.8 278,166.6 281.4,166.3 284.8,166 288.2,165.7 291.6,165.4 295,165.1 298.4,164.8 301.8,164.5 305.2,164.2 308.6,163.9 312,163.6 315.4,163.3 318.8,163 322.2,162.6 325.6,162.3 329,162 332.4,161.7 335.8,161.3 339.2,161 342.6,160.6 346,160.3 349.4,160 352.8,159.6 356.2,159.3 359.6,158.9 363,158.5 366.4,158.2 369.8,157.8 373.2,157.4 376.6,157.1 380,156.7 380,235.3 376.6,234.9 373.2,234.6 369.8,234.2 366.4,233.8 363,233.5 359.6,233.1 356.2,232.7 352.8,232.4 349.4,232 346,231.7 342.6,231.4 339.2,231 335.8,230.7 332.4,230.3 329,230 325.6,229.7 322.2,229.4 318.8,229 315.4,228.7 312,228.4 308.6,228.1 305.2,227.8 301.8,227.5 298.4,227.2 295,226.9 291.6,226.6 288.2,226.3 284.8,226 281.4,225.7 278,225.4 274.6,225.2 271.2,224.9 267.8,224.6 264.4,224.3 261,224.1 257.6,223.8 254.2,223.5 250.8,223.3 247.4,223 244,222.7 240.6,222.5 237.2,222.2 233.8,222 230.4,221.7 227,221.5 223.6,221.2 220.2,221 216.8,220.8 213.4,220.5 210,220.3 206.6,220 203.2,219.8 199.8,219.6 196.4,219.4 193,219.1 189.6,218.9 186.2,218.7 182.8,218.5 179.4,218.3 176,218.1 172.6,217.8 169.2,217.6 165.8,217.4 162.4,217.2 159,217 155.6,216.8 152.2,216.6 148.8,216.4 145.4,216.2 142,216 138.6,215.8 135.2,215.6 131.8,215.5 128.4,215.3 125,215.1 121.6,214.9 118.2,214.7 114.8,214.5 111.4,214.4 108,214.2 104.6,214 101.2,213.8 97.8,213.7 94.4,213.5 91,213.3 87.6,213.2 84.2,213 80.8,212.8 77.4,212.7 74,212.5 70.6,212.4 67.2,212.2 63.8,212 60.4,211.9 57,211.7 53.6,211.6 50.2,211.4 46.8,211.3 43.4,211.1 40,211" class="c-rear" fill-opacity="0.2" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="30" y="177" width="10" height="38" class="c-board stroke-none"/>
+<text x="40" y="140" class="c-ink stroke-none t-m">지수 혼 (m 1.133/m, 개구/스로트 6.9)</text>
+<line x1="45.6" y1="262" x2="374.4" y2="262" class="c-dim fill-none" stroke-width="1"/>
+<polygon points="380,262 373,265.2 373,258.9" class="c-dim stroke-none" stroke-linejoin="round"/>
+<polygon points="40,262 47,258.9 47,265.2" class="c-dim stroke-none" stroke-linejoin="round"/>
+<line x1="40" y1="254" x2="40" y2="270" class="c-dim fill-none" stroke-width="1"/>
+<line x1="380" y1="254" x2="380" y2="270" class="c-dim fill-none" stroke-width="1"/>
+<text x="210" y="280" class="c-dim stroke-none t-m" text-anchor="middle">길이 1.7m 동일</text>
+<text x="430" y="26" class="c-ink stroke-none t-m t-b">첫 공진 f1</text>
+<rect x="430" y="77" width="157.6" height="26" class="c-mute stroke-none" fill-opacity="0.6"/>
+<text x="593.6" y="95" class="c-ink stroke-none t-l t-b">50Hz</text>
+<text x="430" y="70" class="c-ink stroke-none t-s">c/4L (곧은 관)</text>
+<rect x="430" y="189" width="224.3" height="26" class="c-rear stroke-none" fill-opacity="0.85"/>
+<text x="660.3" y="207" class="c-ink stroke-none t-l t-b">72Hz</text>
+<text x="430" y="182" class="c-ink stroke-none t-s">Webster 식 (이상 지수 혼)</text>
+<line x1="430" y1="236" x2="430" y2="242" class="c-mute fill-none" stroke-width="1"/>
+<text x="430" y="256" class="c-mute stroke-none t-s" text-anchor="middle">0</text>
+<line x1="492.5" y1="236" x2="492.5" y2="242" class="c-mute fill-none" stroke-width="1"/>
+<text x="492.5" y="256" class="c-mute stroke-none t-s" text-anchor="middle">20</text>
+<line x1="555" y1="236" x2="555" y2="242" class="c-mute fill-none" stroke-width="1"/>
+<text x="555" y="256" class="c-mute stroke-none t-s" text-anchor="middle">40</text>
+<line x1="617.5" y1="236" x2="617.5" y2="242" class="c-mute fill-none" stroke-width="1"/>
+<text x="617.5" y="256" class="c-mute stroke-none t-s" text-anchor="middle">60</text>
+<line x1="680" y1="236" x2="680" y2="242" class="c-mute fill-none" stroke-width="1"/>
+<text x="680" y="256" class="c-mute stroke-none t-s" text-anchor="middle">80</text>
+<line x1="430" y1="236" x2="680" y2="236" class="c-mute fill-none" stroke-width="1"/>
+<text x="555" y="274" class="c-mute stroke-none t-s" text-anchor="middle">Hz</text>
+<line x1="587.6" y1="124" x2="648.2" y2="164" class="c-rear fill-none" stroke-width="2"/>
+<polygon points="654.3,168 644.5,166.4 649,159.7" class="c-rear stroke-none" stroke-linejoin="round"/>
+<text x="579.6" y="146" class="c-rear stroke-none t-m t-b" text-anchor="end">확대될수록</text>
+<text x="579.6" y="163" class="c-rear stroke-none t-m t-b" text-anchor="end">첫 공진이 올라감</text>
+<text x="40" y="310" class="c-ink stroke-none t-m t-b">개구/스로트 면적비</text>
+<text x="40" y="340" class="c-ink stroke-none t-m t-b">f1 / f¼ (이상 계산)</text>
+<text x="270" y="310" class="c-ink stroke-none t-m" text-anchor="middle">5</text>
+<text x="270" y="340" class="c-rear stroke-none t-m t-b" text-anchor="middle">1.35</text>
+<text x="380" y="310" class="c-ink stroke-none t-m" text-anchor="middle">6.9</text>
+<text x="380" y="340" class="c-rear stroke-none t-m t-b" text-anchor="middle">1.42</text>
+<text x="490" y="310" class="c-ink stroke-none t-m" text-anchor="middle">11.4</text>
+<text x="490" y="340" class="c-rear stroke-none t-m t-b" text-anchor="middle">1.54</text>
+<line x1="40" y1="320" x2="560" y2="320" class="c-grid fill-none" stroke-width="1"/>
+<text x="40" y="366" class="c-mute stroke-none t-s">(f¼ = c/4L 기준. 6.9 = FE88-Sol 예제, 11.4 = 나가오카 D-55)</text>
+<text x="40" y="398" class="c-ink stroke-none t-m">반대로 공기실의 컴플라이언스와 개구 끝 보정은 실제 첫 공진을 다시 내린다</text>
+<text x="40" y="418" class="c-ink stroke-none t-m">→ 실제 값은 시뮬레이션(Hornresp)·측정으로 확인</text>
+<text x="8" y="460" class="tag c-mute stroke-none t-s">이상 계산 — 손실 없음, 스로트 막힘(속도 0)·개구 압력 0, 끝 보정 없음, c = 343</text>
+</svg>

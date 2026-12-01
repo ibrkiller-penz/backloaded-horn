@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" class="fig" role="img" aria-labelledby="t-4-1">
+<title id="t-4-1">그림 4-1. 상자 다섯 가지 나란히</title>
+<rect x="26" y="60" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="26" y="234" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="112" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="26" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="29" y="84" width="3" height="40" class="c-ink" stroke-width="0.4"/>
+<polygon points="32,86 44,98 44,110 32,122" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="44" y="97" width="8" height="14" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<path d="M 60 104 C 96 94, 102 174, 72 184 C 52 190, 50 154, 66 148" class="c-rear fill-none" stroke-width="2"/>
+<polygon points="66,148 60.21,154.89 57.02,147.36" class="c-rear stroke-none"/>
+<text x="72" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">① 밀폐</text>
+<text x="72" y="284" class="c-mute t-s stroke-none" text-anchor="middle">가둔다</text>
+<rect x="166" y="60" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="166" y="234" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="252" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="166" y="60" width="6" height="136" class="c-board" stroke-width="0.5"/>
+<rect x="166" y="214" width="6" height="26" class="c-board" stroke-width="0.5"/>
+<rect x="169" y="84" width="3" height="40" class="c-ink" stroke-width="0.4"/>
+<polygon points="172,86 184,98 184,110 172,122" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="184" y="97" width="8" height="14" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<rect x="172" y="190" width="34" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="172" y="214" width="34" height="6" class="c-board" stroke-width="0.5"/>
+<polyline points="206,114 230,164 216,205 147.64,205" class="c-rear fill-none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="142,205 150.38,200.73 150.38,209.27" class="c-rear stroke-none"/>
+<text x="212" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">② BR</text>
+<text x="212" y="284" class="c-mute t-s stroke-none" text-anchor="middle">덕트 공진</text>
+<rect x="306" y="60" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="306" y="234" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="392" y="60" width="6" height="128" class="c-board" stroke-width="0.5"/>
+<rect x="306" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="309" y="84" width="3" height="40" class="c-ink" stroke-width="0.4"/>
+<polygon points="312,86 324,98 324,110 312,122" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="324" y="97" width="8" height="14" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<rect x="312" y="120" width="58" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="334" y="178" width="58" height="6" class="c-board" stroke-width="0.5"/>
+<polyline points="336,90 381,90 381,152 323,152 323,210 418.36,210" class="c-rear fill-none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="424,210 415.62,214.27 415.62,205.73" class="c-rear stroke-none"/>
+<text x="352" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">③ TL</text>
+<text x="352" y="284" class="c-mute t-s stroke-none" text-anchor="middle">1/4파장 관</text>
+<rect x="446" y="60" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="446" y="234" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="532" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="446" y="60" width="6" height="134" class="c-board" stroke-width="0.5"/>
+<rect x="446" y="234" width="6" height="6" class="c-board" stroke-width="0.5"/>
+<polygon points="480,66 532,66 532,234 528,234" class="c-board" stroke-width="0.5" fill-opacity="0.35"/>
+<rect x="449" y="74" width="3" height="40" class="c-ink" stroke-width="0.4"/>
+<polygon points="452,76 464,88 464,100 452,112" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="464" y="87" width="8" height="14" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<polyline points="466,104 476,150 486,200 476,214 427.64,214" class="c-rear fill-none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="422,214 430.38,209.73 430.38,218.27" class="c-rear stroke-none"/>
+<text x="492" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">④ TQWP</text>
+<text x="492" y="284" class="c-mute t-s stroke-none" text-anchor="middle">넓어지는 관, 유닛 옆면</text>
+<rect x="586" y="60" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="586" y="234" width="92" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="672" y="60" width="6" height="180" class="c-board" stroke-width="0.5"/>
+<rect x="586" y="60" width="6" height="106" class="c-board" stroke-width="0.5"/>
+<rect x="586" y="234" width="6" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="589" y="94" width="3" height="40" class="c-ink" stroke-width="0.4"/>
+<polygon points="592,96 604,108 604,120 592,132" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="604" y="107" width="8" height="14" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<rect x="592" y="66" width="30" height="94" class="c-chamber stroke-none"/>
+<rect x="622" y="82" width="6" height="78" class="c-board" stroke-width="0.5"/>
+<rect x="628" y="82" width="30" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="644" y="114" width="28" height="6" class="c-board" stroke-width="0.5"/>
+<rect x="592" y="160" width="62" height="6" class="c-board" stroke-width="0.5"/>
+<polyline points="622,74 665,74 665,101 636,101 636,140 663,140 663,200 567.64,200" class="c-rear fill-none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="562,200 570.38,195.73 570.38,204.27" class="c-rear stroke-none"/>
+<text x="632" y="266" class="c-ink t-m t-b stroke-none" text-anchor="middle">⑤ BH</text>
+<text x="632" y="284" class="c-mute t-s stroke-none" text-anchor="middle">공기실 + 넓어지는 관</text>
+<text x="10" y="26" class="c-ink t-m stroke-none">주황 화살표 = 뒷소리가 가는 길 (유닛은 모두 왼쪽 배플에)</text>
+<text x="710" y="26" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님) · 왼쪽 = 앞</text>
+</svg>

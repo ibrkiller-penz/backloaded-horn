@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" class="fig" role="img" aria-labelledby="t-A-2">
+<title id="t-A-2">그림 A-2. 정면도</title>
+<defs><clipPath id="clip-A-2"><rect x="289" y="99" width="306" height="236.6"/></clipPath></defs>
+<rect x="70" y="70" width="12" height="356" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="218" y="70" width="12" height="356" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="82" y="70" width="136" height="12" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="82" y="414" width="136" height="12" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="82" y="82" width="136" height="243" class="c-board" stroke-width="1.2" fill-opacity="0.12"/>
+<rect x="82" y="325" width="136" height="89" class="c-rear stroke-none" fill-opacity="0.35"/>
+<line x1="82" y1="179" x2="218" y2="179" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="5 3"/>
+<circle cx="150" cy="134" r="40" class="c-chamber" stroke-width="1.2" stroke-opacity="1"/>
+<circle cx="150" cy="134" r="50" class="c-ink fill-none" stroke-width="1" stroke-dasharray="6 3"/>
+<circle cx="150" cy="134" r="45.25" class="c-mute fill-none" stroke-width="0.7" stroke-dasharray="8 2 2 2"/>
+<circle cx="118" cy="102" r="2" class="c-ink stroke-none"/>
+<circle cx="182" cy="102" r="2" class="c-ink stroke-none"/>
+<circle cx="118" cy="166" r="2" class="c-ink stroke-none"/>
+<circle cx="182" cy="166" r="2" class="c-ink stroke-none"/>
+<line x1="142" y1="134" x2="158" y2="134" class="c-ink fill-none" stroke-width="0.6"/>
+<line x1="150" y1="126" x2="150" y2="142" class="c-ink fill-none" stroke-width="0.6"/>
+<line x1="70" y1="68" x2="70" y2="53" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="230" y1="68" x2="230" y2="53" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="73" y1="56" x2="227" y2="56" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="230,56 225.54,58.27 225.54,53.73" class="c-dim stroke-none"/>
+<polygon points="70,56 74.46,53.73 74.46,58.27" class="c-dim stroke-none"/>
+<text x="150" y="52" class="c-dim t-s stroke-none" text-anchor="middle">W 160</text>
+<line x1="68" y1="70" x2="53" y2="70" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="68" y1="426" x2="53" y2="426" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="56" y1="73" x2="56" y2="423" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="56,426 53.73,421.54 58.27,421.54" class="c-dim stroke-none"/>
+<polygon points="56,70 58.27,74.46 53.73,74.46" class="c-dim stroke-none"/>
+<text x="52" y="252" class="c-dim t-s stroke-none" text-anchor="end">H 356</text>
+<line x1="232" y1="70" x2="245" y2="70" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="154" y1="134" x2="245" y2="134" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="242" y1="73" x2="242" y2="131" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="242,134 239.73,129.54 244.27,129.54" class="c-dim stroke-none"/>
+<polygon points="242,70 244.27,74.46 239.73,74.46" class="c-dim stroke-none"/>
+<text x="246" y="106" class="c-dim t-s stroke-none">64</text>
+<line x1="232" y1="325" x2="245" y2="325" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="232" y1="414" x2="245" y2="414" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="242" y1="328" x2="242" y2="411" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="242,414 239.73,409.54 244.27,409.54" class="c-dim stroke-none"/>
+<polygon points="242,325 244.27,329.46 239.73,329.46" class="c-dim stroke-none"/>
+<text x="246" y="373.5" class="c-dim t-s stroke-none">89</text>
+<text x="150" y="374.5" class="c-ink t-m t-b stroke-none" text-anchor="middle">개구</text>
+<text x="150" y="448" class="c-ink t-s stroke-none" text-anchor="middle">개구 89 × 136mm</text>
+<text x="150" y="232" class="c-ink t-m t-b stroke-none" text-anchor="middle">배플</text>
+<text x="150" y="249" class="c-ink t-s stroke-none" text-anchor="middle">136 × 243</text>
+<rect x="67" y="67" width="166" height="130" class="c-ink fill-none" stroke-width="0.8" stroke-dasharray="4 3"/>
+<g clip-path="url(#clip-A-2)">
+<rect x="290" y="100" width="22.8" height="235.6" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="571.2" y="100" width="22.8" height="235.6" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="312.8" y="100" width="258.4" height="22.8" class="c-board" stroke-width="0.6" fill-opacity="0.35"/>
+<rect x="312.8" y="122.8" width="258.4" height="212.8" class="c-board" stroke-width="1.2" fill-opacity="0.12"/>
+<line x1="312.8" y1="307.1" x2="571.2" y2="307.1" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="5 3"/>
+<circle cx="442" cy="221.6" r="76" class="c-chamber" stroke-width="1.2" stroke-opacity="1"/>
+<circle cx="442" cy="221.6" r="95" class="c-ink fill-none" stroke-width="1" stroke-dasharray="6 3"/>
+<circle cx="442" cy="221.6" r="85.98" class="c-mute fill-none" stroke-width="0.7" stroke-dasharray="8 2 2 2"/>
+<circle cx="381.21" cy="160.81" r="3.8" class="c-ink stroke-none"/>
+<circle cx="502.79" cy="160.81" r="3.8" class="c-ink stroke-none"/>
+<circle cx="381.21" cy="282.39" r="3.8" class="c-ink stroke-none"/>
+<circle cx="502.79" cy="282.39" r="3.8" class="c-ink stroke-none"/>
+<line x1="437.44" y1="131.07" x2="446.56" y2="140.19" class="c-bad fill-none" stroke-width="2"/>
+<line x1="437.44" y1="140.19" x2="446.56" y2="131.07" class="c-bad fill-none" stroke-width="2"/>
+<line x1="426.8" y1="221.6" x2="457.2" y2="221.6" class="c-ink fill-none" stroke-width="0.6"/>
+<line x1="442" y1="206.4" x2="442" y2="236.8" class="c-ink fill-none" stroke-width="0.6"/>
+</g>
+<rect x="290" y="100" width="304" height="235.6" class="c-ink fill-none" stroke-width="0.8" stroke-dasharray="4 3"/>
+<line x1="233" y1="67" x2="290" y2="100" class="c-ink fill-none" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="290" y="50" class="c-ink t-m t-b stroke-none">확대: 위쪽 (단위 mm)</text>
+<line x1="446" y1="122.8" x2="611" y2="122.8" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="596" y1="145.6" x2="611" y2="145.6" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="608" y1="125.8" x2="608" y2="142.6" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="608,145.6 605.73,141.14 610.27,141.14" class="c-dim stroke-none"/>
+<polygon points="608,122.8 610.27,127.26 605.73,127.26" class="c-dim stroke-none"/>
+<text x="612" y="138.2" class="c-dim t-s stroke-none">위 띠 12</text>
+<line x1="446" y1="297.6" x2="611" y2="297.6" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="596" y1="307.1" x2="611" y2="307.1" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="608" y1="297.6" x2="608" y2="307.1" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="605" y1="299.6" x2="611" y2="295.6" class="c-dim fill-none" stroke-width="1"/>
+<line x1="605" y1="309.1" x2="611" y2="305.1" class="c-dim fill-none" stroke-width="1"/>
+<text x="612" y="316.35" class="c-dim t-s stroke-none">아래 5</text>
+<line x1="596" y1="122.8" x2="673" y2="122.8" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="472" y1="221.6" x2="673" y2="221.6" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="670" y1="125.8" x2="670" y2="218.6" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="670,221.6 667.73,217.14 672.27,217.14" class="c-dim stroke-none"/>
+<polygon points="670,122.8 672.27,127.26 667.73,127.26" class="c-dim stroke-none"/>
+<text x="674" y="176.2" class="c-dim t-s stroke-none">52</text>
+<line x1="315.8" y1="221.6" x2="439" y2="221.6" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="442,221.6 437.54,223.87 437.54,219.33" class="c-dim stroke-none"/>
+<polygon points="312.8,221.6 317.26,219.33 317.26,223.87" class="c-dim stroke-none"/>
+<text x="318.8" y="215.6" class="c-dim t-m stroke-none">68</text>
+<text x="290" y="353.6" class="c-ink t-s stroke-none">구멍 φ80(추정) · 프레임 φ100 점선 · 나사 원 φ90.5</text>
+<text x="290" y="371.6" class="c-mute t-s stroke-none">가로 점선 = 공기실 바닥(P3) 윗면 (뒤쪽 숨은선)</text>
+<text x="290" y="90" class="c-bad t-s stroke-none">✕ 12시에 두면 윗변에서 6.8mm (판 두께 12 미만)</text>
+<text x="290" y="71" class="c-ink t-s t-b stroke-none">● 45° 나사: 윗변에서 20mm</text>
+<text x="10" y="26" class="c-ink t-l t-b stroke-none">유닛을 45° 돌려 장착 (나사가 배플 윗변에서 떨어지게)</text>
+<text x="290" y="420" class="c-ink t-s stroke-none">구멍 중심: 바깥 위면에서 64mm = 배플 윗변에서 52mm, 가로 가운데</text>
+<text x="290" y="437" class="c-ink t-s stroke-none">(배플 기준 68mm, 바깥 기준 80mm). 구멍 지름은 추정값 — 실물로 확인</text>
+<text x="290" y="470" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH) 출력으로 그림</text>
+</svg>

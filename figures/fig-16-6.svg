@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" class="fig" role="img" aria-labelledby="t-16-6">
+<title id="t-16-6">그림 16-6. 유닛 구멍 뒤쪽 45° 면취 (단면)</title>
+<rect x="156" y="126" width="150" height="186" class="c-chamber stroke-none"/>
+<rect x="120" y="90" width="186" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="120" y="126" width="36" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="105" y="132" width="12" height="180" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<rect x="117" y="132" width="3" height="180" class="c-ink" stroke-width="0"/>
+<line x1="117" y1="138" x2="180" y2="246" class="c-ink fill-none" stroke-width="3"/>
+<line x1="111" y1="174" x2="159" y2="294" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="5 3"/>
+<rect x="174" y="246" width="45" height="66" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="30" y="58" class="c-ink t-m t-b stroke-none">전: 구멍 가장자리가 직각</text>
+<line x1="138" y1="189" x2="173.42" y2="167.2" class="c-rear fill-none" stroke-width="1.2"/>
+<polygon points="177,165 173.35,170.98 170.02,165.56" class="c-rear stroke-none"/>
+<text x="302" y="334" class="c-rear t-s t-b stroke-none" text-anchor="end">통로 좁음</text>
+<rect x="506" y="126" width="150" height="186" class="c-chamber stroke-none"/>
+<rect x="470" y="90" width="186" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<polygon points="470,126 506,126 506,141 485,162 470,162" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="455" y="132" width="12" height="180" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<rect x="467" y="132" width="3" height="180" class="c-ink" stroke-width="0"/>
+<line x1="467" y1="138" x2="530" y2="246" class="c-ink fill-none" stroke-width="3"/>
+<line x1="461" y1="174" x2="509" y2="294" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="5 3"/>
+<rect x="524" y="246" width="45" height="66" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="380" y="58" class="c-ink t-m t-b stroke-none">후: 배플 뒷면 구멍 둘레 45° 면취</text>
+<line x1="482" y1="192" x2="530.01" y2="159.99" class="c-rear fill-none" stroke-width="4.5"/>
+<polygon points="536,156 530.13,166.46 524.08,157.4" class="c-rear stroke-none"/>
+<text x="652" y="334" class="c-rear t-s t-b stroke-none" text-anchor="end">통로 넓어짐</text>
+<line x1="508" y1="141" x2="523" y2="141" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="487" y1="162" x2="523" y2="162" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="520" y1="144" x2="520" y2="159" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="520,162 517.73,157.54 522.27,157.54" class="c-dim stroke-none"/>
+<polygon points="520,141 522.27,145.46 517.73,145.46" class="c-dim stroke-none"/>
+<text x="524" y="155.5" class="c-dim t-s stroke-none">7</text>
+<text x="330" y="356" class="c-dim t-s stroke-none">면취 깊이 7mm = 판 두께의 절반~2/3 (12mm면 6~8)</text>
+<text x="99" y="162" class="c-ink t-s stroke-none" text-anchor="end">테</text>
+<text x="138" y="80" class="c-ink t-s stroke-none" text-anchor="middle">천판</text>
+<text x="99" y="138" class="c-ink t-s stroke-none" text-anchor="end">배플 12</text>
+<text x="228" y="156" class="c-ink t-m t-b stroke-none">공기실</text>
+<text x="144" y="334" class="c-ink t-s stroke-none">프레임 다리</text>
+<text x="105" y="352" class="c-mute t-s stroke-none">점선 = 콘 뒷면</text>
+<circle cx="640" cy="412" r="42" class="c-board" stroke-width="0.8" fill-opacity="0.18"/>
+<circle cx="640" cy="412" r="30" class="c-chamber" stroke-width="0.8"/>
+<rect x="658.46" y="430.46" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(45 665.4558441227157 437.4558441227157)"/>
+<rect x="607.54" y="430.46" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(135 614.5441558772843 437.4558441227157)"/>
+<rect x="607.54" y="379.54" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(225 614.5441558772843 386.5441558772843)"/>
+<rect x="658.46" y="379.54" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(315 665.4558441227157 386.5441558772843)"/>
+<text x="586" y="394" class="c-ink t-s t-b stroke-none" text-anchor="end">뒤(공기실 쪽)에서 본 모습</text>
+<text x="586" y="412" class="c-ink t-s stroke-none" text-anchor="end">옅은 띠 = 45° 면취</text>
+<text x="586" y="430" class="c-ink t-s stroke-none" text-anchor="end">진한 네모 = 남긴 나사 자리</text>
+<text x="30" y="408" class="c-ink t-m t-b stroke-none">공기실 쪽(배플 뒷면)만 면취</text>
+<text x="30" y="428" class="c-ink t-m t-b stroke-none">콘 뒤 공기 → 공기실 통로 확보</text>
+<text x="10" y="24" class="c-mute t-s stroke-none">왼쪽 = 앞 · 구멍 φ80, 위쪽 단면만 확대 (구멍 윗끝: 바깥 위면에서 24mm)</text>
+<text x="710" y="462" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님)</text>
+</svg>

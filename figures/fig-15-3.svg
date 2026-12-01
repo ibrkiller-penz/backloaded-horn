@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 584" class="fig" role="img" aria-labelledby="t-15-3 d-15-3">
+<title id="t-15-3">그림 15-3. 재단 의뢰서 예시 레이아웃</title>
+<desc id="d-15-3">부록 A 예제(Alpair5v2, 12mm 판) 재단 부품 11가지의 가로·세로·수량과 비고, 무게 추정 1개 약 4.3kg·1조 약 8.6kg.</desc>
+<rect x="16" y="10" width="688" height="92" class="c-ink fill-none" stroke-width="1.6" rx="6"/>
+<text x="30" y="36" class="c-ink t-l t-b">재단 의뢰서 (예시)</text>
+<text x="690" y="36" class="c-mute t-m" text-anchor="end">부록 A 예제 · 1조(2개)</text>
+<text x="30" y="64" class="c-ink t-m">판재: 자작합판 12mm (실측 ______ mm)</text>
+<text x="380" y="64" class="c-ink t-m">재단 공차: ± ______ mm</text>
+<text x="30" y="88" class="c-ink t-m">결 방향: 지정 □  상관없음 □</text>
+<text x="380" y="88" class="c-ink t-m">수량: 1조 = 2개 분량</text>
+<rect x="16" y="116" width="688" height="30" class="c-grid stroke-none"/>
+<text x="35" y="136" class="c-ink t-s t-b" text-anchor="middle">번호</text>
+<text x="62" y="136" class="c-ink t-s t-b">부품</text>
+<text x="252" y="136" class="c-ink t-s t-b" text-anchor="end">가로(mm)</text>
+<text x="318" y="136" class="c-ink t-s t-b" text-anchor="end">세로(mm)</text>
+<text x="350" y="136" class="c-ink t-s t-b" text-anchor="middle">수량 1개</text>
+<text x="398" y="136" class="c-ink t-s t-b" text-anchor="middle">수량 1조</text>
+<text x="430" y="136" class="c-ink t-s t-b">비고</text>
+<text x="35" y="165" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="62" y="165" class="c-ink t-m t-b">측판</text>
+<text x="252" y="165" class="c-ink t-m" text-anchor="end">310</text>
+<text x="318" y="165" class="c-ink t-m" text-anchor="end">356</text>
+<text x="350" y="165" class="c-ink t-m" text-anchor="middle">2</text>
+<text x="398" y="165" class="c-ink t-m t-b" text-anchor="middle">4</text>
+<text x="430" y="164" class="c-ink t-s">안쪽 면에 금긋기 (A.4 좌표)</text>
+<line x1="16" y1="174" x2="704" y2="174" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="174" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="193" class="c-ink t-m" text-anchor="middle">2</text>
+<text x="62" y="193" class="c-ink t-m t-b">천판</text>
+<text x="252" y="193" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="193" class="c-ink t-m" text-anchor="end">310</text>
+<text x="350" y="193" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="193" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="202" x2="704" y2="202" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="221" class="c-ink t-m" text-anchor="middle">3</text>
+<text x="62" y="221" class="c-ink t-m t-b">지판</text>
+<text x="252" y="221" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="221" class="c-ink t-m" text-anchor="end">310</text>
+<text x="350" y="221" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="221" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="230" x2="704" y2="230" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="230" width="688" height="60" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="249" class="c-ink t-m" text-anchor="middle">4</text>
+<text x="62" y="249" class="c-ink t-m t-b">배플</text>
+<text x="252" y="249" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="249" class="c-ink t-m" text-anchor="end">243</text>
+<text x="350" y="249" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="249" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="248" class="c-ink t-s"><tspan x="430" dy="0">구멍 φ80(추정, 실물 확인), 중심: 배플 윗변에서</tspan><tspan x="430" dy="16">52 · 가로 68. 나사는 PCD φ90.5 원 위, 45°</tspan><tspan x="430" dy="16">돌려 배치</tspan></text>
+<line x1="16" y1="290" x2="704" y2="290" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="309" class="c-ink t-m" text-anchor="middle">5</text>
+<text x="62" y="309" class="c-ink t-m t-b">뒷판</text>
+<text x="252" y="309" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="309" class="c-ink t-m" text-anchor="end">332</text>
+<text x="350" y="309" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="309" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="308" class="c-ink t-s">터미널 구멍: 뒷판 윗변에서 40 · 가로 68</text>
+<line x1="16" y1="318" x2="704" y2="318" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="318" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="337" class="c-ink t-m" text-anchor="middle">6</text>
+<text x="62" y="337" class="c-ink t-m t-b">공기실 뒷벽</text>
+<text x="252" y="337" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="337" class="c-ink t-m" text-anchor="end">80</text>
+<text x="350" y="337" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="337" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="336" class="c-rear t-s">위쪽 17mm 틈 = 스로트. 구멍 없음</text>
+<line x1="16" y1="346" x2="704" y2="346" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="365" class="c-ink t-m" text-anchor="middle">7</text>
+<text x="62" y="365" class="c-ink t-m t-b">칸막이 P1</text>
+<text x="252" y="365" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="365" class="c-ink t-m" text-anchor="end">168</text>
+<text x="350" y="365" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="365" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="374" x2="704" y2="374" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="374" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="393" class="c-ink t-m" text-anchor="middle">8</text>
+<text x="62" y="393" class="c-ink t-m t-b">칸막이 P2</text>
+<text x="252" y="393" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="393" class="c-ink t-m" text-anchor="end">160</text>
+<text x="350" y="393" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="393" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="402" x2="704" y2="402" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="421" class="c-ink t-m" text-anchor="middle">9</text>
+<text x="62" y="421" class="c-ink t-m t-b"><tspan x="62" dy="0">칸막이 P3 (공기실</tspan><tspan x="62" dy="18">바닥 겸용)</tspan></text>
+<text x="252" y="421" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="421" class="c-ink t-m" text-anchor="end">246</text>
+<text x="350" y="421" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="421" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="448" x2="704" y2="448" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="448" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="467" class="c-ink t-m" text-anchor="middle">10</text>
+<text x="62" y="467" class="c-ink t-m t-b">칸막이 P4</text>
+<text x="252" y="467" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="467" class="c-ink t-m" text-anchor="end">231</text>
+<text x="350" y="467" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="467" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="476" x2="704" y2="476" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="495" class="c-ink t-m" text-anchor="middle">11</text>
+<text x="62" y="495" class="c-ink t-m t-b">칸막이 P5</text>
+<text x="252" y="495" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="495" class="c-ink t-m" text-anchor="end">209</text>
+<text x="350" y="495" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="495" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="504" x2="704" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="116" width="688" height="388" class="c-ink fill-none" stroke-width="1.4"/>
+<line x1="54" y1="116" x2="54" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="194" y1="116" x2="194" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="260" y1="116" x2="260" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="326" y1="116" x2="326" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="374" y1="116" x2="374" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="422" y1="116" x2="422" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<text x="16" y="530" class="c-ink t-m t-b">무게 추정: 1개 약 4.3kg, 1조 약 8.6kg (유닛 제외, 근사)</text>
+<text x="16" y="552" class="c-mute t-s">좌표·치수는 모두 mm. 판 두께를 실측값으로 바꾸면 숫자가 달라지므로 실제 의뢰는 프로그램 재단표를 그대로 보냅니다.</text>
+<text x="16" y="570" class="c-mute t-s">받으면 바로 모든 부품 치수를 재서 이 표와 맞춰 봅니다 — 칸막이 1~2mm 차이도 꺾임 간격을 바꿉니다.</text>
+</svg>

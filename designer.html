@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>백로디드 혼 설계기 — 백로디드 혼 교실</title>
+<meta name="description" content="유닛과 판 두께를 넣으면 백로디드 혼(BH·DDBH) 인클로저의 칸 높이, 공기실, 혼 길이, 재단표, 판재 배치도를 계산합니다.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/designer.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%2228%22%20height%3D%2226%22%20rx%3D%225%22%20fill%3D%22%2347301f%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2211%22%20r%3D%223.4%22%20fill%3D%22%23d8b07c%22%2F%3E%3Cpath%20d%3D%22M15%209h10M15%209v5h10M10%2018h15v6H8%22%20fill%3D%22none%22%20stroke%3D%22%23d8b07c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script type="application/json" id="site-data">{"page":"designer","paths":{"make":[{"href":"part1.html","label":"1부 입문 (1~4장)","key":"part1"},{"href":"part3.html#ch11","label":"11장 용어·기호 규칙","key":"part3"},{"href":"appendix-a.html","label":"부록 A 따라 하기 예제","key":"appendix-a"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"}],"theory":[{"href":"part1.html","label":"1부 입문","key":"part1"},{"href":"part2.html","label":"2부 원리","key":"part2"},{"href":"part3.html","label":"3부 설계","key":"part3"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"},{"href":"part6.html","label":"6부 제안 구성 (꼬리관 혼)","key":"part6"}]}}</script>
+</head>
+<body class="page-designer" data-page="designer">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="sh">
+  <div class="sh-row">
+    <a class="sh-brand" href="index.html"><svg class="sh-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="11" r="3.4" fill="currentColor"/><path d="M15 9h10M15 9v5h10M10 18h15v6H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="sh-name">백로디드 혼 교실</span><span class="sh-short">BH 교실</span></a>
+    <div class="sh-path" role="group" aria-label="읽는 길">
+      <span class="sh-path-label">읽는 길</span>
+      <button type="button" data-path="make" aria-pressed="false">바로 만들기</button>
+      <button type="button" data-path="theory" aria-pressed="false">원리부터</button>
+    </div>
+    <a class="sh-designer" href="designer.html" aria-current="page">설계 프로그램</a>
+  </div>
+  <nav class="sh-parts" aria-label="파트 이동"><div class="sh-parts-in"><a href="index.html">처음</a><a href="part1.html">1부 입문</a><a href="part2.html">2부 원리</a><a href="part3.html">3부 설계</a><a href="part4.html">4부 제작</a><a href="part5.html">5부 튜닝</a><a href="part6.html">6부 제안</a><a href="appendix-a.html">부록 A 예제</a><a href="appendix-b.html">부록 B 사용법</a><a href="glossary.html">용어집</a><a href="history.html">역사</a><a href="sources.html">참고 자료</a></div></nav>
+</header>
+<div id="main" tabindex="-1"></div>
+<header class="top">
+  <div class="top-inner">
+    <div>
+      <h1>백로디드 혼 설계기</h1>
+      <p class="sub">유닛을 고르면 칸 높이·공기실·혼 길이·재단표까지 한 번에. 기본 재료 자작나무 합판 12mm.</p>
+    </div>
+    <div class="top-actions no-print">
+      <button type="button" id="btnShare" class="btn">설계 링크 복사</button>
+      <button type="button" id="btnPrint" class="btn btn-primary">인쇄</button>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <!-- 입력 -->
+  <aside class="inputs no-print" id="inputs" aria-label="입력">
+    <form id="form" autocomplete="off" onsubmit="return false">
+      <fieldset>
+        <legend>1. 유닛</legend>
+        <div class="field">
+          <label for="unitId">유닛</label>
+          <select id="unitId" name="unitId"></select>
+          <p class="help">목록 유닛은 제조사 데이터시트 치수를 씁니다. 목록에 없으면 "직접 입력"을 고르고 진동판 면적을 넣으세요(치수는 넉넉하게 추정).</p>
+        </div>
+        <div class="field">
+          <label for="sd">실효 진동판 면적 Sd <span class="unit">cm²</span></label>
+          <input id="sd" name="sd" type="number" step="0.01" min="5" max="500" inputmode="decimal">
+          <p class="help">모든 계산의 출발점. 클수록 공기실·스로트·상자 전체가 커집니다.</p>
+        </div>
+        <div class="field auto-field" data-key="frameD">
+          <label for="frameD">프레임 외경 <span class="unit">mm</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="frameD" name="frameD" type="number" step="1" min="20" max="400" inputmode="numeric"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">앞에 붙는 테두리 크기(사각이면 한 변). 외형 폭과 공기실 높이 점검에 씁니다. 실제 유닛을 재서 넣으면 가장 정확합니다.</p>
+        </div>
+        <div class="field auto-field" data-key="holeD">
+          <label for="holeD">배플 구멍 지름 <span class="unit">mm</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="holeD" name="holeD" type="number" step="1" min="15" max="380" inputmode="numeric"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">유닛 뒤쪽(바스켓)이 들어갈 구멍. 공기실 높이를 정하고 재단표·정면도에 쓰입니다.</p>
+        </div>
+        <div class="field auto-field" data-key="unitDepth">
+          <label for="unitDepth">유닛 깊이 <span class="unit">mm, 장착면부터</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="unitDepth" name="unitDepth" type="number" step="1" min="5" max="300" inputmode="numeric"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">배플 앞면에서 자석 끝까지. 자석이 공기실 뒷벽에 닿는지 점검합니다.</p>
+        </div>
+        <details class="ts">
+          <summary>유닛 T/S 값 (선택 — 공학 점검용)</summary>
+        <div class="field auto-field" data-key="fs">
+          <label for="fs">공진 주파수 fs <span class="unit">Hz</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="fs" name="fs" type="number" step="0.1" inputmode="decimal"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">유닛 혼자 흔들리는 주파수. 공기실에 넣으면 올라갑니다.</p>
+        </div>
+        <div class="field auto-field" data-key="qts">
+          <label for="qts">Qts (Q0) <span class="unit"></span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="qts" name="qts" type="number" step="0.01" inputmode="decimal"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">낮을수록 "구동력이 강한" 유닛. 0.3 미만 강함, 0.55 초과 약함(경험적 구분).</p>
+        </div>
+        <div class="field auto-field" data-key="vas">
+          <label for="vas">Vas <span class="unit">L</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="vas" name="vas" type="number" step="0.01" inputmode="decimal"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">서스펜션의 부드러움을 공기 부피로 나타낸 값. fs·Qts·Vas 가 다 있으면 공기실 안 공진을 계산합니다.</p>
+        </div>
+        <div class="field auto-field" data-key="spl">
+          <label for="spl">능률 SPL <span class="unit">dB 1W/1m</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="spl" name="spl" type="number" step="0.1" inputmode="decimal"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">참고용(슈퍼트위터 레벨 맞춤 등). 계산에는 쓰지 않습니다.</p>
+        </div>
+        <div class="field auto-field" data-key="xmax">
+          <label for="xmax">Xmax <span class="unit">mm</span> <span class="badge-est" hidden></span></label>
+          <div class="with-reset"><input id="xmax" name="xmax" type="number" step="0.1" inputmode="decimal"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">참고용. 혼 공명보다 낮은 음을 크게 틀면 이 진폭을 넘기 쉽습니다.</p>
+        </div>
+          <p class="help">목록 유닛은 제조사 데이터시트 값이 들어갑니다. 자료가 없는 칸은 비어 있고 그 계산은 생략됩니다.</p>
+        </details>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. 방식과 혼</legend>
+        <div class="field">
+          <span class="label">방식</span>
+          <div class="seg" role="radiogroup" aria-label="방식">
+            <label><input type="radio" name="type" value="BH" checked><span>BH (표준)</span></label>
+            <label><input type="radio" name="type" value="DDBH"><span>DDBH (덤프 덕트)</span></label>
+          </div>
+          <p class="help">DDBH는 개구에 덕트를 달아 혼 버릇을 줄이고 100Hz 아래를 보강. 대신 개방감은 조금 물러납니다.</p>
+        </div>
+        <div class="field">
+          <label for="N">직관(칸) 수 N</label>
+          <select id="N" name="N"><option>5</option><option selected>6</option><option>7</option><option>8</option></select>
+          <p class="help">많을수록 혼이 길어져 저역이 내려가지만 키가 커집니다. 짝수=개구 앞, 홀수=개구 뒤.</p>
+        </div>
+        <div class="field">
+          <label for="K">확대 계수 K <span class="unit">칸당 배율 (spc 방식)</span> <output id="Kout" class="out"></output></label>
+          <input id="K" name="K" type="range" min="1.15" max="1.7" step="0.01">
+          <p class="help">칸마다 단면적이 몇 배씩 커지는지. 나가오카·Fostex의 "10cm당 확대 계수"와는 다른 값이며, 그 값은 결과에 따로 보입니다. 크면 상자가 커지고 개구가 넓어집니다. N을 바꾸면 자동으로 바뀝니다(5·6·7칸은 spc 원문 값).</p>
+          <p class="help warn-note" id="kEstNote" hidden>8칸 기본값 1.30은 원문에 없어 추정한 값입니다(개구/스로트 비가 목표에 맞도록).</p>
+        </div>
+        <div class="field">
+          <label for="throat">스로트 조리개율 <output id="throatOut" class="out"></output></label>
+          <input id="throat" name="throat" type="range" min="0.6" max="1.0" step="0.01">
+          <p class="help">혼 입구 = Sd × 이 값. 작으면 혼이 덜 울리고 담백, 크면 저음 양이 늘고 크로스오버가 올라갑니다. BH 0.7~0.9 권장. 조리개율을 줄일 때 공기실까지 줄이면 유닛에 무리가 갑니다.</p>
+        </div>
+        <div class="field">
+          <label for="chamber">공기실 배율 <output id="chamberOut" class="out"></output></label>
+          <input id="chamber" name="chamber" type="range" min="0.6" max="1.6" step="0.05">
+          <p class="help">기본 공기실(Sd÷25 L)에 곱하는 값. 크게 하면 크로스오버가 내려가 혼 소리가 낮은 쪽만 담당. 구동력 약한 유닛은 크게.</p>
+        </div>
+      </fieldset>
+
+      <fieldset id="ddbhSet">
+        <legend>DDBH 덕트</legend>
+        <div class="field">
+          <label for="ductRatio">덕트 면적 배율 <span class="unit">× Sd</span> <output id="ductRatioOut" class="out"></output></label>
+          <input id="ductRatio" name="ductRatio" type="range" min="1.0" max="2.0" step="0.05">
+          <p class="help">덕트가 넓으면 덕트 공진이 올라가고 저역 보강 대역이 위로. 기준 1.5.</p>
+        </div>
+        <div class="field">
+          <label for="ductLen">덕트 길이 Ld <span class="unit">mm</span></label>
+          <input id="ductLen" name="ductLen" type="number" step="5" min="0" max="200" inputmode="numeric">
+          <p class="help">길수록 덕트 공진이 내려갑니다. 100mm에서 시작해 들어 보며 조절(0~200).</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. 상자와 판재</legend>
+        <div class="field">
+          <label for="t">판 두께 t <span class="unit">mm</span></label>
+          <select id="t" name="t"><option value="9">9</option><option value="12" selected>12</option><option value="15">15</option><option value="18">18</option><option value="custom">직접 입력 (실측)</option></select>
+          <div class="pair" id="tCustomWrap" hidden><input id="tCustom" name="tCustom" type="number" step="0.1" min="8" max="25" inputmode="decimal" aria-label="판 두께 실측 mm" placeholder="예 11.6"><span class="unit">mm (8~25)</span></div>
+          <p class="help">두꺼울수록 통 울림이 줄지만 무겁고 상자가 커집니다. 자작 12T가 기본. 실제 판은 11.6mm 처럼 조금 얇은 경우가 많으니, 재서 "직접 입력"하면 재단 치수가 정확해집니다.</p>
+        </div>
+        <div class="field auto-field" data-key="W">
+          <label for="W">외형 폭 W <span class="unit">mm</span></label>
+          <div class="with-reset"><input id="W" name="W" type="number" step="10" min="60" max="1200" inputmode="numeric"><button type="button" class="reset" title="자동값으로">자동</button></div>
+          <p class="help">넓히면 같은 면적을 낮은 칸으로 만들어 키가 줄어듭니다. 너무 넓으면 칸이 낮아져 유닛을 달 공기실 높이가 안 나옵니다.</p>
+        </div>
+        <div class="field auto-field" data-key="D">
+          <label for="D">외형 깊이 D <span class="unit">mm</span></label>
+          <div class="with-reset"><input id="D" name="D" type="number" step="10" min="80" max="1500" inputmode="numeric"><button type="button" class="reset" title="자동값으로">자동</button><button type="button" class="reset fix" id="btnFixD" title="지금 깊이로 고정">고정</button></div>
+          <p class="help">깊을수록 혼이 길어져 저역이 내려갑니다. 자동이면 혼 길이가 권장 하한을 조금 넘고 점검 경고가 없는 가장 작은 깊이를 찾습니다(못 찾으면 카드에 표시). K·공기실을 바꾸면 자동 깊이도 바뀌니, 비교하려면 "고정"을 누르세요.</p>
+        </div>
+        <div class="field">
+          <label for="sheet">판재 규격 <span class="unit">톱날 3mm</span></label>
+          <select id="sheet" name="sheet">
+            <option value="1220x2440">1220 × 2440 (4×8자)</option>
+            <option value="910x1820">910 × 1820 (3×6자)</option>
+            <option value="custom">직접 입력</option>
+          </select>
+          <div class="pair" id="sheetCustom" hidden>
+            <input id="sheetW" name="sheetW" type="number" step="10" min="300" max="3000" aria-label="판재 가로 mm" placeholder="가로">
+            <span>×</span>
+            <input id="sheetH" name="sheetH" type="number" step="10" min="300" max="3000" aria-label="판재 세로 mm" placeholder="세로">
+          </div>
+          <p class="help">재단 배치도에만 쓰입니다.</p>
+        </div>
+      </fieldset>
+      <button type="button" id="btnReset" class="btn btn-ghost">처음 값으로</button>
+    </form>
+  </aside>
+
+  <!-- 결과 -->
+  <section class="results" id="results" aria-label="설계 결과">
+    <p class="sr-only" id="status" role="status"></p>
+    <div class="print-only print-head" id="printHead"></div>
+    <div id="errors"></div>
+
+    <div class="cards" id="cards"></div>
+    <p class="caption lowfreq-note">저음 쪽 지표 세 개는 서로 다른 물리량입니다. <b>1/4파장 기준 주파수 f¼</b>는 같은 길이 곧은 관의 첫 공명으로 잡은 spc 경험칙이고, 넓어지는 혼은 실제 첫 공진이 이보다 높게 나올 수 있습니다. <b>확대율 컷오프 fc</b>는 혼이 넓어지는 빠르기로 정해지는 이론 하한, <b>개구 크기 기준 한계</b>는 개구가 혼 끝 역할을 하려면 필요한 크기 기준(자유 공간, 바닥 위는 ÷√2)입니다. 실제 BH 개구는 이론상 혼이 되기엔 작아서, 저음은 주로 1/4파장 근처 공명과 바닥·벽 경계면으로 나옵니다.</p>
+
+    <section class="panel">
+      <h2>점검</h2>
+      <ul class="checks" id="checks"></ul>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>측면 단면도</h2>
+        <button type="button" class="btn btn-small no-print" data-dl="side">SVG 받기</button>
+      </div>
+      <p class="caption">옆판을 떼어 낸 모습 (왼쪽이 앞 배플). 점선이 소리가 지나가는 혼 경로, 동그라미 숫자가 칸 번호, 칸막이 끝 "틈"이 꺾임 틈 g. 치수 mm.</p>
+      <div class="drawing wide" id="sideWrap"></div>
+    </section>
+
+    <div class="two">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>정면도</h2>
+          <button type="button" class="btn btn-small no-print" data-dl="front">SVG 받기</button>
+        </div>
+        <div class="drawing" id="frontWrap"></div>
+        <p class="caption front-cap" id="frontCaption"></p>
+      </section>
+      <section class="panel">
+        <h2>혼 단면적 변화</h2>
+        <p class="caption">가로축 = 스로트에서 중심선 거리. 계단 = 실제 칸 면적(점 = 칸 중심), 점선 = 실제 스로트·개구·혼 길이로 그린 지수 혼 곡선.</p>
+        <div class="drawing" id="graphWrap"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>칸 표</h2>
+      <div class="table-wrap"><table class="tbl" id="chTable"></table></div>
+    </section>
+
+    <section class="panel">
+      <h2>재단표</h2>
+      <p class="caption">천판·지판·배플·뒷판·칸막이는 모두 안 폭 Wi로 측판 사이에 끼웁니다. 가로 × 세로(결 방향 무관).</p>
+      <div id="cutBlock"></div>
+      <div class="table-wrap"><table class="tbl" id="cutTable"></table></div>
+    </section>
+
+    <section class="panel">
+      <h2>측판 금긋기 표 (조립 위치)</h2>
+      <p class="caption">측판 안쪽 면에 그을 선. 측판 윗변에서 잰 높이와 앞변에서 잰 거리(외형 기준, mm). 칸막이는 두께만큼 윗면~아랫면 사이에 놓습니다.</p>
+      <div class="table-wrap"><table class="tbl" id="markTable"></table></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>판재 배치도 <small>(1조 = 2개, 참고용)</small></h2>
+        <button type="button" class="btn btn-small no-print" data-dl="sheet">SVG 받기</button>
+      </div>
+      <p class="caption" id="sheetCaption"></p>
+      <div class="drawing wide" id="sheetWrap"></div>
+    </section>
+
+    <details class="panel formulas">
+      <summary>계산식 보기 (전문가용)</summary>
+      <div id="formulas"></div>
+    </details>
+
+    <p class="foot">근거: spc.jpn.org(Enjoy Speaker Craft) 간단 백로드 설계식·DDBH 요점, minor-audio(나가오카), Fostex·MarkAudio·TangBand 데이터시트. 점검 옆 작은 글씨가 근거입니다. 계산은 출발점입니다. 실제 소리는 유닛·마감·설치에 따라 달라지니 들어 보며 조절하세요.</p>
+  </section>
+</main>
+
+<div class="mobile-bar no-print" role="region" aria-label="설계 요약">
+  <div class="mobile-summary" id="mobileSummary"></div>
+  <button type="button" class="btn btn-small" id="btnToInputs">입력</button>
+  <button type="button" class="btn btn-small btn-primary" id="btnToResults">결과 보기</button>
+</div>
+
+<script src="assets/engine.js"></script>
+<script src="assets/designer.js"></script>
+<script src="assets/site.js" defer></script>
+<footer class="sf">
+  <div class="sf-in">
+    <p class="sf-name">백로디드 혼 교실 <span>— 백로디드 혼 이해하고 만들기</span></p>
+    <p><strong>그림과 출처.</strong> 이 사이트의 그림은 spc.jpn.org, Fostex 자료, 나가오카 테츠오의 책 등 원 자료의 그림을 가져다 쓰지 않고, 원고의 설명을 바탕으로 새로 그렸습니다. 수치와 설명의 근거는 본문에 [번호]로 달았고 전체 목록은 <a href="sources.html">참고 자료</a>에 있습니다. 원 자료의 저작권은 각 저작자에게 있습니다.</p>
+    <p><strong>주요 참고 자료.</strong> <a class="ext" href="http://spc.jpn.org/" rel="noopener">spc.jpn.org (Enjoy Speaker Craft)</a> · <a class="ext" href="https://www.diyloudspeakers.jp/" rel="noopener">diyloudspeakers.jp (나가오카 음도 데이터)</a> · <a class="ext" href="http://www.minor-audio.com/" rel="noopener">minor-audio</a> · <a class="ext" href="https://www.fostex.jp/" rel="noopener">Fostex</a></p>
+    <p class="sf-small">(계산)·(근사)·(이상 계산) 표시는 출처의 주장이 아니라 이 사이트가 계산한 값입니다. 설계 프로그램의 값은 출발점이며, 실제 소리는 유닛·마감·설치에 따라 달라지니 들어 보며 조절하세요.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 615" class="fig" role="img" aria-labelledby="t-17-1 d-17-1">
+<title id="t-17-1">그림 17-1. 실수 체크리스트 카드</title>
+<desc id="d-17-1">흔한 실수를 막는 15가지 점검 항목을 설계할 때, 만들 때, 마무리·측정 세 묶음으로 나눈 인쇄용 체크리스트.</desc>
+<text x="36" y="40" class="c-ink t-l t-b">BH 제작 실수 방지 체크리스트</text>
+<text x="684" y="40" class="c-mute t-m" text-anchor="end">이름 ____________  날짜 ________</text>
+<line x1="30" y1="56" x2="690" y2="56" class="c-ink fill-none" stroke-width="1"/>
+<text x="36" y="84" class="c-accent t-m t-b">설계할 때</text>
+<rect x="38" y="94" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="108" class="c-ink t-m">1. 유닛 치수는 데이터시트 실측값(프레임 외경·구멍·깊이), &quot;추정&quot; 칸은 실물로 확인</text>
+<text x="684" y="108" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="117" x2="684" y2="117" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="123" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="137" class="c-ink t-m">2. 저Qts 유닛을 고르고 프로그램의 Qtc_ch 점검 확인</text>
+<text x="684" y="137" class="c-mute t-s" text-anchor="end">10장</text>
+<line x1="68" y1="146" x2="684" y2="146" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="152" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="166" class="c-ink t-m">3. fx 150~300Hz 안으로 설계</text>
+<text x="684" y="166" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="175" x2="684" y2="175" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="181" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="195" class="c-ink t-m">4. 조리개율 SR 0.7~0.9 부근 (공기실을 너무 작게 하지 않기)</text>
+<text x="684" y="195" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="204" x2="684" y2="204" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="210" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="224" class="c-ink t-m">5. 흡음재는 얇게 시작해 조금씩</text>
+<text x="684" y="224" class="c-mute t-s" text-anchor="end">18장</text>
+<line x1="68" y1="233" x2="684" y2="233" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="239" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="253" class="c-ink t-m">6. (DDBH) 꺾임부 R 가공으로 줄어드는 용적은 설계 단계에서 반영</text>
+<text x="684" y="253" class="c-mute t-s" text-anchor="end">13장</text>
+<line x1="68" y1="262" x2="684" y2="262" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="268" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="282" class="c-ink t-m">7. f¼·카탈로그 &quot;컷오프&quot;를 실제 저역 한계로 기대하지 않기</text>
+<text x="684" y="282" class="c-mute t-s" text-anchor="end">6·8·9장</text>
+<text x="36" y="311" class="c-accent t-m t-b">만들 때</text>
+<rect x="38" y="321" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="335" class="c-ink t-m">8. 모든 이음에 연속 본드, 안쪽 모서리 필렛</text>
+<text x="684" y="335" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="344" x2="684" y2="344" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="350" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="364" class="c-ink t-m">9. 나사 자리는 파일럿 홀 또는 인서트 너트</text>
+<text x="684" y="364" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="373" x2="684" y2="373" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="379" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="393" class="c-ink t-m">10. 유닛을 45° 돌려 장착 (나사를 배플 윗변에서 떨어지게)</text>
+<text x="684" y="393" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="402" x2="684" y2="402" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="408" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="422" class="c-ink t-m">11. &quot;플랜지 걸침&quot; 표시가 나오면 천판 앞 모서리는 각지게</text>
+<text x="684" y="422" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="431" x2="684" y2="431" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="437" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="451" class="c-ink t-m">12. 배플 뒷면(공기실 쪽) 구멍 둘레 45° 면취</text>
+<text x="684" y="451" class="c-mute t-s" text-anchor="end">16장</text>
+<text x="36" y="480" class="c-accent t-m t-b">마무리·측정</text>
+<rect x="38" y="490" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="504" class="c-ink t-m">13. 측정·튜닝 때는 그릴 제거</text>
+<text x="684" y="504" class="c-mute t-s" text-anchor="end">16·22장</text>
+<line x1="68" y1="513" x2="684" y2="513" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="519" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="533" class="c-ink t-m">14. P3 → 공기실 뒷벽 → P1 순서로 접착</text>
+<text x="684" y="533" class="c-mute t-s" text-anchor="end">부록 A</text>
+<line x1="68" y1="542" x2="684" y2="542" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="548" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="562" class="c-ink t-m">15. 초저역 큰 음량에는 서브소닉 필터</text>
+<text x="684" y="562" class="c-mute t-s" text-anchor="end">10장</text>
+<text x="36" y="593" class="c-mute t-s">한 번에 하나만 바꾸고 기록합니다. 근거는 17장 표의 &quot;근거&quot; 열.</text>
+<rect x="16" y="8" width="688" height="597" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+</svg>

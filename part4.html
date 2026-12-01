@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4부 제작 — 백로디드 혼 교실</title>
+<meta name="description" content="8~10cm 유닛이면 12mm 자작합판으로 충분합니다. 판 두께를 실제로 재서 설계에 넣고, 재단은 설계 프로그램의 재단표로 의뢰합니다.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%2228%22%20height%3D%2226%22%20rx%3D%225%22%20fill%3D%22%2347301f%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2211%22%20r%3D%223.4%22%20fill%3D%22%23d8b07c%22%2F%3E%3Cpath%20d%3D%22M15%209h10M15%209v5h10M10%2018h15v6H8%22%20fill%3D%22none%22%20stroke%3D%22%23d8b07c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>window.SiteWidgets = window.SiteWidgets || {};</script>
+<script type="application/json" id="site-data">{"page":"part4","paths":{"make":[{"href":"part1.html","label":"1부 입문 (1~4장)","key":"part1"},{"href":"part3.html#ch11","label":"11장 용어·기호 규칙","key":"part3"},{"href":"appendix-a.html","label":"부록 A 따라 하기 예제","key":"appendix-a"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"}],"theory":[{"href":"part1.html","label":"1부 입문","key":"part1"},{"href":"part2.html","label":"2부 원리","key":"part2"},{"href":"part3.html","label":"3부 설계","key":"part3"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"},{"href":"part6.html","label":"6부 제안 구성 (꼬리관 혼)","key":"part6"}]}}</script>
+</head>
+<body class="page-part4" data-page="part4">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="sh">
+  <div class="sh-row">
+    <a class="sh-brand" href="index.html"><svg class="sh-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="11" r="3.4" fill="currentColor"/><path d="M15 9h10M15 9v5h10M10 18h15v6H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="sh-name">백로디드 혼 교실</span><span class="sh-short">BH 교실</span></a>
+    <div class="sh-path" role="group" aria-label="읽는 길">
+      <span class="sh-path-label">읽는 길</span>
+      <button type="button" data-path="make" aria-pressed="false">바로 만들기</button>
+      <button type="button" data-path="theory" aria-pressed="false">원리부터</button>
+    </div>
+    <a class="sh-designer" href="designer.html">설계 프로그램</a>
+  </div>
+  <nav class="sh-parts" aria-label="파트 이동"><div class="sh-parts-in"><a href="index.html">처음</a><a href="part1.html">1부 입문</a><a href="part2.html">2부 원리</a><a href="part3.html">3부 설계</a><a href="part4.html" aria-current="page">4부 제작</a><a href="part5.html">5부 튜닝</a><a href="part6.html">6부 제안</a><a href="appendix-a.html">부록 A 예제</a><a href="appendix-b.html">부록 B 사용법</a><a href="glossary.html">용어집</a><a href="history.html">역사</a><a href="sources.html">참고 자료</a></div></nav>
+</header>
+<div class="page has-toc">
+<aside class="toc-wrap" aria-label="이 페이지 차례">
+  <details class="toc" open>
+    <summary><span class="toc-title">차례</span><span class="toc-now" aria-live="polite"></span></summary>
+    <ol><li class="lvl-basic"><a href="#ch15">15장 재료·도구·판 두께·재단 의뢰 <span class="lv lv-basic">입문</span></a></li><li class="lvl-basic"><a href="#ch16">16장 마킹·접착 순서·기밀·유닛 장착·마감·안전 <span class="lv lv-basic">입문</span></a></li><li class="lvl-basic"><a href="#ch17">17장 흔한 실수 <span class="lv lv-basic">입문</span></a></li></ol>
+  </details>
+</aside>
+<main id="main" class="prose" tabindex="-1">
+<header class="page-head"><p class="kicker">4부 제작</p><h1>4부 제작 </h1></header>
+<section class="chapter lvl-basic" id="ch15"><h2><span class="ch-no">15장</span> 재료·도구·판 두께·재단 의뢰 <span class="lv lv-basic" title="난이도">입문</span></h2><div class="summary"><p><strong class="summary-label">한 줄 요약</strong> 8~10cm 유닛이면 12mm 자작합판으로 충분합니다. 판 두께를 실제로 재서 설계에 넣고, 재단은 <a class="to-designer" href="designer.html">설계 프로그램</a>의 재단표로 의뢰합니다.</p></div><p class="label">재료</p><ul><li>자작합판 12mm(12T). spc의 DDBH 예제도 12mm 판 기준입니다 <a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a>. Fostex 예제는 15mm(FE88-Sol, FE103E, FE166E 본체), 18mm(FE208EΣ), FE166E 측판 21mm를 씁니다 <a class="cite" href="sources.html#s-14" title="참고 자료 14">[14]</a><a class="cite" href="sources.html#s-15" title="참고 자료 15">[15]</a><a class="cite" href="sources.html#s-16" title="참고 자료 16">[16]</a><a class="cite" href="sources.html#s-17" title="참고 자료 17">[17]</a> — 상자가 클수록 두꺼운 판을 쓰는 경향입니다.</li><li>목공용 본드, 실리콘 또는 틈 메움재, 스피커 터미널, 내부 배선, 흡음재(울, 펠트), 유닛 고정 나사(또는 인서트 너트와 볼트), 유닛 가스켓.</li><li>재질: 스피커 상자에는 MDF와 자작합판이 알맞고, 파티클보드(습기·내구성), 원목(수축·팽창), 무른 합판은 피하라는 것이 국내 입문서의 정리입니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.61~62]</a>.</li><li>합판의 실제 두께는 표기와 조금 다를 수 있습니다. 캘리퍼로 재서 설계 프로그램의 판 두께 칸에 실측값(예: 11.7mm)을 그대로 입력하세요. 칸 높이·금긋기·재단 치수가 모두 실측 두께로 다시 계산됩니다.</li></ul><p class="label">판 두께 고르기</p><ul><li>판도 울립니다(판 공진). 판의 울림이 혼이 일하는 대역 안에 있으면 상자 자체가 울려 소리가 탁해집니다.</li><li><strong>12mm로 충분한 이유와 맥락</strong>: 이 사이트의 &quot;12mm면 충분&quot;은 <strong>자작합판 + 칸막이(격벽) 구조</strong>일 때의 이야기입니다. BH는 칸막이가 측판·배플·뒷판을 잘게 나눠 붙잡아 주기 때문입니다. 칸막이가 없는 MDF 베이스리플렉스 상자에 권하는 두께(유닛·용적에 따라 15~22mm, 큰 상자는 보강목 필수 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.62, p.72]</a>)와는 전제가 다릅니다. MDF는 자작합판보다 단단함이 낮아 같은 판 공진을 얻으려면 더 두꺼워야 하므로, BH를 MDF로 만든다면 15~18mm 이상을 쓰세요.</li><li>BH는 칸막이가 측판에 접착되어 측판을 띠 모양으로 나눠 주므로 원래 보강이 잘 된 구조입니다. 문제는 넓게 비어 있는 판(큰 유닛의 배플·뒷판, 넓은 천판)과, 꺾임 틈 쪽 한 변이 아무 데도 붙지 않은 칸막이입니다.</li><li>칸막이는 세 변(양 측판과 한쪽 끝 판)에만 붙고 꺾임 틈 쪽 끝은 비어 있습니다. 설계 프로그램은 칸막이를 &quot;한 변 자유단&quot;으로 계산하므로, 네 변이 붙은 판보다 판 공진이 낮게 나옵니다. 큰 유닛의 긴 칸막이가 가장 먼저 걸리는 판이 될 수 있습니다.</li><li>이 사이트의 지침: 지지되지 않은 판 구간의 첫 공진이 fx의 2배 이상(대략 400~600Hz 이상)이 되도록 합니다. 12mm로는 지지 없는 구간을 대략 0.25m × 0.3m 이하로 유지하고, 16cm 이상 큰 유닛은 15~18mm 판이나 보강목을 씁니다(근사 기준).</li><li>설계 프로그램은 각 판의 가장 큰 무지지 구간으로 판 공진을 추정해, fx × 2보다 낮으면 주황으로 알려 줍니다(<a class="xref" href="appendix-b.html">부록 B</a>). 주황 문구는 판 두께에 따라 다릅니다: 얇은 판(12mm 등)이면 &quot;보강목을 대거나 15~18mm 판&quot;, 이미 두꺼운 판(15~18mm)이면 &quot;보강목(칸막이라면 꺾임 틈 쪽 끝을 받치는 보강)&quot;을 권합니다.</li></ul><p class="label">무게</p><ul><li>무게 ≈ 판 면적 합(유닛 구멍 제외) × 두께 × 약 680kg/m³(자작합판 추정 밀도)(근사). <a class="xref" href="appendix-a.html">부록 A</a> 예제는 판 면적 합 약 0.53m²에서 구멍을 빼면 0.527m², 12mm로 1개 약 4.3kg(유닛 제외), 1조 약 8.6kg입니다(계산, 프로그램 표시와 같음). 운반과 스탠드 선택에 씁니다. 설계 프로그램 핵심 수치 카드와 재단표에 표시됩니다.</li></ul><p class="label">도구</p><ul><li>필수: 클램프(F형, 많을수록 좋음 — 6개 이상이면 편함 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.59]</a>), 직각자, 줄자·쇠자, 연필·칼금 도구, 드릴과 비트(파일럿 홀용 작은 비트 포함), 사포(100~400방).</li><li>유닛 구멍: 트리머(소형 루터) + 원형 지그를 권합니다. 지그소는 원이 거칠어 테 자리가 틀어지기 쉽고, 서클커터는 위험해 권하지 않는다는 것이 입문서의 경험입니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.57, p.67~68]</a>. 홀쏘는 지름이 맞는 것이 있을 때만.</li><li>트리머로 구멍을 팔 때는 한 번에 깊게 파지 말고 여러 번 나눠 조금씩 깊게 내려갑니다(비트 과열·부러짐 방지) <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.67]</a>.</li><li>있으면 좋음: 트리머/라우터(턱 가공·면취·모서리 라운드), 원형 지그, 45° 면취 비트.</li></ul><p class="label">재단 의뢰</p><ul><li>직선 재단은 집에서 하지 말고 재단 업체에 맡기세요. 테이블쏘·원형톱은 위험하고 직소로는 정밀도가 나오지 않습니다. 건축 목공보다 가구 등 소목·정밀 재단을 하는 곳이 좋습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.57~58]</a>.</li><li>설계 프로그램의 재단표(부품 이름, 가로 × 세로, 수량)를 그대로 업체에 보냅니다. 판재 배치도는 참고용이며, 톱날 두께 3mm를 감안해 그려집니다.</li><li>의뢰할 때 확인: 판 두께, 재단 공차, 1조(2개) 분량인지, 결 방향 지정 여부.</li><li>받으면 바로 모든 부품 치수를 재서 표와 맞춰 봅니다. 칸막이 길이가 1~2mm만 틀려도 꺾임 간격이 바뀝니다.</li></ul><details class="more deep" id="d-ch15-1" data-persist><summary><span class="more-label">더 깊이 (전문가)</span></summary><div class="more-body"><h4 class="minor">판 공진 (근사)</h4><ul><li>네 변이 단순 지지된 직사각형 판의 첫 공진: f = (π/2)·(1/a² + 1/b²)·√(D/(ρh)), D = E·h³/(12(1−ν²)). a, b는 판 구간의 가로·세로(m), h는 두께(m).</li><li>자작합판 추정값: E ≈ 9GPa(보수적), ρ ≈ 680kg/m³, ν ≈ 0.3. 판마다 다르므로 &quot;추정&quot;입니다.</li></ul><div class="table-wrap cols-4" role="region" aria-label="표" tabindex="0"><table><thead><tr><th scope="col">무지지 구간</th><th scope="col">12mm</th><th scope="col">15mm</th><th scope="col">18mm</th></tr></thead><tbody><tr><td>0.25 × 0.25m</td><td>약 660Hz</td><td>약 830Hz</td><td>약 1000Hz</td></tr><tr><td>0.3 × 0.4m</td><td>약 360Hz</td><td>약 450Hz</td><td>약 540Hz</td></tr><tr><td>0.4 × 0.6m</td><td>약 190Hz</td><td>약 230Hz</td><td>약 280Hz</td></tr></tbody></table></div><p>(근사 계산. 같은 크기에서 두께에 비례: 15mm는 12mm의 1.25배, 18mm는 1.5배)</p><ul><li><a class="xref" href="appendix-a.html">부록 A</a> 예제의 천판 안쪽(약 136 × 286mm, 네 변 지지)은 약 1.4kHz로 fx × 2(409Hz)보다 충분히 높습니다(근사 계산). 칸막이는 한 변 자유단이라 같은 크기에서 더 낮게 나옵니다. 이 예제에서 가장 낮은 판은 칸막이 P3로 약 1183Hz(프로그램 출력)이며, 역시 fx × 2보다 충분히 높습니다.</li><li>한 변 자유단 판은 네 변 지지 판보다 1.5~2.6배 낮게 나올 수 있습니다(프로그램 검토 계산). 그래서 큰 유닛·긴 칸막이에서는 판정이 바뀝니다.</li><li>실제 판은 가장자리가 접착되어 단순 지지보다 단단하므로 공진은 이 값보다 다소 높게 나오는 쪽입니다. 반대로 E가 추정보다 낮은 판이면 낮아집니다.</li></ul></div></details><figure class="figure" id="fig-15-1"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 578" class="fig" role="img" aria-labelledby="t-15-1 d-15-1">
+<title id="t-15-1">그림 15-1. 재료·도구 한 장 정리</title>
+<desc id="d-15-1">필수 도구 8가지, 있으면 좋은 도구 3가지, 비권장 2가지(서클커터, 지그소로 원 따기)와 안전 수칙 2가지.</desc>
+<text x="16" y="32" class="c-ink t-l t-b">필수</text>
+<text x="60" y="32" class="c-mute t-s">— 이것만 있으면 만들 수 있음 (직선 재단은 업체에 맡김)</text>
+<rect x="16" y="44" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(70.1,52) scale(0.88)"><path d="M14 6 V60" class="c-ink fill-none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 9 H46 V15" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="15" width="12" height="4" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 44 H50" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 30 V58" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="26" width="12" height="4" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="39" y="52" width="14" height="9" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" rx="3"/><rect x="30" y="19" width="28" height="7" class="c-mute fill-none" stroke-width="1.4" stroke-dasharray="3 2"/></g>
+<text x="98.3" y="130" class="c-ink t-m t-b" text-anchor="middle">F형 클램프</text>
+<text x="98.3" y="147" class="c-mute t-s" text-anchor="middle">6개 이상이면 편함</text>
+<rect x="190.5" y="44" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(244.6,52) scale(0.88)"><path d="M10 6 V56 H58 V47 H19 V6 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="19" y1="12" x2="27" y2="12" class="c-ink fill-none" stroke-width="1.4"/><line x1="19" y1="20" x2="24" y2="20" class="c-ink fill-none" stroke-width="1.4"/><line x1="19" y1="28" x2="27" y2="28" class="c-ink fill-none" stroke-width="1.4"/><line x1="19" y1="36" x2="24" y2="36" class="c-ink fill-none" stroke-width="1.4"/><line x1="19" y1="44" x2="27" y2="44" class="c-ink fill-none" stroke-width="1.4"/><line x1="26" y1="47" x2="26" y2="40" class="c-ink fill-none" stroke-width="1.4"/><line x1="34" y1="47" x2="34" y2="43" class="c-ink fill-none" stroke-width="1.4"/><line x1="42" y1="47" x2="42" y2="40" class="c-ink fill-none" stroke-width="1.4"/><line x1="50" y1="47" x2="50" y2="43" class="c-ink fill-none" stroke-width="1.4"/></g>
+<text x="272.8" y="130" class="c-ink t-m t-b" text-anchor="middle">직각자</text>
+<text x="272.8" y="147" class="c-mute t-s" text-anchor="middle">단계마다 직각 확인</text>
+<rect x="365" y="44" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(419.1,52) scale(0.88)"><rect x="3" y="25" width="58" height="14" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="8" y1="25" x2="8" y2="34" class="c-ink fill-none" stroke-width="1.3"/><line x1="13.4" y1="25" x2="13.4" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="18.8" y1="25" x2="18.8" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="24.2" y1="25" x2="24.2" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="29.6" y1="25" x2="29.6" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="35" y1="25" x2="35" y2="34" class="c-ink fill-none" stroke-width="1.3"/><line x1="40.4" y1="25" x2="40.4" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="45.8" y1="25" x2="45.8" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="51.2" y1="25" x2="51.2" y2="30" class="c-ink fill-none" stroke-width="1.3"/><line x1="56.6" y1="25" x2="56.6" y2="30" class="c-ink fill-none" stroke-width="1.3"/></g>
+<text x="447.3" y="130" class="c-ink t-m t-b" text-anchor="middle">쇠자·줄자</text>
+<text x="447.3" y="147" class="c-mute t-s" text-anchor="middle">연필·칼금 도구와 함께</text>
+<rect x="539.5" y="44" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(593.6,52) scale(0.88)"><path d="M6 16 H38 L44 21 V29 L38 34 H6 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 34 L12 56 H26 L28 34" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="44" y="21" width="7" height="8" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="51" y1="25" x2="62" y2="25" class="c-ink fill-none" stroke-width="2.2"/><path d="M30 34 V40" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="36" y1="52" x2="58" y2="52" class="c-ink fill-none" stroke-width="1.6"/><line x1="36" y1="58" x2="52" y2="58" class="c-ink fill-none" stroke-width="1.2"/></g>
+<text x="621.8" y="130" class="c-ink t-m t-b" text-anchor="middle">드릴·작은 비트</text>
+<text x="621.8" y="147" class="c-mute t-s" text-anchor="middle">파일럿 홀(φ2.5~3)</text>
+<rect x="16" y="166" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(70.1,174) scale(0.88)"><rect x="14" y="4" width="20" height="34" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" rx="5"/><line x1="14" y1="12" x2="34" y2="12" class="c-ink fill-none" stroke-width="1.4"/><rect x="6" y="38" width="50" height="6" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="24" y1="44" x2="24" y2="54" class="c-ink fill-none" stroke-width="2.6"/><path d="M56 41 H62" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="52" r="2.5" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="60" y1="44" x2="60" y2="50" class="c-ink fill-none" stroke-width="1.4"/><path d="M24 58 A 36 36 0 0 0 42 62" class="c-mute fill-none" stroke-width="1.4" stroke-dasharray="3 2"/></g>
+<text x="98.3" y="252" class="c-ink t-m t-b" text-anchor="middle">트리머 + 원형 지그</text>
+<text x="98.3" y="269" class="c-mute t-s" text-anchor="middle">유닛 구멍 가공</text>
+<rect x="190.5" y="166" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(244.6,174) scale(0.88)"><path d="M18 24 H46 V60 H18 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 24 L27 15 H37 L42 24" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 15 L32 4 L35 15" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="23" y1="36" x2="41" y2="36" class="c-ink fill-none" stroke-width="1.3"/><line x1="23" y1="42" x2="41" y2="42" class="c-ink fill-none" stroke-width="1.3"/><line x1="23" y1="48" x2="35" y2="48" class="c-ink fill-none" stroke-width="1.3"/></g>
+<text x="272.8" y="252" class="c-ink t-m t-b" text-anchor="middle">목공 본드</text>
+<text x="272.8" y="269" class="c-mute t-s" text-anchor="middle">이음마다 연속으로</text>
+<rect x="365" y="166" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(419.1,174) scale(0.88)"><rect x="8" y="14" width="48" height="36" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" rx="2"/><circle cx="14" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="21.2" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="28.4" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="35.6" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="42.8" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="50" cy="22" r="1.3" class="c-ink stroke-none"/><circle cx="17" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="24.2" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="31.4" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="38.6" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="45.8" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="53" cy="31" r="1.3" class="c-ink stroke-none"/><circle cx="14" cy="40" r="1.3" class="c-ink stroke-none"/><circle cx="21.2" cy="40" r="1.3" class="c-ink stroke-none"/><circle cx="28.4" cy="40" r="1.3" class="c-ink stroke-none"/><circle cx="35.6" cy="40" r="1.3" class="c-ink stroke-none"/><circle cx="42.8" cy="40" r="1.3" class="c-ink stroke-none"/><circle cx="50" cy="40" r="1.3" class="c-ink stroke-none"/></g>
+<text x="447.3" y="252" class="c-ink t-m t-b" text-anchor="middle">사포</text>
+<text x="447.3" y="269" class="c-mute t-s" text-anchor="middle">100~400방</text>
+<rect x="539.5" y="166" width="164.5" height="112" class="c-ink fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(593.6,174) scale(0.88)"><path d="M32 6 A26 26 0 1 0 32.01 6 Z M32 15 A17 17 0 1 1 31.99 15 Z" class="c-ink stroke-none" fill-rule="evenodd"/></g>
+<text x="621.8" y="252" class="c-ink t-m t-b" text-anchor="middle">유닛 가스켓</text>
+<text x="621.8" y="269" class="c-mute t-s" text-anchor="middle">유닛과 배플 사이 기밀</text>
+<text x="16" y="312" class="c-ink t-l t-b">있으면 좋음</text>
+<text x="440.4" y="312" class="c-mute t-l t-b">비권장</text>
+<rect x="16" y="324" width="126.8" height="112" class="c-mute fill-none" stroke-width="1.3" rx="8" stroke-dasharray="5 4"/>
+<g transform="translate(51.2,332) scale(0.88)"><rect x="28" y="4" width="8" height="24" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 28 H50 L32 46 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="46" width="6" height="6" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="46" class="c-ink t-s">45°</text></g>
+<text x="79.4" y="410" class="c-ink t-m t-b" text-anchor="middle">45° 면취 비트</text>
+<text x="79.4" y="427" class="c-mute t-s" text-anchor="middle">구멍 뒤쪽 면취</text>
+<rect x="152.8" y="324" width="126.8" height="112" class="c-mute fill-none" stroke-width="1.3" rx="8" stroke-dasharray="5 4"/>
+<g transform="translate(188,332) scale(0.88)"><rect x="28" y="4" width="8" height="20" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 24 H50 V28 A15 15 0 0 0 36 43 H28 A15 15 0 0 0 14 28 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="28" y="43" width="8" height="7" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="216.2" y="410" class="c-ink t-m t-b" text-anchor="middle">라운드 비트</text>
+<text x="216.2" y="427" class="c-mute t-s" text-anchor="middle">배플 모서리</text>
+<rect x="289.6" y="324" width="126.8" height="112" class="c-mute fill-none" stroke-width="1.3" rx="8" stroke-dasharray="5 4"/>
+<g transform="translate(324.8,332) scale(0.88)"><rect x="16" y="8" width="32" height="7" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="21" y="15" width="22" height="40" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="21,19 16,23 21,27 16,31 21,35 16,39 21,43 16,47 21,51" class="c-ink fill-none" stroke-width="1.6"/><polyline points="43,19 48,23 43,27 48,31 43,35 48,39 43,43 48,47 43,51" class="c-ink fill-none" stroke-width="1.6"/><line x1="28" y1="8" x2="28" y2="55" class="c-mute fill-none" stroke-width="1.2" stroke-dasharray="3 2"/><line x1="36" y1="8" x2="36" y2="55" class="c-mute fill-none" stroke-width="1.2" stroke-dasharray="3 2"/></g>
+<text x="353" y="410" class="c-ink t-m t-b" text-anchor="middle">인서트 너트</text>
+<text x="353" y="427" class="c-mute t-s" text-anchor="middle">+ 볼트로 유닛 고정</text>
+<line x1="428.4" y1="324" x2="428.4" y2="436" class="c-grid fill-none" stroke-width="1.5"/>
+<rect x="440.4" y="324" width="126.8" height="112" class="c-mute fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(475.6,332) scale(0.88)"><line x1="32" y1="4" x2="32" y2="22" class="c-ink fill-none" stroke-width="3"/><rect x="8" y="22" width="48" height="6" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 28 V44 L17 39 V28" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="28" x2="32" y2="46" class="c-ink fill-none" stroke-width="2"/></g>
+<g transform="translate(475.6,332) scale(0.88)"><line x1="6" y1="6" x2="58" y2="58" class="c-mute fill-none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><line x1="58" y1="6" x2="6" y2="58" class="c-mute fill-none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="503.8" y="410" class="c-mute t-m t-b" text-anchor="middle">서클커터</text>
+<text x="503.8" y="427" class="c-mute t-s" text-anchor="middle">위험 — 쓰지 않기</text>
+<rect x="577.2" y="324" width="126.8" height="112" class="c-mute fill-none" stroke-width="1.3" rx="8"/>
+<g transform="translate(612.4,332) scale(0.88)"><path d="M6 22 H44 Q52 22 52 30 V36 H6 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 22 Q16 8 30 8 Q42 8 44 22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="4" y1="40" x2="56" y2="40" class="c-ink fill-none" stroke-width="2.4"/><polyline points="24,40 24,58 22,56 24,54 22,52 24,50 22,48 24,46" class="c-ink fill-none" stroke-width="1.6"/></g>
+<g transform="translate(612.4,332) scale(0.88)"><line x1="6" y1="6" x2="58" y2="58" class="c-mute fill-none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><line x1="58" y1="6" x2="6" y2="58" class="c-mute fill-none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="640.6" y="410" class="c-mute t-m t-b" text-anchor="middle">지그소로 원 따기</text>
+<text x="640.6" y="427" class="c-mute t-s" text-anchor="middle">원이 거칠게 나옴</text>
+<rect x="16" y="452" width="688" height="92" class="c-bad fill-none" stroke-width="2" rx="10"/>
+<text x="34" y="504" class="c-bad t-l t-b">안전</text>
+<g transform="translate(92,466)"><path d="M20 60 V24 Q20 18 25 18 Q29 18 29 23 V12 Q29 6 34 6 Q39 6 39 12 V22 V14 Q39 9 44 9 Q49 9 49 14 V24 V20 Q49 16 53 16 Q57 16 57 21 V40 Q57 52 48 60 Z" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 36 L11 28 Q6 25 8 31 L20 48" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(92,466)"><circle cx="32" cy="32" r="28" class="c-bad fill-none" stroke-width="3.4"/><line x1="12.4" y1="51.6" x2="51.6" y2="12.4" class="c-bad fill-none" stroke-width="3.4"/></g>
+<text x="168" y="494" class="c-ink t-m t-b">트리머 회전부 근처 장갑 금지</text>
+<text x="168" y="514" class="c-mute t-s">장갑이 회전부에 말려들 수 있음</text>
+<g transform="translate(412,468)"><path d="M4 20 H22 V48 H42 V20 H60 V56 H4 Z" class="c-board stroke-none"/><line x1="22" y1="29" x2="42" y2="29" class="c-mute fill-none" stroke-width="1.2" stroke-dasharray="2 2"/><line x1="22" y1="38" x2="42" y2="38" class="c-mute fill-none" stroke-width="1.2" stroke-dasharray="2 2"/><text x="32" y="27.5" class="c-ink t-s" text-anchor="middle">1</text><text x="32" y="36.5" class="c-ink t-s" text-anchor="middle">2</text><text x="32" y="46" class="c-ink t-s" text-anchor="middle">3</text><line x1="32" y1="2" x2="32" y2="12" class="c-ink fill-none" stroke-width="1.8"/><polygon points="32,17 28,10 36,10" class="c-ink stroke-none"/></g>
+<text x="488" y="494" class="c-ink t-m t-b">구멍은 여러 번 나눠 가공</text>
+<text x="488" y="514" class="c-mute t-s">한 번에 깊게 말고 1 → 2 → 3 조금씩</text>
+<text x="16" y="566" class="c-mute t-s">그 밖에: 보안경·분진 마스크·청력 보호구, 접착제·마감재는 환기되는 곳에서</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 15-1 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 15-1.</span> 재료·도구 한 장 정리</figcaption></figure><figure class="figure" id="fig-15-2"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" class="fig" role="img" aria-labelledby="t-15-2 d-15-2">
+<title id="t-15-2">판 공진 — 크기와 두께 (근사 계산 곡선)</title>
+<desc id="d-15-2">근사 계산: 정사각형 판의 한 변이 커질수록 첫 공진이 내려가고, 두꺼울수록 올라간다. 12, 15, 18mm 판의 네 변 지지(실선)와 한 변 자유단(점선) 곡선, 400~600Hz 목표 띠, 부록 A 천판 약 1.4kHz 표시.</desc>
+<rect x="70" y="141.9" width="570" height="30.7" class="c-rear stroke-none" fill-opacity="0.16"/><line x1="70" y1="20" x2="70" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="70" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.12</text><line x1="165" y1="20" x2="165" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="165" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.2</text><line x1="283.8" y1="20" x2="283.8" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="283.8" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.3</text><line x1="402.5" y1="20" x2="402.5" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="402.5" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.4</text><line x1="521.3" y1="20" x2="521.3" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="521.3" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.5</text><line x1="640" y1="20" x2="640" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="640" y="346" class="t-s c-mute stroke-none" text-anchor="middle">0.6</text><line x1="70" y1="330" x2="640" y2="330" class="c-grid fill-none" stroke-width="1"/><text x="64" y="334" class="t-s c-mute stroke-none" text-anchor="end">50</text><line x1="70" y1="277.5" x2="640" y2="277.5" class="c-grid fill-none" stroke-width="1"/><text x="64" y="281.5" class="t-s c-mute stroke-none" text-anchor="end">100</text><line x1="70" y1="225" x2="640" y2="225" class="c-grid fill-none" stroke-width="1"/><text x="64" y="229" class="t-s c-mute stroke-none" text-anchor="end">200</text><line x1="70" y1="155.7" x2="640" y2="155.7" class="c-grid fill-none" stroke-width="1"/><text x="64" y="159.7" class="t-s c-mute stroke-none" text-anchor="end">500</text><line x1="70" y1="103.2" x2="640" y2="103.2" class="c-grid fill-none" stroke-width="1"/><text x="64" y="107.2" class="t-s c-mute stroke-none" text-anchor="end">1k</text><line x1="70" y1="50.7" x2="640" y2="50.7" class="c-grid fill-none" stroke-width="1"/><text x="64" y="54.7" class="t-s c-mute stroke-none" text-anchor="end">2k</text><line x1="70" y1="20" x2="640" y2="20" class="c-grid fill-none" stroke-width="1"/><text x="64" y="24" class="t-s c-mute stroke-none" text-anchor="end">3k</text><rect x="70" y="20" width="570" height="310" class="c-ink fill-none" stroke-width="1"/><text x="355" y="366" class="t-m c-ink stroke-none" text-anchor="middle">정사각형 무지지 구간의 한 변 (m)</text><text transform="translate(26 175) rotate(-90)" class="t-m c-ink stroke-none" text-anchor="middle">첫 공진 주파수 (Hz, 로그 축)</text><text x="634" y="156.9" class="t-m t-b c-rear stroke-none" text-anchor="end">fx × 2 ≈ 400~600Hz</text><text x="634" y="171.9" class="t-s t-b c-rear stroke-none" text-anchor="end">이보다 위가 목표</text><path d="M70 23L76.3 29.6L82.7 35.9L89 42L95.3 47.8L101.7 53.4L108 58.8L114.3 64.1L120.7 69.1L127 74L133.3 78.7L139.7 83.3L146 87.8L152.3 92.1L158.7 96.3L165 100.4L171.3 104.4L177.7 108.3L184 112L190.3 115.7L196.7 119.3L203 122.9L209.3 126.3L215.7 129.7L222 133L228.3 136.2L234.7 139.3L241 142.4L247.3 145.5L253.7 148.4L260 151.3L266.3 154.2L272.7 157L279 159.8L285.3 162.5L291.7 165.1L298 167.7L304.3 170.3L310.7 172.8L317 175.3L323.3 177.7L329.7 180.1L336 182.5L342.3 184.8L348.7 187.1L355 189.4L361.3 191.6L367.7 193.8L374 196L380.3 198.1L386.7 200.2L393 202.3L399.3 204.3L405.7 206.4L412 208.3L418.3 210.3L424.7 212.3L431 214.2L437.3 216.1L443.7 217.9L450 219.8L456.3 221.6L462.7 223.4L469 225.2L475.3 227L481.7 228.7L488 230.4L494.3 232.1L500.7 233.8L507 235.5L513.3 237.1L519.7 238.7L526 240.3L532.3 241.9L538.7 243.5L545 245.1L551.3 246.6L557.7 248.2L564 249.7L570.3 251.2L576.7 252.7L583 254.1L589.3 255.6L595.7 257L602 258.4L608.3 259.9L614.7 261.3L621 262.7L627.3 264L633.7 265.4L640 266.7" class="c-ink fill-none" stroke-width="2.6"/><path d="M70 62.7L76.3 69.3L82.7 75.6L89 81.7L95.3 87.5L101.7 93.1L108 98.5L114.3 103.8L120.7 108.8L127 113.7L133.3 118.4L139.7 123L146 127.5L152.3 131.8L158.7 136L165 140.1L171.3 144.1L177.7 148L184 151.7L190.3 155.4L196.7 159L203 162.6L209.3 166L215.7 169.4L222 172.7L228.3 175.9L234.7 179L241 182.1L247.3 185.2L253.7 188.1L260 191L266.3 193.9L272.7 196.7L279 199.5L285.3 202.2L291.7 204.8L298 207.4L304.3 210L310.7 212.5L317 215L323.3 217.4L329.7 219.8L336 222.2L342.3 224.5L348.7 226.8L355 229.1L361.3 231.3L367.7 233.5L374 235.7L380.3 237.8L386.7 239.9L393 242L399.3 244L405.7 246.1L412 248L418.3 250L424.7 252L431 253.9L437.3 255.8L443.7 257.6L450 259.5L456.3 261.3L462.7 263.1L469 264.9L475.3 266.7L481.7 268.4L488 270.1L494.3 271.8L500.7 273.5L507 275.2L513.3 276.8L519.7 278.4L526 280L532.3 281.6L538.7 283.2L545 284.8L551.3 286.3L557.7 287.9L564 289.4L570.3 290.9L576.7 292.4L583 293.8L589.3 295.3L595.7 296.7L602 298.1L608.3 299.6L614.7 301L621 302.4L627.3 303.7L633.7 305.1L640 306.4" class="c-ink fill-none" stroke-width="1.8" stroke-dasharray="5 4"/><text x="646" y="270.7" class="t-m t-b c-ink stroke-none">12mm</text><text x="646" y="310.4" class="t-s c-mute stroke-none">12mm 자유단</text><path d="M70 20L76.3 20L82.7 20L89 25.1L95.3 30.9L101.7 36.5L108 41.9L114.3 47.2L120.7 52.2L127 57.1L133.3 61.8L139.7 66.4L146 70.9L152.3 75.2L158.7 79.4L165 83.5L171.3 87.5L177.7 91.4L184 95.1L190.3 98.8L196.7 102.4L203 106L209.3 109.4L215.7 112.8L222 116.1L228.3 119.3L234.7 122.4L241 125.5L247.3 128.6L253.7 131.5L260 134.4L266.3 137.3L272.7 140.1L279 142.9L285.3 145.6L291.7 148.2L298 150.8L304.3 153.4L310.7 155.9L317 158.4L323.3 160.8L329.7 163.2L336 165.6L342.3 167.9L348.7 170.2L355 172.5L361.3 174.7L367.7 176.9L374 179.1L380.3 181.2L386.7 183.3L393 185.4L399.3 187.4L405.7 189.5L412 191.5L418.3 193.4L424.7 195.4L431 197.3L437.3 199.2L443.7 201L450 202.9L456.3 204.7L462.7 206.5L469 208.3L475.3 210.1L481.7 211.8L488 213.5L494.3 215.2L500.7 216.9L507 218.6L513.3 220.2L519.7 221.8L526 223.5L532.3 225L538.7 226.6L545 228.2L551.3 229.7L557.7 231.3L564 232.8L570.3 234.3L576.7 235.8L583 237.2L589.3 238.7L595.7 240.1L602 241.6L608.3 243L614.7 244.4L621 245.8L627.3 247.1L633.7 248.5L640 249.9" class="c-ink fill-none" stroke-width="1.8"/><path d="M70 45.8L76.3 52.4L82.7 58.7L89 64.8L95.3 70.6L101.7 76.2L108 81.6L114.3 86.9L120.7 91.9L127 96.8L133.3 101.5L139.7 106.1L146 110.6L152.3 114.9L158.7 119.1L165 123.2L171.3 127.2L177.7 131.1L184 134.8L190.3 138.5L196.7 142.1L203 145.7L209.3 149.1L215.7 152.5L222 155.8L228.3 159L234.7 162.1L241 165.2L247.3 168.3L253.7 171.2L260 174.1L266.3 177L272.7 179.8L279 182.6L285.3 185.3L291.7 187.9L298 190.5L304.3 193.1L310.7 195.6L317 198.1L323.3 200.5L329.7 202.9L336 205.3L342.3 207.6L348.7 209.9L355 212.2L361.3 214.4L367.7 216.6L374 218.8L380.3 220.9L386.7 223L393 225.1L399.3 227.1L405.7 229.2L412 231.2L418.3 233.1L424.7 235.1L431 237L437.3 238.9L443.7 240.7L450 242.6L456.3 244.4L462.7 246.2L469 248L475.3 249.8L481.7 251.5L488 253.2L494.3 254.9L500.7 256.6L507 258.3L513.3 259.9L519.7 261.5L526 263.2L532.3 264.7L538.7 266.3L545 267.9L551.3 269.4L557.7 271L564 272.5L570.3 274L576.7 275.5L583 276.9L589.3 278.4L595.7 279.8L602 281.3L608.3 282.7L614.7 284.1L621 285.5L627.3 286.8L633.7 288.2L640 289.6" class="c-ink fill-none" stroke-width="1.3" stroke-dasharray="5 4"/><text x="646" y="253.9" class="t-m t-b c-ink stroke-none">15mm</text><text x="646" y="293.6" class="t-s c-mute stroke-none">15mm 자유단</text><path d="M70 20L76.3 20L82.7 20L89 20L95.3 20L101.7 22.7L108 28.1L114.3 33.4L120.7 38.4L127 43.3L133.3 48L139.7 52.6L146 57.1L152.3 61.4L158.7 65.6L165 69.7L171.3 73.7L177.7 77.6L184 81.3L190.3 85L196.7 88.6L203 92.2L209.3 95.6L215.7 99L222 102.3L228.3 105.5L234.7 108.6L241 111.7L247.3 114.8L253.7 117.7L260 120.6L266.3 123.5L272.7 126.3L279 129.1L285.3 131.8L291.7 134.4L298 137L304.3 139.6L310.7 142.1L317 144.6L323.3 147L329.7 149.4L336 151.8L342.3 154.1L348.7 156.4L355 158.7L361.3 160.9L367.7 163.1L374 165.3L380.3 167.4L386.7 169.5L393 171.6L399.3 173.6L405.7 175.7L412 177.6L418.3 179.6L424.7 181.6L431 183.5L437.3 185.4L443.7 187.2L450 189.1L456.3 190.9L462.7 192.7L469 194.5L475.3 196.3L481.7 198L488 199.7L494.3 201.4L500.7 203.1L507 204.8L513.3 206.4L519.7 208L526 209.6L532.3 211.2L538.7 212.8L545 214.4L551.3 215.9L557.7 217.5L564 219L570.3 220.5L576.7 222L583 223.4L589.3 224.9L595.7 226.3L602 227.7L608.3 229.2L614.7 230.6L621 232L627.3 233.3L633.7 234.7L640 236" class="c-ink fill-none" stroke-width="1.2"/><path d="M70 32L76.3 38.6L82.7 44.9L89 51L95.3 56.8L101.7 62.4L108 67.8L114.3 73.1L120.7 78.1L127 83L133.3 87.7L139.7 92.3L146 96.8L152.3 101.1L158.7 105.3L165 109.4L171.3 113.4L177.7 117.3L184 121L190.3 124.7L196.7 128.3L203 131.9L209.3 135.3L215.7 138.7L222 142L228.3 145.2L234.7 148.3L241 151.4L247.3 154.5L253.7 157.4L260 160.3L266.3 163.2L272.7 166L279 168.8L285.3 171.5L291.7 174.1L298 176.7L304.3 179.3L310.7 181.8L317 184.3L323.3 186.7L329.7 189.1L336 191.5L342.3 193.8L348.7 196.1L355 198.4L361.3 200.6L367.7 202.8L374 205L380.3 207.1L386.7 209.2L393 211.3L399.3 213.3L405.7 215.4L412 217.3L418.3 219.3L424.7 221.3L431 223.2L437.3 225.1L443.7 226.9L450 228.8L456.3 230.6L462.7 232.4L469 234.2L475.3 236L481.7 237.7L488 239.4L494.3 241.1L500.7 242.8L507 244.5L513.3 246.1L519.7 247.7L526 249.3L532.3 250.9L538.7 252.5L545 254.1L551.3 255.6L557.7 257.2L564 258.7L570.3 260.2L576.7 261.7L583 263.1L589.3 264.6L595.7 266L602 267.4L608.3 268.9L614.7 270.3L621 271.7L627.3 273L633.7 274.4L640 275.7" class="c-ink fill-none" stroke-width="0.8" stroke-dasharray="5 4"/><text x="646" y="240" class="t-m t-b c-ink stroke-none">18mm</text><text x="646" y="279.7" class="t-s c-mute stroke-none">18mm 자유단</text><path d="M133.8 69.9L135.6 76.5L142.4 76.2L136.8 80L139.1 86.4L133.8 82.2L128.4 86.4L130.8 80L125.1 76.2L131.9 76.5Z" class="c-front stroke-none"/><line x1="133.8" y1="87" x2="97.8" y2="263.5" class="c-front fill-none" stroke-width="1"/><text x="93.8" y="277.5" class="t-m t-b c-front stroke-none">★ 부록 A 천판 136×286mm ≈ 1.4kHz</text><path d="M98.6 83.6L105.5 90.5L98.6 97.3L91.8 90.5Z" class="c-front stroke-none"/><line x1="98.6" y1="98.5" x2="85.9" y2="288.3" class="c-front fill-none" stroke-width="1"/><text x="81.9" y="300.3" class="t-s c-front stroke-none">◆ 예제에서 가장 낮은 판: 칸막이 P3 136×246mm</text><text x="81.9" y="315.3" class="t-s c-front stroke-none">   (한 끝 자유) ≈ 1183Hz — 둘 다 목표 띠보다 높음</text><circle cx="250" cy="146.7" r="4" class="c-ink fill-none" stroke-width="1.5"/><line x1="254" y1="142.7" x2="351" y2="76.5" class="c-ink fill-none" stroke-width="1"/><text x="355" y="72.5" class="t-m t-b c-ink stroke-none">12mm: 약 0.25 × 0.3m 이하 유지</text><text x="355" y="88.5" class="t-s c-ink stroke-none">(0.25 × 0.3m 직사각형 ≈ 563Hz)</text><line x1="10" y1="383" x2="44" y2="383" class="c-ink fill-none" stroke-width="2"/><text x="50" y="388" class="t-s c-ink stroke-none">네 변 지지 판(측판·천판 등)</text><line x1="230" y1="383" x2="264" y2="383" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="5 4"/><text x="270" y="388" class="t-s c-ink stroke-none">한 변 자유단(칸막이) — 칸막이는 점선 기준</text><text x="10" y="406" class="t-s c-mute stroke-none">★◆ 직사각형 판은 같은 공진의 정사각형 한 변으로 환산. 15mm는 12mm의 1.25배, 18mm는 1.5배.</text><text x="10" y="424" class="tag t-s c-mute stroke-none">근사 계산 곡선: 단순 지지 판(실선)·한 변 자유단(점선), E 9GPa·ρ 680kg/m³·ν 0.3 자작합판 추정 — 실제 판마다 다름</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 15-2 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 15-2.</span> 판 공진 — 크기와 두께 (근사 계산 곡선)</figcaption></figure><figure class="figure" id="fig-15-3"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 584" class="fig" role="img" aria-labelledby="t-15-3 d-15-3">
+<title id="t-15-3">그림 15-3. 재단 의뢰서 예시 레이아웃</title>
+<desc id="d-15-3">부록 A 예제(Alpair5v2, 12mm 판) 재단 부품 11가지의 가로·세로·수량과 비고, 무게 추정 1개 약 4.3kg·1조 약 8.6kg.</desc>
+<rect x="16" y="10" width="688" height="92" class="c-ink fill-none" stroke-width="1.6" rx="6"/>
+<text x="30" y="36" class="c-ink t-l t-b">재단 의뢰서 (예시)</text>
+<text x="690" y="36" class="c-mute t-m" text-anchor="end">부록 A 예제 · 1조(2개)</text>
+<text x="30" y="64" class="c-ink t-m">판재: 자작합판 12mm (실측 ______ mm)</text>
+<text x="380" y="64" class="c-ink t-m">재단 공차: ± ______ mm</text>
+<text x="30" y="88" class="c-ink t-m">결 방향: 지정 □  상관없음 □</text>
+<text x="380" y="88" class="c-ink t-m">수량: 1조 = 2개 분량</text>
+<rect x="16" y="116" width="688" height="30" class="c-grid stroke-none"/>
+<text x="35" y="136" class="c-ink t-s t-b" text-anchor="middle">번호</text>
+<text x="62" y="136" class="c-ink t-s t-b">부품</text>
+<text x="252" y="136" class="c-ink t-s t-b" text-anchor="end">가로(mm)</text>
+<text x="318" y="136" class="c-ink t-s t-b" text-anchor="end">세로(mm)</text>
+<text x="350" y="136" class="c-ink t-s t-b" text-anchor="middle">수량 1개</text>
+<text x="398" y="136" class="c-ink t-s t-b" text-anchor="middle">수량 1조</text>
+<text x="430" y="136" class="c-ink t-s t-b">비고</text>
+<text x="35" y="165" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="62" y="165" class="c-ink t-m t-b">측판</text>
+<text x="252" y="165" class="c-ink t-m" text-anchor="end">310</text>
+<text x="318" y="165" class="c-ink t-m" text-anchor="end">356</text>
+<text x="350" y="165" class="c-ink t-m" text-anchor="middle">2</text>
+<text x="398" y="165" class="c-ink t-m t-b" text-anchor="middle">4</text>
+<text x="430" y="164" class="c-ink t-s">안쪽 면에 금긋기 (A.4 좌표)</text>
+<line x1="16" y1="174" x2="704" y2="174" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="174" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="193" class="c-ink t-m" text-anchor="middle">2</text>
+<text x="62" y="193" class="c-ink t-m t-b">천판</text>
+<text x="252" y="193" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="193" class="c-ink t-m" text-anchor="end">310</text>
+<text x="350" y="193" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="193" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="202" x2="704" y2="202" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="221" class="c-ink t-m" text-anchor="middle">3</text>
+<text x="62" y="221" class="c-ink t-m t-b">지판</text>
+<text x="252" y="221" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="221" class="c-ink t-m" text-anchor="end">310</text>
+<text x="350" y="221" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="221" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="230" x2="704" y2="230" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="230" width="688" height="60" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="249" class="c-ink t-m" text-anchor="middle">4</text>
+<text x="62" y="249" class="c-ink t-m t-b">배플</text>
+<text x="252" y="249" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="249" class="c-ink t-m" text-anchor="end">243</text>
+<text x="350" y="249" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="249" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="248" class="c-ink t-s"><tspan x="430" dy="0">구멍 φ80(추정, 실물 확인), 중심: 배플 윗변에서</tspan><tspan x="430" dy="16">52 · 가로 68. 나사는 PCD φ90.5 원 위, 45°</tspan><tspan x="430" dy="16">돌려 배치</tspan></text>
+<line x1="16" y1="290" x2="704" y2="290" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="309" class="c-ink t-m" text-anchor="middle">5</text>
+<text x="62" y="309" class="c-ink t-m t-b">뒷판</text>
+<text x="252" y="309" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="309" class="c-ink t-m" text-anchor="end">332</text>
+<text x="350" y="309" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="309" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="308" class="c-ink t-s">터미널 구멍: 뒷판 윗변에서 40 · 가로 68</text>
+<line x1="16" y1="318" x2="704" y2="318" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="318" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="337" class="c-ink t-m" text-anchor="middle">6</text>
+<text x="62" y="337" class="c-ink t-m t-b">공기실 뒷벽</text>
+<text x="252" y="337" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="337" class="c-ink t-m" text-anchor="end">80</text>
+<text x="350" y="337" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="337" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<text x="430" y="336" class="c-rear t-s">위쪽 17mm 틈 = 스로트. 구멍 없음</text>
+<line x1="16" y1="346" x2="704" y2="346" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="365" class="c-ink t-m" text-anchor="middle">7</text>
+<text x="62" y="365" class="c-ink t-m t-b">칸막이 P1</text>
+<text x="252" y="365" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="365" class="c-ink t-m" text-anchor="end">168</text>
+<text x="350" y="365" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="365" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="374" x2="704" y2="374" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="374" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="393" class="c-ink t-m" text-anchor="middle">8</text>
+<text x="62" y="393" class="c-ink t-m t-b">칸막이 P2</text>
+<text x="252" y="393" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="393" class="c-ink t-m" text-anchor="end">160</text>
+<text x="350" y="393" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="393" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="402" x2="704" y2="402" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="421" class="c-ink t-m" text-anchor="middle">9</text>
+<text x="62" y="421" class="c-ink t-m t-b"><tspan x="62" dy="0">칸막이 P3 (공기실</tspan><tspan x="62" dy="18">바닥 겸용)</tspan></text>
+<text x="252" y="421" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="421" class="c-ink t-m" text-anchor="end">246</text>
+<text x="350" y="421" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="421" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="448" x2="704" y2="448" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="448" width="688" height="28" class="c-grid stroke-none" fill-opacity="0.45"/>
+<text x="35" y="467" class="c-ink t-m" text-anchor="middle">10</text>
+<text x="62" y="467" class="c-ink t-m t-b">칸막이 P4</text>
+<text x="252" y="467" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="467" class="c-ink t-m" text-anchor="end">231</text>
+<text x="350" y="467" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="467" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="476" x2="704" y2="476" class="c-grid fill-none" stroke-width="1"/>
+<text x="35" y="495" class="c-ink t-m" text-anchor="middle">11</text>
+<text x="62" y="495" class="c-ink t-m t-b">칸막이 P5</text>
+<text x="252" y="495" class="c-ink t-m" text-anchor="end">136</text>
+<text x="318" y="495" class="c-ink t-m" text-anchor="end">209</text>
+<text x="350" y="495" class="c-ink t-m" text-anchor="middle">1</text>
+<text x="398" y="495" class="c-ink t-m t-b" text-anchor="middle">2</text>
+<line x1="16" y1="504" x2="704" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<rect x="16" y="116" width="688" height="388" class="c-ink fill-none" stroke-width="1.4"/>
+<line x1="54" y1="116" x2="54" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="194" y1="116" x2="194" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="260" y1="116" x2="260" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="326" y1="116" x2="326" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="374" y1="116" x2="374" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<line x1="422" y1="116" x2="422" y2="504" class="c-grid fill-none" stroke-width="1"/>
+<text x="16" y="530" class="c-ink t-m t-b">무게 추정: 1개 약 4.3kg, 1조 약 8.6kg (유닛 제외, 근사)</text>
+<text x="16" y="552" class="c-mute t-s">좌표·치수는 모두 mm. 판 두께를 실측값으로 바꾸면 숫자가 달라지므로 실제 의뢰는 프로그램 재단표를 그대로 보냅니다.</text>
+<text x="16" y="570" class="c-mute t-s">받으면 바로 모든 부품 치수를 재서 이 표와 맞춰 봅니다 — 칸막이 1~2mm 차이도 꺾임 간격을 바꿉니다.</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 15-3 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 15-3.</span> 재단 의뢰서 예시 레이아웃</figcaption></figure></section><section class="chapter lvl-basic" id="ch16"><h2><span class="ch-no">16장</span> 마킹·접착 순서·기밀·유닛 장착·마감·안전 <span class="lv lv-basic" title="난이도">입문</span></h2><div class="summary"><p><strong class="summary-label">한 줄 요약</strong> 한쪽 측판에 칸막이 위치를 먼저 그리고, 그 측판 위에 부품을 차례로 세워 붙인 뒤 다른 측판을 덮습니다. 틈 하나가 혼 성능을 망치니 기밀이 가장 중요합니다.</p></div><p class="label">마킹</p><ol><li>측판 하나를 안쪽이 위로 오게 놓고, 설계도의 칸막이 위치(위에서부터의 거리)와 앞뒤 시작·끝점을 연필로 그립니다. Fostex도 측판에 붙일 판의 위치를 미리 표시해 두라고 안내합니다 <a class="cite" href="sources.html#s-14" title="참고 자료 14">[14]</a>.</li><li>칸막이는 판 두께만큼의 띠로 그리고, &quot;어느 쪽 선에 맞추는지&quot; 표시합니다. <a class="to-designer" href="designer.html">설계 프로그램</a>의 금긋기 표는 바깥면 기준 좌표(내부 좌표 + 판 두께)로 나옵니다.</li></ol><p class="label">접착 순서(권장 흐름)</p><ol><li>측판 A를 바닥에 눕힘</li><li>천판·지판, 뒷판을 측판 A에 세워 붙임(직각자로 확인)</li><li>뒷판에 붙는 칸막이(설계에 따라 P2, P4 등)를 붙임</li><li>공기실 바닥 칸막이(<a class="xref" href="appendix-a.html">부록 A</a>의 P3)를 붙임 → 그 위에 공기실 뒷벽을 세움(천판과 스로트 높이만큼 띄움) → 공기실 뒷벽 뒷면에 맞대어 첫 칸막이(P1) → 나머지 배플 쪽 칸막이(P5 등). 공기실 뒷벽은 공기실 바닥 칸막이 윗면을 기준으로 세우므로 반드시 그다음에 붙입니다.</li><li>배선: 터미널에서 공기실까지 선을 미리 통과시키고 통과 구멍을 본드·실리콘으로 막음. Fostex 예제도 판을 붙이기 전에 배선을 구멍(φ8, 케이블에 맞춰 조정)으로 통과시키라고 안내합니다 <a class="cite" href="sources.html#s-14" title="참고 자료 14">[14]</a>.</li><li>배플 붙임</li><li>모든 이음매에 본드를 확인한 뒤 측판 B를 덮고 클램핑</li><li>경화 후 유닛 구멍 가공(또는 미리 가공), 모서리 다듬기</li></ol><p>경화 시간(일반적인 목공 본드 기준, 제품 설명서가 우선): 클램프는 30분~1시간 유지하고, 힘이 걸리는 다음 단계(측판 B 덮기, 유닛 장착)는 하루 정도 완전 경화한 뒤에 합니다.</p><ul><li>Fostex FE88-Sol 예제처럼 판 끝이 비스듬히 만나는 곳은 틈이 생기기 쉬우므로 본드를 넉넉히 씁니다 <a class="cite" href="sources.html#s-14" title="참고 자료 14">[14]</a>.</li><li>판 수가 많아 오차가 쌓이기 쉽습니다. 한 번에 다 붙이지 말고 단계마다 직각을 확인합니다.</li></ul><p class="label">기밀 — 가장 중요</p><ul><li>혼 경로의 틈은 지름 몇 mm라도 공기실과 혼의 압력을 빼서 저음을 잃게 합니다.</li><li>모든 이음에 목공 본드를 끊기지 않게 연속으로 바릅니다.</li><li>조립 뒤 손이 닿는 안쪽 모서리는 실리콘이나 본드로 필렛(모서리를 따라 둥글게 채운 띠)을 만들어 막습니다. 측판 B를 덮기 전에 측판 A 쪽 안쪽 모서리에 필렛을 먼저 남겨 둡니다.</li><li>배선 구멍, 터미널, 유닛 가스켓도 확인합니다.</li></ul><p class="label">유닛 장착</p><ul><li>구멍 위치: 설계 프로그램이 구멍 중심을 &quot;배플 윗변에서 몇 mm&quot;로 알려 줍니다(재단표 배플 비고, 정면도). 구멍 위에는 판 두께 이상(최소 9mm)의 띠를 남기고, 구멍 아래는 공기실 바닥과 조금 띄우는 규칙입니다. 배플 판에 금을 그을 때는 이 &quot;배플 윗변 기준&quot; 숫자를 쓰세요(바깥 윗면 기준 숫자에서 판 두께를 빼야 하는 혼동을 피함).</li><li>나사 구멍: 유닛 데이터시트의 나사 원(PCD) 위에 있습니다. 프로그램 정면도에 나사 원이 표시됩니다. 나사가 배플 윗변에 너무 가까우면(약 10mm 안) 판이 쪼개지기 쉬우므로, 유닛을 45° 돌려 나사가 윗변에서 떨어지게 다세요. 실물 유닛을 배플에 대고 나사 위치를 표시하는 것이 가장 확실합니다.</li><li>자작합판에 나사를 바로 박으면 유닛을 몇 번 떼었다 붙이는 동안 나사 자리가 뜯깁니다. 나사 골지름 정도의 예비 구멍(파일럿 홀, 예: M4 목나사면 φ2.5~3)을 먼저 뚫거나, 인서트 너트를 박고 볼트로 고정합니다.</li><li>유닛과 배플 사이에는 가스켓을 넣어 기밀을 지킵니다.</li><li><strong>천판 앞 모서리 라운드</strong>: 플랜지 윗단이 천판 두께보다 위에 오면(작은 공기실·큰 유닛·얇은 판에서 생김) 플랜지가 천판 앞 끝면에 걸칩니다. 이때 설계 프로그램이 &quot;플랜지가 천판 앞 모서리에 걸침 — 라운드 금지&quot; 정보를 띄웁니다. 그 표시가 나오면 천판 앞 모서리를 라운드·모따기하지 마세요. 플랜지가 떠서 틈이 생깁니다.</li><li><a class="xref" href="appendix-a.html">부록 A</a> 예제는 플랜지 윗단이 바깥 위면에서 약 14mm로 천판(12mm)에 걸치지 않고 배플 위에만 놓입니다(프로그램 출력). 그래도 가스켓 자리를 지키려면 앞 모서리 라운드는 R10 이하로 작게만 하세요.</li></ul><p class="label">유닛 테 매립(턱 가공)과 이중 배플</p><ul><li>유닛 플랜지(테)를 배플 위에 그냥 얹으면 플랜지 두께만큼 단차가 생깁니다. 이 단차가 고음을 반사·회절시켜, 트위터는 테를 매립하지 않으면 고역(대략 3kHz 위)이 들쭉날쭉해지고 매립하면 평탄해진다는 실측 사례가 있습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.69~70, p.190~191]</a>. <strong>풀레인지는 고음까지 혼자 내므로 트위터와 같은 조건</strong>입니다. 3kHz 위 특성을 다듬고 싶다면 테 매립을 권합니다.</li><li>설계 프로그램은 유닛을 배플 위에 <strong>얹는</strong> 것을 기본으로 계산합니다(구멍 위치, 플랜지 위치, 자석 여유). 매립해도 구멍 중심 위치는 그대로 쓰면 됩니다.</li><li>방법 ① 턱 가공: 트리머와 원형 지그로 테 지름(프레임 외경 + 1mm 정도)만큼 테 두께 깊이로 판 뒤, 안쪽 구멍을 뚫습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.69~70]</a>. 턱 깊이만큼 나사가 물리는 판 두께가 줄고, 유닛 깊이(자석) 여유는 턱 깊이만큼 줄어듭니다 — 프로그램의 자석 여유에서 턱 깊이를 빼서 다시 확인하세요.</li><li>방법 ② 이중 배플: 테 두께와 비슷한 얇은 판(예: 3~6mm)에 테 지름 구멍을 뚫어 앞에 덧붙입니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.70]</a>. 가장 쉽습니다. 이때 주의할 점:<ul><li>외형 깊이가 앞판 두께만큼 늘어납니다. 재단표에 앞판(바깥 치수, 구멍 = 테 지름, 개구 자리도 같은 크기로 비움)을 직접 추가하세요.</li><li>원래 배플의 구멍은 프로그램 값(예제 φ80) 그대로, 앞판 구멍만 테 지름(예제 φ100 + 1mm)으로 뚫습니다.</li><li>앞판이 개구 앞을 지나므로 개구 통로가 앞판 두께만큼 길어집니다(영향은 작음).</li><li>유닛 장착면이 원래 배플 앞면이므로 자석 여유는 그대로입니다.</li></ul></li><li><a class="xref" href="appendix-a.html">부록 A</a> 예제에 턱을 파면 턱 위로 배플이 약 2mm만 남습니다(플랜지 윗단이 바깥 위면에서 14mm, 배플 윗변은 12mm, 계산). 이 예제는 턱 가공보다 <strong>이중 배플</strong>이 안전합니다.</li></ul><p class="label">유닛 구멍 뒤쪽 면취(공기실 쪽)</p><ul><li>배플 뒷면(공기실 쪽)의 구멍 가장자리를 45°로 깎아 내면 콘 뒤의 공기가 공기실로 드나드는 길이 넓어집니다. 배플이 두껍고 자석이 클수록 중요하다고 국내 입문서가 해외 자작가의 글을 인용해 소개합니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.193~194]</a>.</li><li>BH에서는 특히 중요합니다. 8~10cm 유닛에 12~15mm 배플이면 프레임 다리와 배플 두께가 콘 뒤의 통로를 좁히는데, 이 길이 막히면 공기실·스로트가 설계대로 동작하지 않습니다.</li><li>방법: 트리머 45° 면취 비트로 배플 뒷면 구멍 둘레를 판 두께의 절반~2/3 깊이까지. 나사 자리는 남기세요.</li></ul><p class="label">꺾임부 R·보강</p><ul><li>꺾임부에 R(곡면)이나 삼각 보강을 넣으면 흐름이 부드러워지지만 혼 용적이 줄어듭니다. DDBH라면 덕트 동작점이 바뀔 수 있습니다 <a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a>. Fostex FE208EΣ 예제는 R50 곡면을 씁니다 <a class="cite" href="sources.html#s-16" title="참고 자료 16">[16]</a>.</li><li>판 공진 점검(<a class="xref" href="#ch15" title="15장 재료·도구·판 두께·재단 의뢰">15장</a>)에서 주황이 나온 판에는 보강목을 판 가운데를 가로지르게 붙입니다.</li></ul><p class="label">배플 모서리와 그릴</p><ul><li>날카로운 배플 모서리는 고음을 회절시켜 특성을 들쭉날쭉하게 만듭니다. 모서리를 라운드하거나 모따기하면 줄어듭니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.19, p.188~192]</a>. 풀레인지 BH는 배플 옆 모서리를 라운드·모따기하세요. 단, 프로그램이 &quot;플랜지 걸침&quot;을 표시하면 천판 앞 모서리는 제외합니다(위 유닛 장착).</li><li>그릴 틀도 모서리처럼 작용해, 3~6kHz에 최대 약 4dB의 딥을 만든 실측 사례가 있습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.188~192]</a>. 그릴을 단다면 틀 안쪽을 모따기하고, 측정·튜닝할 때는 그릴을 떼세요.</li></ul><p class="label">마감</p><ul><li>자작합판은 칠만 해도 됩니다. 입문서가 권하는 방법은 수성 바니시입니다: 400방 이상으로 샌딩 → 스펀지로 얇게 바름 → 완전히 말림 → 고운 사포로 가볍게 → 이 과정을 3회 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.79]</a>. 색이 거의 변하지 않고 마구리(판 단면)도 진해지지 않습니다. 오일은 쉽지만 누렇게 변하고 마구리가 진해지는 편입니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.79]</a>.</li><li>MDF로 만들었다면 습기 때문에 안팎을 마감하는 것이 좋습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.62]</a>.</li><li>유닛을 붙이기 전에 마감을 끝냅니다.</li></ul><p class="label">안전</p><ul><li>톱·트리머·드릴 사용 시 보안경, 분진 마스크, 청력 보호구.</li><li>트리머·드릴 같은 회전 공구를 쓸 때는 장갑을 끼지 마세요. 장갑이 회전부에 말려들 수 있습니다 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.67]</a>.</li><li>서클커터는 권하지 않습니다. 꼭 써야 하면 렌치로 조이는 방식에 투명 커버가 달린 것만 <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.68]</a>.</li><li>접착제·마감재는 환기가 되는 곳에서.</li><li>클램핑 중인 상자는 넘어지지 않게 고정.</li></ul><figure class="figure" id="fig-16-1"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" class="fig" role="img" aria-labelledby="t-16-1">
+<title id="t-16-1">그림 16-1. 마킹 도면 (측판 A)</title>
+<rect x="74" y="64" width="356.5" height="13.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="74" y="459.6" width="356.5" height="13.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="74" y="77.8" width="13.8" height="279.45" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="416.7" y="77.8" width="13.8" height="381.8" class="c-board" stroke-width="0.6" fill-opacity="0.22"/>
+<rect x="200.5" y="97.35" width="193.2" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="232.7" y="137.6" width="184" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="87.8" y="189.35" width="282.9" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="151.05" y="256.05" width="265.65" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="87.8" y="343.45" width="240.35" height="13.8" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="186.7" y="97.35" width="13.8" height="92" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="74" y="64" width="356.5" height="409.4" class="c-ink fill-none" stroke-width="1.6"/>
+<line x1="58" y1="64" x2="58" y2="473.4" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="54" y1="64" x2="74" y2="64" class="c-dim fill-none" stroke-width="0.8"/>
+<text x="52" y="68" class="c-dim t-s stroke-none" text-anchor="end">0</text>
+<line x1="54" y1="97.35" x2="199.5" y2="97.35" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="101.35" class="c-dim t-s stroke-none" text-anchor="end">29</text>
+<line x1="54" y1="137.6" x2="231.7" y2="137.6" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="141.6" class="c-dim t-s stroke-none" text-anchor="end">64</text>
+<line x1="54" y1="189.35" x2="86.8" y2="189.35" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="193.35" class="c-dim t-s stroke-none" text-anchor="end">109</text>
+<line x1="54" y1="256.05" x2="150.05" y2="256.05" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="260.05" class="c-dim t-s stroke-none" text-anchor="end">167</text>
+<line x1="54" y1="343.45" x2="86.8" y2="343.45" class="c-dim fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<text x="52" y="347.45" class="c-dim t-s stroke-none" text-anchor="end">243</text>
+<line x1="54" y1="473.4" x2="74" y2="473.4" class="c-dim fill-none" stroke-width="0.8"/>
+<text x="52" y="477.4" class="c-dim t-s stroke-none" text-anchor="end">356</text>
+<text x="58" y="38" class="c-dim t-s stroke-none" text-anchor="middle">y (위에서)</text>
+<text x="297.1" y="125.15" class="c-ink t-s t-b stroke-none" text-anchor="middle">P1  x 110 ~ 278</text>
+<text x="324.7" y="165.4" class="c-ink t-s t-b stroke-none" text-anchor="middle">P2  x 138 ~ 298</text>
+<text x="229.25" y="217.15" class="c-ink t-s t-b stroke-none" text-anchor="middle">P3  x 12 ~ 258</text>
+<text x="283.88" y="283.85" class="c-ink t-s t-b stroke-none" text-anchor="middle">P4  x 67 ~ 298</text>
+<text x="207.98" y="371.25" class="c-ink t-s t-b stroke-none" text-anchor="middle">P5  x 12 ~ 221</text>
+<text x="180.7" y="116.9" class="c-ink t-s t-b stroke-none" text-anchor="end">공기실 뒷벽 →</text>
+<text x="180.7" y="133" class="c-ink t-s stroke-none" text-anchor="end">x 98~110</text>
+<text x="180.7" y="160.6" class="c-ink t-s stroke-none" text-anchor="end">y 29~109</text>
+<text x="252.25" y="74.9" class="c-ink t-s stroke-none" text-anchor="middle">천판 자리</text>
+<text x="252.25" y="470.5" class="c-ink t-s stroke-none" text-anchor="middle">지판 자리</text>
+<text x="84.9" y="294" class="c-ink t-s stroke-none" text-anchor="middle" transform="rotate(-90 84.9 294)">배플 자리</text>
+<text x="427.6" y="294" class="c-ink t-s stroke-none" text-anchor="middle" transform="rotate(-90 427.6 294)">뒷판 자리</text>
+<text x="93.8" y="397.25" class="c-mute t-s stroke-none">← 개구 (배플 없음)</text>
+<text x="93.8" y="182.45" class="c-mute t-s stroke-none">(공기실 자리)</text>
+<line x1="74" y1="475.4" x2="74" y2="494.4" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="430.5" y1="475.4" x2="430.5" y2="494.4" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="77" y1="491.4" x2="427.5" y2="491.4" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="430.5,491.4 426.04,493.67 426.04,489.13" class="c-dim stroke-none"/>
+<polygon points="74,491.4 78.46,489.13 78.46,493.67" class="c-dim stroke-none"/>
+<text x="252.25" y="487.4" class="c-dim t-s stroke-none" text-anchor="middle">310</text>
+<text x="74" y="511.4" class="c-mute t-s stroke-none">← 앞 (배플 쪽)</text>
+<text x="430.5" y="511.4" class="c-mute t-s stroke-none" text-anchor="end">뒤 (뒷판 쪽) →</text>
+<text x="74" y="54" class="c-dim t-s stroke-none">x (앞면에서) →</text>
+<text x="452.5" y="84" class="c-ink t-m t-b stroke-none">띠마다 붙는 곳</text>
+<text x="452.5" y="106" class="c-ink t-s t-b stroke-none">P1</text>
+<text x="452.5" y="122" class="c-mute t-s stroke-none">뒷벽에 맞댐 · 뒤 20 띄움</text>
+<text x="452.5" y="144" class="c-ink t-s t-b stroke-none">P2</text>
+<text x="452.5" y="160" class="c-mute t-s stroke-none">앞 28 띄움 · 뒷판에 맞댐</text>
+<text x="452.5" y="182" class="c-ink t-s t-b stroke-none">P3 (공기실 바닥)</text>
+<text x="452.5" y="198" class="c-mute t-s stroke-none">배플에 맞댐 · 뒤 40 띄움</text>
+<text x="452.5" y="220" class="c-ink t-s t-b stroke-none">P4</text>
+<text x="452.5" y="236" class="c-mute t-s stroke-none">앞 55 띄움 · 뒷판에 맞댐</text>
+<text x="452.5" y="258" class="c-ink t-s t-b stroke-none">P5</text>
+<text x="452.5" y="274" class="c-mute t-s stroke-none">배플에 맞댐 · 뒤 77 띄움</text>
+<text x="452.5" y="296" class="c-ink t-s t-b stroke-none">공기실 뒷벽</text>
+<text x="452.5" y="312" class="c-mute t-s stroke-none">P3 위에 얹음</text>
+<text x="452.5" y="328" class="c-mute t-s stroke-none">천판에서 17 띄움(스로트)</text>
+<text x="452.5" y="358" class="c-ink t-s stroke-none">띠 = 판 두께 12mm</text>
+<text x="452.5" y="375" class="c-ink t-s stroke-none">위쪽 선에 칸막이 윗면을 맞춤</text>
+<text x="452.5" y="392" class="c-ink t-s stroke-none">좌표 = 바깥면 기준 (프로그램</text>
+<text x="452.5" y="409" class="c-ink t-s stroke-none">금긋기 표와 같음)</text>
+<text x="452.5" y="426" class="c-ink t-s stroke-none">내부 좌표 + 12 = 바깥 좌표</text>
+<text x="10" y="24" class="c-ink t-m t-b stroke-none">측판 A 안쪽 면 (310 × 356mm) — 단위 mm</text>
+<text x="74" y="533.4" class="tag t-s stroke-none">설계 프로그램 기본값(Alpair5 v2, BH)의 금긋기 표로 그림</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-1 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-1.</span> 마킹 도면 (측판 A)</figcaption></figure><figure class="figure" id="fig-16-2"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" class="fig" role="img" aria-labelledby="t-16-2 d-16-2">
+<title id="t-16-2">그림 16-2. 접착 순서도</title>
+<desc id="d-16-2">측판 A를 눕히고 천판·지판·뒷판, P2·P4, P3→공기실 뒷벽→P1→P5 순서로 세워 붙인 뒤 배선과 필렛, 배플과 측판 B를 덮는 6단계. 각 단계 클램프 30분~1시간, 마지막에 완전 경화 하루.</desc>
+<polygon points="26.2,143.5 112.4,209.3 112.4,204.5 26.2,138.7" class="c-rear stroke-none"/>
+<polygon points="112.4,209.3 237.9,184.7 237.9,180 112.4,204.5" class="c-rear stroke-none"/>
+<polygon points="26.2,138.7 151.7,114.2 237.9,180 112.4,204.5" class="c-rear-light stroke-none"/>
+<polygon points="26.2,143.5 112.4,209.3 112.4,204.5 26.2,138.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.4,209.3 237.9,184.7 237.9,180 112.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="26.2,138.7 151.7,114.2 237.9,180 112.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="26" cy="226" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="26" y="230.5" class="c-ink t-s t-b" text-anchor="middle">1</text>
+<text x="42" y="231" class="c-ink t-m t-b">측판 A를 바닥에 눕힘</text>
+<text x="16" y="251" class="c-mute t-s">안쪽 면이 위로, 금긋기 끝난 상태</text>
+<polygon points="264.2,143.5 350.4,209.3 350.4,204.5 264.2,138.7" class="c-grid stroke-none"/>
+<polygon points="350.4,209.3 475.9,184.7 475.9,180 350.4,204.5" class="c-grid stroke-none"/>
+<polygon points="264.2,138.7 389.7,114.2 475.9,180 350.4,204.5" class="c-paper stroke-none"/>
+<polygon points="264.2,143.5 350.4,209.3 350.4,204.5 264.2,138.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="350.4,209.3 475.9,184.7 475.9,180 350.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,138.7 389.7,114.2 475.9,180 350.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,138.7 267.1,141 267.1,87.1 264.2,84.9" class="c-rear stroke-none"/>
+<polygon points="267.1,141 392.6,116.4 392.6,62.5 267.1,87.1" class="c-rear stroke-none"/>
+<polygon points="264.2,84.9 389.7,60.3 392.6,62.5 267.1,87.1" class="c-rear-light stroke-none"/>
+<polygon points="264.2,138.7 267.1,141 267.1,87.1 264.2,84.9" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="267.1,141 392.6,116.4 392.6,62.5 267.1,87.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,84.9 389.7,60.3 392.6,62.5 267.1,87.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="387.8,117.3 468.1,178.7 468.1,124.8 387.8,63.5" class="c-rear stroke-none"/>
+<polygon points="468.1,178.7 473,177.8 473,123.9 468.1,124.8" class="c-rear stroke-none"/>
+<polygon points="387.8,63.5 392.6,62.5 473,123.9 468.1,124.8" class="c-rear-light stroke-none"/>
+<polygon points="387.8,117.3 468.1,178.7 468.1,124.8 387.8,63.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="468.1,178.7 473,177.8 473,123.9 468.1,124.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="387.8,63.5 392.6,62.5 473,123.9 468.1,124.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="347.5,202.3 350.4,204.5 350.4,150.7 347.5,148.4" class="c-rear stroke-none"/>
+<polygon points="350.4,204.5 475.9,180 475.9,126.1 350.4,150.7" class="c-rear stroke-none"/>
+<polygon points="347.5,148.4 473,123.9 475.9,126.1 350.4,150.7" class="c-rear-light stroke-none"/>
+<polygon points="347.5,202.3 350.4,204.5 350.4,150.7 347.5,148.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="350.4,204.5 475.9,180 475.9,126.1 350.4,150.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="347.5,148.4 473,123.9 475.9,126.1 350.4,150.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="264" cy="226" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="264" y="230.5" class="c-ink t-s t-b" text-anchor="middle">2</text>
+<text x="280" y="231" class="c-ink t-m t-b">+ 천판·지판·뒷판</text>
+<text x="254" y="251" class="c-mute t-s">세워 붙이고 직각자로 직각 확인</text>
+<g transform="translate(250,10) scale(0.36)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="276" y="26" class="c-mute t-s">30분~1시간</text>
+<polygon points="502.2,143.5 588.4,209.3 588.4,204.5 502.2,138.7" class="c-grid stroke-none"/>
+<polygon points="588.4,209.3 713.9,184.7 713.9,180 588.4,204.5" class="c-grid stroke-none"/>
+<polygon points="502.2,138.7 627.7,114.2 713.9,180 588.4,204.5" class="c-paper stroke-none"/>
+<polygon points="502.2,143.5 588.4,209.3 588.4,204.5 502.2,138.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="588.4,209.3 713.9,184.7 713.9,180 588.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,138.7 627.7,114.2 713.9,180 588.4,204.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,138.7 505.1,141 505.1,87.1 502.2,84.9" class="c-grid stroke-none"/>
+<polygon points="505.1,141 630.6,116.4 630.6,62.5 505.1,87.1" class="c-grid stroke-none"/>
+<polygon points="502.2,84.9 627.7,60.3 630.6,62.5 505.1,87.1" class="c-paper stroke-none"/>
+<polygon points="502.2,138.7 505.1,141 505.1,87.1 502.2,84.9" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="505.1,141 630.6,116.4 630.6,62.5 505.1,87.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,84.9 627.7,60.3 630.6,62.5 505.1,87.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="625.8,117.3 706.1,178.7 706.1,124.8 625.8,63.5" class="c-grid stroke-none"/>
+<polygon points="706.1,178.7 711,177.8 711,123.9 706.1,124.8" class="c-grid stroke-none"/>
+<polygon points="625.8,63.5 630.6,62.5 711,123.9 706.1,124.8" class="c-paper stroke-none"/>
+<polygon points="625.8,117.3 706.1,178.7 706.1,124.8 625.8,63.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="706.1,178.7 711,177.8 711,123.9 706.1,124.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="625.8,63.5 630.6,62.5 711,123.9 706.1,124.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="573.6,139.6 576.5,141.8 576.5,88 573.6,85.8" class="c-rear stroke-none"/>
+<polygon points="576.5,141.8 641.3,129.2 641.3,75.3 576.5,88" class="c-rear stroke-none"/>
+<polygon points="573.6,85.8 638.4,73.1 641.3,75.3 576.5,88" class="c-rear-light stroke-none"/>
+<polygon points="573.6,139.6 576.5,141.8 576.5,88 573.6,85.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="576.5,141.8 641.3,129.2 641.3,75.3 576.5,88" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="573.6,85.8 638.4,73.1 641.3,75.3 576.5,88" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.8,164.3 572.7,166.5 572.7,112.6 569.8,110.4" class="c-rear stroke-none"/>
+<polygon points="572.7,166.5 666.2,148.2 666.2,94.4 572.7,112.6" class="c-rear stroke-none"/>
+<polygon points="569.8,110.4 663.3,92.1 666.2,94.4 572.7,112.6" class="c-rear-light stroke-none"/>
+<polygon points="569.8,164.3 572.7,166.5 572.7,112.6 569.8,110.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="572.7,166.5 666.2,148.2 666.2,94.4 572.7,112.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.8,110.4 663.3,92.1 666.2,94.4 572.7,112.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="585.5,202.3 588.4,204.5 588.4,150.7 585.5,148.4" class="c-grid stroke-none"/>
+<polygon points="588.4,204.5 713.9,180 713.9,126.1 588.4,150.7" class="c-grid stroke-none"/>
+<polygon points="585.5,148.4 711,123.9 713.9,126.1 588.4,150.7" class="c-paper stroke-none"/>
+<polygon points="585.5,202.3 588.4,204.5 588.4,150.7 585.5,148.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="588.4,204.5 713.9,180 713.9,126.1 588.4,150.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="585.5,148.4 711,123.9 713.9,126.1 588.4,150.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="502" cy="226" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="502" y="230.5" class="c-ink t-s t-b" text-anchor="middle">3</text>
+<text x="518" y="231" class="c-ink t-m t-b">+ P2·P4 (뒷판 쪽 칸막이)</text>
+<text x="492" y="251" class="c-mute t-s">뒷판에 붙는 칸막이부터</text>
+<g transform="translate(488,10) scale(0.36)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="514" y="26" class="c-mute t-s">30분~1시간</text>
+<polygon points="26.2,405.5 112.4,471.3 112.4,466.5 26.2,400.7" class="c-grid stroke-none"/>
+<polygon points="112.4,471.3 237.9,446.7 237.9,442 112.4,466.5" class="c-grid stroke-none"/>
+<polygon points="26.2,400.7 151.7,376.2 237.9,442 112.4,466.5" class="c-paper stroke-none"/>
+<polygon points="26.2,405.5 112.4,471.3 112.4,466.5 26.2,400.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.4,471.3 237.9,446.7 237.9,442 112.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="26.2,400.7 151.7,376.2 237.9,442 112.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="26.2,400.7 29.1,403 29.1,349.1 26.2,346.9" class="c-grid stroke-none"/>
+<polygon points="29.1,403 154.6,378.4 154.6,324.5 29.1,349.1" class="c-grid stroke-none"/>
+<polygon points="26.2,346.9 151.7,322.3 154.6,324.5 29.1,349.1" class="c-paper stroke-none"/>
+<polygon points="26.2,400.7 29.1,403 29.1,349.1 26.2,346.9" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="29.1,403 154.6,378.4 154.6,324.5 29.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="26.2,346.9 151.7,322.3 154.6,324.5 29.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="149.8,379.3 230.1,440.7 230.1,386.8 149.8,325.5" class="c-grid stroke-none"/>
+<polygon points="230.1,440.7 235,439.8 235,385.9 230.1,386.8" class="c-grid stroke-none"/>
+<polygon points="149.8,325.5 154.6,324.5 235,385.9 230.1,386.8" class="c-paper stroke-none"/>
+<polygon points="149.8,379.3 230.1,440.7 230.1,386.8 149.8,325.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="230.1,440.7 235,439.8 235,385.9 230.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="149.8,325.5 154.6,324.5 235,385.9 230.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="77.8,397.4 80.7,399.6 80.7,345.7 77.8,343.5" class="c-rear stroke-none"/>
+<polygon points="80.7,399.6 148.7,386.3 148.7,332.4 80.7,345.7" class="c-rear stroke-none"/>
+<polygon points="77.8,343.5 145.8,330.2 148.7,332.4 80.7,345.7" class="c-rear-light stroke-none"/>
+<polygon points="77.8,397.4 80.7,399.6 80.7,345.7 77.8,343.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="80.7,399.6 148.7,386.3 148.7,332.4 80.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="77.8,343.5 145.8,330.2 148.7,332.4 80.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="97.6,401.6 100.5,403.8 100.5,350 97.6,347.8" class="c-grid stroke-none"/>
+<polygon points="100.5,403.8 165.3,391.2 165.3,337.3 100.5,350" class="c-grid stroke-none"/>
+<polygon points="97.6,347.8 162.4,335.1 165.3,337.3 100.5,350" class="c-paper stroke-none"/>
+<polygon points="97.6,401.6 100.5,403.8 100.5,350 97.6,347.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="100.5,403.8 165.3,391.2 165.3,337.3 100.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="97.6,347.8 162.4,335.1 165.3,337.3 100.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="72.9,398.3 92.3,413.1 92.3,359.3 72.9,344.5" class="c-rear stroke-none"/>
+<polygon points="92.3,413.1 97.1,412.2 97.1,358.3 92.3,359.3" class="c-rear stroke-none"/>
+<polygon points="72.9,344.5 77.8,343.5 97.1,358.3 92.3,359.3" class="c-rear-light stroke-none"/>
+<polygon points="72.9,398.3 92.3,413.1 92.3,359.3 72.9,344.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="92.3,413.1 97.1,412.2 97.1,358.3 92.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="72.9,344.5 77.8,343.5 97.1,358.3 92.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="57.5,419.9 60.4,422.1 60.4,368.3 57.5,366.1" class="c-rear stroke-none"/>
+<polygon points="60.4,422.1 160,402.7 160,348.8 60.4,368.3" class="c-rear stroke-none"/>
+<polygon points="57.5,366.1 157.1,346.6 160,348.8 60.4,368.3" class="c-rear-light stroke-none"/>
+<polygon points="57.5,419.9 60.4,422.1 60.4,368.3 57.5,366.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="60.4,422.1 160,402.7 160,348.8 60.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="57.5,366.1 157.1,346.6 160,348.8 60.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="93.8,426.3 96.7,428.5 96.7,374.6 93.8,372.4" class="c-grid stroke-none"/>
+<polygon points="96.7,428.5 190.2,410.2 190.2,356.4 96.7,374.6" class="c-grid stroke-none"/>
+<polygon points="93.8,372.4 187.3,354.1 190.2,356.4 96.7,374.6" class="c-paper stroke-none"/>
+<polygon points="93.8,426.3 96.7,428.5 96.7,374.6 93.8,372.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="96.7,428.5 190.2,410.2 190.2,356.4 96.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="93.8,372.4 187.3,354.1 190.2,356.4 96.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="89.9,444.7 92.8,446.9 92.8,393.1 89.9,390.8" class="c-rear stroke-none"/>
+<polygon points="92.8,446.9 177.4,430.4 177.4,376.5 92.8,393.1" class="c-rear stroke-none"/>
+<polygon points="89.9,390.8 174.5,374.3 177.4,376.5 92.8,393.1" class="c-rear-light stroke-none"/>
+<polygon points="89.9,444.7 92.8,446.9 92.8,393.1 89.9,390.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="92.8,446.9 177.4,430.4 177.4,376.5 92.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="89.9,390.8 174.5,374.3 177.4,376.5 92.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="109.5,464.3 112.4,466.5 112.4,412.7 109.5,410.4" class="c-grid stroke-none"/>
+<polygon points="112.4,466.5 237.9,442 237.9,388.1 112.4,412.7" class="c-grid stroke-none"/>
+<polygon points="109.5,410.4 235,385.9 237.9,388.1 112.4,412.7" class="c-paper stroke-none"/>
+<polygon points="109.5,464.3 112.4,466.5 112.4,412.7 109.5,410.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="112.4,466.5 237.9,442 237.9,388.1 112.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="109.5,410.4 235,385.9 237.9,388.1 112.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="108.7" cy="357.4" r="8" class="c-paper stroke-none"/>
+<circle cx="108.7" cy="357.4" r="8" class="c-ink fill-none" stroke-width="1.2"/>
+<text x="108.7" y="361.4" class="c-ink t-s t-b" text-anchor="middle">1</text>
+<circle cx="85" cy="351.4" r="8" class="c-paper stroke-none"/>
+<circle cx="85" cy="351.4" r="8" class="c-ink fill-none" stroke-width="1.2"/>
+<text x="85" y="355.4" class="c-ink t-s t-b" text-anchor="middle">2</text>
+<circle cx="113.2" cy="338" r="8" class="c-paper stroke-none"/>
+<circle cx="113.2" cy="338" r="8" class="c-ink fill-none" stroke-width="1.2"/>
+<text x="113.2" y="342" class="c-ink t-s t-b" text-anchor="middle">3</text>
+<circle cx="133.7" cy="383.7" r="8" class="c-paper stroke-none"/>
+<circle cx="133.7" cy="383.7" r="8" class="c-ink fill-none" stroke-width="1.2"/>
+<text x="133.7" y="387.7" class="c-ink t-s t-b" text-anchor="middle">4</text>
+<circle cx="26" cy="488" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="26" y="492.5" class="c-ink t-s t-b" text-anchor="middle">4</text>
+<text x="42" y="493" class="c-ink t-m t-b">+ P3 → 뒷벽 → P1 → P5</text>
+<text x="16" y="513" class="c-mute t-s">뒷벽은 P3 위에, 천판과 17mm 띄움</text>
+<g transform="translate(12,272) scale(0.36)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="38" y="288" class="c-mute t-s">30분~1시간</text>
+<polygon points="264.2,405.5 350.4,471.3 350.4,466.5 264.2,400.7" class="c-grid stroke-none"/>
+<polygon points="350.4,471.3 475.9,446.7 475.9,442 350.4,466.5" class="c-grid stroke-none"/>
+<polygon points="264.2,400.7 389.7,376.2 475.9,442 350.4,466.5" class="c-paper stroke-none"/>
+<polygon points="264.2,405.5 350.4,471.3 350.4,466.5 264.2,400.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="350.4,471.3 475.9,446.7 475.9,442 350.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,400.7 389.7,376.2 475.9,442 350.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,400.7 267.1,403 267.1,349.1 264.2,346.9" class="c-grid stroke-none"/>
+<polygon points="267.1,403 392.6,378.4 392.6,324.5 267.1,349.1" class="c-grid stroke-none"/>
+<polygon points="264.2,346.9 389.7,322.3 392.6,324.5 267.1,349.1" class="c-paper stroke-none"/>
+<polygon points="264.2,400.7 267.1,403 267.1,349.1 264.2,346.9" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="267.1,403 392.6,378.4 392.6,324.5 267.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="264.2,346.9 389.7,322.3 392.6,324.5 267.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="387.8,379.3 468.1,440.7 468.1,386.8 387.8,325.5" class="c-grid stroke-none"/>
+<polygon points="468.1,440.7 473,439.8 473,385.9 468.1,386.8" class="c-grid stroke-none"/>
+<polygon points="387.8,325.5 392.6,324.5 473,385.9 468.1,386.8" class="c-paper stroke-none"/>
+<polygon points="387.8,379.3 468.1,440.7 468.1,386.8 387.8,325.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="468.1,440.7 473,439.8 473,385.9 468.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="387.8,325.5 392.6,324.5 473,385.9 468.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="315.8,397.4 318.7,399.6 318.7,345.7 315.8,343.5" class="c-grid stroke-none"/>
+<polygon points="318.7,399.6 386.7,386.3 386.7,332.4 318.7,345.7" class="c-grid stroke-none"/>
+<polygon points="315.8,343.5 383.8,330.2 386.7,332.4 318.7,345.7" class="c-paper stroke-none"/>
+<polygon points="315.8,397.4 318.7,399.6 318.7,345.7 315.8,343.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="318.7,399.6 386.7,386.3 386.7,332.4 318.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="315.8,343.5 383.8,330.2 386.7,332.4 318.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="335.6,401.6 338.5,403.8 338.5,350 335.6,347.8" class="c-grid stroke-none"/>
+<polygon points="338.5,403.8 403.3,391.2 403.3,337.3 338.5,350" class="c-grid stroke-none"/>
+<polygon points="335.6,347.8 400.4,335.1 403.3,337.3 338.5,350" class="c-paper stroke-none"/>
+<polygon points="335.6,401.6 338.5,403.8 338.5,350 335.6,347.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="338.5,403.8 403.3,391.2 403.3,337.3 338.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="335.6,347.8 400.4,335.1 403.3,337.3 338.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="310.9,398.3 330.3,413.1 330.3,359.3 310.9,344.5" class="c-grid stroke-none"/>
+<polygon points="330.3,413.1 335.1,412.2 335.1,358.3 330.3,359.3" class="c-grid stroke-none"/>
+<polygon points="310.9,344.5 315.8,343.5 335.1,358.3 330.3,359.3" class="c-paper stroke-none"/>
+<polygon points="310.9,398.3 330.3,413.1 330.3,359.3 310.9,344.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="330.3,413.1 335.1,412.2 335.1,358.3 330.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="310.9,344.5 315.8,343.5 335.1,358.3 330.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="295.5,419.9 298.4,422.1 298.4,368.3 295.5,366.1" class="c-grid stroke-none"/>
+<polygon points="298.4,422.1 398,402.7 398,348.8 298.4,368.3" class="c-grid stroke-none"/>
+<polygon points="295.5,366.1 395.1,346.6 398,348.8 298.4,368.3" class="c-paper stroke-none"/>
+<polygon points="295.5,419.9 298.4,422.1 298.4,368.3 295.5,366.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="298.4,422.1 398,402.7 398,348.8 298.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="295.5,366.1 395.1,346.6 398,348.8 298.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="331.8,426.3 334.7,428.5 334.7,374.6 331.8,372.4" class="c-grid stroke-none"/>
+<polygon points="334.7,428.5 428.2,410.2 428.2,356.4 334.7,374.6" class="c-grid stroke-none"/>
+<polygon points="331.8,372.4 425.3,354.1 428.2,356.4 334.7,374.6" class="c-paper stroke-none"/>
+<polygon points="331.8,426.3 334.7,428.5 334.7,374.6 331.8,372.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="334.7,428.5 428.2,410.2 428.2,356.4 334.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="331.8,372.4 425.3,354.1 428.2,356.4 334.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="327.9,444.7 330.8,446.9 330.8,393.1 327.9,390.8" class="c-grid stroke-none"/>
+<polygon points="330.8,446.9 415.4,430.4 415.4,376.5 330.8,393.1" class="c-grid stroke-none"/>
+<polygon points="327.9,390.8 412.5,374.3 415.4,376.5 330.8,393.1" class="c-paper stroke-none"/>
+<polygon points="327.9,444.7 330.8,446.9 330.8,393.1 327.9,390.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="330.8,446.9 415.4,430.4 415.4,376.5 330.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="327.9,390.8 412.5,374.3 415.4,376.5 330.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="347.5,464.3 350.4,466.5 350.4,412.7 347.5,410.4" class="c-grid stroke-none"/>
+<polygon points="350.4,466.5 475.9,442 475.9,388.1 350.4,412.7" class="c-grid stroke-none"/>
+<polygon points="347.5,410.4 473,385.9 475.9,388.1 350.4,412.7" class="c-paper stroke-none"/>
+<polygon points="347.5,464.3 350.4,466.5 350.4,412.7 347.5,410.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="350.4,466.5 475.9,442 475.9,388.1 350.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="347.5,410.4 473,385.9 475.9,388.1 350.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="396.6,360 387.1,353.5 310.2,368.5 316.5,373.3 302.7,383" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="402.3" cy="358.9" r="4" class="c-ink stroke-none"/>
+<polyline points="264.2,400.7 267.1,403 392.6,378.4" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="347.5,464.3 350.4,466.5 475.9,442" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="387.8,379.3 468.1,440.7 473,439.8" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310.9,398.3 330.3,413.1 335.1,412.2" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="315.8,397.4 318.7,399.6 386.7,386.3" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="335.6,401.6 338.5,403.8 403.3,391.2" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="295.5,419.9 298.4,422.1 398,402.7" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="331.8,426.3 334.7,428.5 428.2,410.2" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="327.9,444.7 330.8,446.9 415.4,430.4" class="c-rear fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="333.6" y="358.7" class="c-ink t-s t-b">배선</text>
+<circle cx="264" cy="488" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="264" y="492.5" class="c-ink t-s t-b" text-anchor="middle">5</text>
+<text x="280" y="493" class="c-ink t-m t-b">배선 통과·구멍 메움 + 필렛</text>
+<text x="254" y="513" class="c-mute t-s">측판 A 쪽 안쪽 모서리에 본드 필렛</text>
+<g transform="translate(250,272) scale(0.36)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="276" y="288" class="c-mute t-s">30분~1시간</text>
+<polygon points="502.2,405.5 588.4,471.3 588.4,466.5 502.2,400.7" class="c-grid stroke-none"/>
+<polygon points="588.4,471.3 713.9,446.7 713.9,442 588.4,466.5" class="c-grid stroke-none"/>
+<polygon points="502.2,400.7 627.7,376.2 713.9,442 588.4,466.5" class="c-paper stroke-none"/>
+<polygon points="502.2,405.5 588.4,471.3 588.4,466.5 502.2,400.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="588.4,471.3 713.9,446.7 713.9,442 588.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,400.7 627.7,376.2 713.9,442 588.4,466.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,400.7 505.1,403 505.1,349.1 502.2,346.9" class="c-grid stroke-none"/>
+<polygon points="505.1,403 630.6,378.4 630.6,324.5 505.1,349.1" class="c-grid stroke-none"/>
+<polygon points="502.2,346.9 627.7,322.3 630.6,324.5 505.1,349.1" class="c-paper stroke-none"/>
+<polygon points="502.2,400.7 505.1,403 505.1,349.1 502.2,346.9" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="505.1,403 630.6,378.4 630.6,324.5 505.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,346.9 627.7,322.3 630.6,324.5 505.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="625.8,379.3 706.1,440.7 706.1,386.8 625.8,325.5" class="c-grid stroke-none"/>
+<polygon points="706.1,440.7 711,439.8 711,385.9 706.1,386.8" class="c-grid stroke-none"/>
+<polygon points="625.8,325.5 630.6,324.5 711,385.9 706.1,386.8" class="c-paper stroke-none"/>
+<polygon points="625.8,379.3 706.1,440.7 706.1,386.8 625.8,325.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="706.1,440.7 711,439.8 711,385.9 706.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="625.8,325.5 630.6,324.5 711,385.9 706.1,386.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="553.8,397.4 556.7,399.6 556.7,345.7 553.8,343.5" class="c-grid stroke-none"/>
+<polygon points="556.7,399.6 624.7,386.3 624.7,332.4 556.7,345.7" class="c-grid stroke-none"/>
+<polygon points="553.8,343.5 621.8,330.2 624.7,332.4 556.7,345.7" class="c-paper stroke-none"/>
+<polygon points="553.8,397.4 556.7,399.6 556.7,345.7 553.8,343.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="556.7,399.6 624.7,386.3 624.7,332.4 556.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="553.8,343.5 621.8,330.2 624.7,332.4 556.7,345.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="573.6,401.6 576.5,403.8 576.5,350 573.6,347.8" class="c-grid stroke-none"/>
+<polygon points="576.5,403.8 641.3,391.2 641.3,337.3 576.5,350" class="c-grid stroke-none"/>
+<polygon points="573.6,347.8 638.4,335.1 641.3,337.3 576.5,350" class="c-paper stroke-none"/>
+<polygon points="573.6,401.6 576.5,403.8 576.5,350 573.6,347.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="576.5,403.8 641.3,391.2 641.3,337.3 576.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="573.6,347.8 638.4,335.1 641.3,337.3 576.5,350" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="548.9,398.3 568.3,413.1 568.3,359.3 548.9,344.5" class="c-grid stroke-none"/>
+<polygon points="568.3,413.1 573.1,412.2 573.1,358.3 568.3,359.3" class="c-grid stroke-none"/>
+<polygon points="548.9,344.5 553.8,343.5 573.1,358.3 568.3,359.3" class="c-paper stroke-none"/>
+<polygon points="548.9,398.3 568.3,413.1 568.3,359.3 548.9,344.5" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="568.3,413.1 573.1,412.2 573.1,358.3 568.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="548.9,344.5 553.8,343.5 573.1,358.3 568.3,359.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="533.5,419.9 536.4,422.1 536.4,368.3 533.5,366.1" class="c-grid stroke-none"/>
+<polygon points="536.4,422.1 636,402.7 636,348.8 536.4,368.3" class="c-grid stroke-none"/>
+<polygon points="533.5,366.1 633.1,346.6 636,348.8 536.4,368.3" class="c-paper stroke-none"/>
+<polygon points="533.5,419.9 536.4,422.1 536.4,368.3 533.5,366.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="536.4,422.1 636,402.7 636,348.8 536.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="533.5,366.1 633.1,346.6 636,348.8 536.4,368.3" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.8,426.3 572.7,428.5 572.7,374.6 569.8,372.4" class="c-grid stroke-none"/>
+<polygon points="572.7,428.5 666.2,410.2 666.2,356.4 572.7,374.6" class="c-grid stroke-none"/>
+<polygon points="569.8,372.4 663.3,354.1 666.2,356.4 572.7,374.6" class="c-paper stroke-none"/>
+<polygon points="569.8,426.3 572.7,428.5 572.7,374.6 569.8,372.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="572.7,428.5 666.2,410.2 666.2,356.4 572.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.8,372.4 663.3,354.1 666.2,356.4 572.7,374.6" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="565.9,444.7 568.8,446.9 568.8,393.1 565.9,390.8" class="c-grid stroke-none"/>
+<polygon points="568.8,446.9 653.4,430.4 653.4,376.5 568.8,393.1" class="c-grid stroke-none"/>
+<polygon points="565.9,390.8 650.5,374.3 653.4,376.5 568.8,393.1" class="c-paper stroke-none"/>
+<polygon points="565.9,444.7 568.8,446.9 568.8,393.1 565.9,390.8" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="568.8,446.9 653.4,430.4 653.4,376.5 568.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="565.9,390.8 650.5,374.3 653.4,376.5 568.8,393.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="505.1,403 563.9,447.9 563.9,394 505.1,349.1" class="c-rear stroke-none"/>
+<polygon points="563.9,447.9 568.8,446.9 568.8,393.1 563.9,394" class="c-rear stroke-none"/>
+<polygon points="505.1,349.1 510,348.1 568.8,393.1 563.9,394" class="c-rear-light stroke-none"/>
+<polygon points="505.1,403 563.9,447.9 563.9,394 505.1,349.1" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="563.9,447.9 568.8,446.9 568.8,393.1 563.9,394" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="505.1,349.1 510,348.1 568.8,393.1 563.9,394" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="585.5,464.3 588.4,466.5 588.4,412.7 585.5,410.4" class="c-grid stroke-none"/>
+<polygon points="588.4,466.5 713.9,442 713.9,388.1 588.4,412.7" class="c-grid stroke-none"/>
+<polygon points="585.5,410.4 711,385.9 713.9,388.1 588.4,412.7" class="c-paper stroke-none"/>
+<polygon points="585.5,464.3 588.4,466.5 588.4,412.7 585.5,410.4" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="588.4,466.5 713.9,442 713.9,388.1 588.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="585.5,410.4 711,385.9 713.9,388.1 588.4,412.7" class="c-ink fill-none" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="502.2,331 588.4,396.8 588.4,392.1 502.2,326.3" class="c-rear fill-none" stroke-width="1.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="588.4,396.8 713.9,372.3 713.9,367.5 588.4,392.1" class="c-rear fill-none" stroke-width="1.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<polygon points="502.2,326.3 627.7,301.7 713.9,367.5 588.4,392.1" class="c-rear fill-none" stroke-width="1.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<line x1="611.9" y1="353.4" x2="611.9" y2="355.9" class="c-ink fill-none" stroke-width="1.8" /><polygon points="611.9,362.9 608,354.9 615.7,354.9" class="c-ink stroke-none"/>
+<text x="623.7" y="317.7" class="c-rear t-s t-b" text-anchor="end">측판 B</text>
+<g transform="translate(490,420) scale(0.55)"><path d="M14 6 V60" class="c-ink fill-none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 9 H46 V15" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="15" width="12" height="4" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 44 H50" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 30 V58" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="40" y="26" width="12" height="4" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="39" y="52" width="14" height="9" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" rx="3"/><rect x="30" y="19" width="28" height="7" class="c-mute fill-none" stroke-width="1.4" stroke-dasharray="3 2"/></g>
+<circle cx="502" cy="488" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="502" y="492.5" class="c-ink t-s t-b" text-anchor="middle">6</text>
+<text x="518" y="493" class="c-ink t-m t-b">+ 배플 → 측판 B 덮고 클램프</text>
+<text x="492" y="513" class="c-mute t-s">모든 이음 본드 확인 후 덮기</text>
+<g transform="translate(488,272) scale(0.36)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="514" y="288" class="c-mute t-s">30분~1시간</text>
+<rect x="12" y="538" width="22" height="14" class="c-rear stroke-none"/>
+<text x="40" y="550" class="c-ink t-s">이번 단계에 새로 붙는 판</text>
+<rect x="200" y="538" width="22" height="14" class="c-grid stroke-none"/>
+<rect x="200" y="538" width="22" height="14" class="c-ink fill-none" stroke-width="0.7"/>
+<text x="228" y="550" class="c-ink t-s">이미 붙은 판</text>
+<line x1="330" y1="545" x2="356" y2="545" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="362" y="550" class="c-ink t-s">배선</text>
+<line x1="410" y1="545" x2="436" y2="545" class="c-rear fill-none" stroke-width="3"/>
+<text x="442" y="550" class="c-ink t-s">필렛</text>
+<g transform="translate(12,564) scale(0.5)"><circle cx="32" cy="32" r="22" class="c-ink fill-none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="32" y2="18.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="32" y1="32" x2="41.9" y2="36.4" class="c-ink fill-none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="49.6" y1="32" x2="54" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="49.6" x2="32" y2="54" class="c-ink fill-none" stroke-width="1.6"/><line x1="14.4" y1="32" x2="10" y2="32" class="c-ink fill-none" stroke-width="1.6"/><line x1="32" y1="14.4" x2="32" y2="10" class="c-ink fill-none" stroke-width="1.6"/></g>
+<text x="52" y="584" class="c-ink t-m">각 단계: 클램프 30분~1시간 유지</text>
+<text x="330" y="584" class="c-ink t-m t-b">⑥ 뒤: 완전 경화 하루 → 유닛 장착은 그다음</text>
+<text x="708" y="550" class="tag" text-anchor="end">부록 A 예제 비율 · 측판 B 는 떼어 그림</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-2 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-2.</span> 접착 순서도</figcaption></figure><figure class="figure" id="fig-16-3"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 508" class="fig" role="img" aria-labelledby="t-16-3 d-16-3">
+<title id="t-16-3">그림 16-3. 새는 곳 지도와 필렛</title>
+<desc id="d-16-3">측면 단면에 틈이 생기기 쉬운 여섯 곳(칸막이와 측판 이음, 공기실 뒷벽 위아래, 배플 아래 끝, 터미널, 배선 구멍, 유닛 가스켓)을 빨간 점으로 표시하고, 모서리 확대 단면으로 틈 난 이음과 연속 본드·필렛을 비교.</desc>
+<text x="16" y="26" class="c-ink t-l t-b">틈 = 소리 지름길 → 연속 본드·필렛·실리콘</text>
+<rect x="124.2" y="59" width="184" height="15.6" class="c-rear stroke-none" fill-opacity="0.14"/><rect x="135.2" y="85.7" width="173" height="21.2" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="135.2" y="117.9" width="173" height="30.4" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="45" y="159.3" width="263.1" height="42.3" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="45" y="212.7" width="263.1" height="58.9" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="45" y="282.6" width="263.1" height="81.9" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="289.8" y="74.7" width="18.4" height="11" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="45" y="106.9" width="115.9" height="11" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="271.4" y="148.3" width="36.8" height="11" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="45" y="201.6" width="50.6" height="11" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="237.3" y="271.6" width="70.8" height="11" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="45" y="59" width="79.1" height="89.2" class="c-chamber stroke-none"/><rect x="34" y="48" width="285.2" height="11" class="c-board stroke-none"/><rect x="34" y="364.5" width="285.2" height="11" class="c-board stroke-none"/><rect x="34" y="59" width="11" height="223.6" class="c-board stroke-none"/><rect x="308.2" y="59" width="11" height="305.4" class="c-board stroke-none"/><rect x="124.2" y="74.7" width="11" height="73.6" class="c-board stroke-none"/><rect x="135.2" y="74.7" width="154.6" height="11" class="c-board stroke-none"/><rect x="161" y="106.9" width="147.2" height="11" class="c-board stroke-none"/><rect x="45" y="148.3" width="226.3" height="11" class="c-board stroke-none"/><rect x="95.6" y="201.6" width="212.5" height="11" class="c-board stroke-none"/><rect x="45" y="271.6" width="192.3" height="11" class="c-board stroke-none"/><rect x="34" y="48" width="285.2" height="327.5" class="c-ink fill-none" stroke-width="1" stroke-opacity="0.35"/><rect x="28.5" y="60.9" width="5.5" height="92" class="c-ink stroke-none" fill-opacity="0.75"/><polyline points="34,71 52.8,94.9 52.8,118.8 34,142.8" class="c-ink fill-none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="52.8" y="92.2" width="11.5" height="29.4" class="c-ink stroke-none" fill-opacity="0.75"/>
+<text x="34" y="393.5" class="c-mute t-s">← 앞(배플)</text>
+<text x="319.2" y="393.5" class="c-mute t-s" text-anchor="end">뒤 →</text>
+<circle cx="234.6" cy="112.4" r="5.5" class="c-bad stroke-none"/>
+<circle cx="234.6" cy="112.4" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="201.4" cy="207.2" r="5.5" class="c-bad stroke-none"/>
+<circle cx="201.4" cy="207.2" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="129.7" cy="148.3" r="5.5" class="c-bad stroke-none"/>
+<circle cx="129.7" cy="148.3" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="135.2" cy="80.2" r="5.5" class="c-bad stroke-none"/>
+<circle cx="135.2" cy="80.2" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="39.5" cy="282.6" r="5.5" class="c-bad stroke-none"/>
+<circle cx="39.5" cy="282.6" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="313.7" cy="95.8" r="5.5" class="c-bad stroke-none"/>
+<circle cx="313.7" cy="95.8" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="313.7" cy="117.9" r="5.5" class="c-bad stroke-none"/>
+<circle cx="313.7" cy="117.9" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="31.2" cy="151" r="5.5" class="c-bad stroke-none"/>
+<circle cx="31.2" cy="151" r="8.5" class="c-bad fill-none" stroke-width="1.4"/>
+<circle cx="250.6" cy="100.4" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="250.6" y="104.9" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<circle cx="217.4" cy="195.2" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="217.4" y="199.7" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<circle cx="113.7" cy="162.3" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="113.7" y="166.8" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<circle cx="149.2" cy="68.2" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="149.2" y="72.7" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<circle cx="25.5" cy="300.6" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="25.5" y="305.1" class="c-bad t-s t-b" text-anchor="middle">3</text>
+<circle cx="331.7" cy="99.8" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="331.7" y="104.3" class="c-bad t-s t-b" text-anchor="middle">4</text>
+<circle cx="331.7" cy="123.9" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="331.7" y="128.4" class="c-bad t-s t-b" text-anchor="middle">5</text>
+<circle cx="17.2" cy="169" r="9" class="c-bad fill-none" stroke-width="1.6"/><text x="17.2" y="173.5" class="c-bad t-s t-b" text-anchor="middle">6</text>
+<text x="360" y="62" class="c-ink t-m t-b">틈 생기기 쉬운 곳</text>
+<circle cx="371" cy="84" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="88.5" class="c-bad t-s t-b" text-anchor="middle">1</text>
+<text x="388" y="89" class="c-ink t-m">칸막이와 측판 이음 (띠 전체, 양쪽 측판)</text>
+<circle cx="371" cy="110" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="114.5" class="c-bad t-s t-b" text-anchor="middle">2</text>
+<text x="388" y="115" class="c-ink t-m">공기실 뒷벽 아래(P3)·위쪽(P1 맞댐)</text>
+<circle cx="371" cy="136" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="140.5" class="c-bad t-s t-b" text-anchor="middle">3</text>
+<text x="388" y="141" class="c-ink t-m">배플 아래 끝 (P5와 만나는 곳)</text>
+<circle cx="371" cy="162" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="166.5" class="c-bad t-s t-b" text-anchor="middle">4</text>
+<text x="388" y="167" class="c-ink t-m">터미널 둘레</text>
+<circle cx="371" cy="188" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="192.5" class="c-bad t-s t-b" text-anchor="middle">5</text>
+<text x="388" y="193" class="c-ink t-m">배선 구멍 (선 통과 뒤 메움)</text>
+<circle cx="371" cy="214" r="10" class="c-bad fill-none" stroke-width="1.6"/><text x="371" y="218.5" class="c-bad t-s t-b" text-anchor="middle">6</text>
+<text x="388" y="219" class="c-ink t-m">유닛 가스켓 (유닛과 배플 사이)</text>
+<text x="360" y="252" class="c-mute t-s">지름 몇 mm 틈도 공기실·혼 압력을 빼서 저음을 잃음</text>
+<rect x="354" y="266" width="360" height="196" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="366" y="284" class="c-ink t-m t-b">모서리 확대 단면</text>
+<rect x="370" y="388" width="140" height="26" class="c-board stroke-none"/>
+<rect x="430" y="304" width="26" height="77" class="c-board stroke-none"/>
+<line x1="376" y1="384.5" x2="500" y2="384.5" class="c-bad fill-none" stroke-width="2" /><polygon points="508,384.5 499,388.8 499,380.2" class="c-bad stroke-none"/>
+<text x="440" y="438" class="c-bad t-m t-b" text-anchor="middle">나쁜 예: 이음에 틈</text>
+<line x1="486" y1="316" x2="498" y2="328" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="498" y1="316" x2="486" y2="328" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="546" y="388" width="150" height="26" class="c-board stroke-none"/>
+<rect x="608" y="304" width="26" height="84" class="c-board stroke-none"/>
+<line x1="608" y1="388" x2="634" y2="388" class="c-ok fill-none" stroke-width="4"/>
+<path d="M608 370 Q607 387 590 388 L608 388 Z" class="c-ok stroke-none"/>
+<path d="M634 370 Q635 387 652 388 L634 388 Z" class="c-ok stroke-none"/>
+<line x1="650" y1="380" x2="666" y2="354" class="c-ink fill-none" stroke-width="1"/>
+<text x="654" y="350" class="c-ink t-m t-b">필렛</text>
+<line x1="590" y1="382" x2="568" y2="354" class="c-ink fill-none" stroke-width="1"/>
+<text x="578" y="350" class="c-ink t-s" text-anchor="end">연속 본드</text>
+<text x="620" y="438" class="c-ok t-m t-b" text-anchor="middle">좋은 예</text>
+<polyline points="673,322 678.6,327.6 688.4,315.7" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706" y="284" class="tag" text-anchor="end">개념도(실측 아님)</text>
+<text x="16" y="496" class="c-mute t-s">측판 B를 덮기 전에 측판 A 쪽 안쪽 모서리에 필렛을 먼저 남겨 둡니다. 조립 뒤에는 밖에서 이음매를 따라 틈을 확인합니다.</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-3 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-3.</span> 새는 곳 지도와 필렛</figcaption></figure><figure class="figure" id="fig-16-4"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" class="fig" role="img" aria-labelledby="t-16-4">
+<title id="t-16-4">그림 16-4. 유닛 장착 상세</title>
+<rect x="30.4" y="70" width="129.2" height="97.85" class="c-board" stroke-width="0.8" fill-opacity="0.12"/>
+<line x1="30.4" y1="70" x2="159.6" y2="70" class="c-ink fill-none" stroke-width="2"/>
+<circle cx="95" cy="119.4" r="38" class="c-chamber" stroke-width="1"/>
+<circle cx="95" cy="119.4" r="42.99" class="c-mute fill-none" stroke-width="0.7" stroke-dasharray="6 2 2 2"/>
+<circle cx="125.4" cy="89" r="3" class="c-ink stroke-none"/>
+<circle cx="125.4" cy="149.8" r="3" class="c-ink stroke-none"/>
+<circle cx="64.6" cy="149.8" r="3" class="c-ink stroke-none"/>
+<circle cx="64.6" cy="89" r="3" class="c-ink stroke-none"/>
+<line x1="60.6" y1="70" x2="49.6" y2="70" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="60.6" y1="89" x2="49.6" y2="89" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="52.6" y1="73" x2="52.6" y2="86" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="52.6,89 50.33,84.55 54.87,84.55" class="c-dim stroke-none"/>
+<polygon points="52.6,70 54.87,74.46 50.33,74.46" class="c-dim stroke-none"/>
+<text x="95" y="44" class="c-ink t-m t-b stroke-none" text-anchor="middle">45° 돌려 배치</text>
+<text x="95" y="61" class="c-ok t-s stroke-none" text-anchor="middle">윗 나사: 윗변에서 20mm</text>
+<polyline points="139,169.4 145,176.4 157,161.4" class="c-ok fill-none" stroke-width="3" stroke-linejoin="round"/>
+<rect x="200.4" y="70" width="129.2" height="97.85" class="c-board" stroke-width="0.8" fill-opacity="0.12"/>
+<line x1="200.4" y1="70" x2="329.6" y2="70" class="c-ink fill-none" stroke-width="2"/>
+<circle cx="265" cy="119.4" r="38" class="c-chamber" stroke-width="1"/>
+<circle cx="265" cy="119.4" r="42.99" class="c-mute fill-none" stroke-width="0.7" stroke-dasharray="6 2 2 2"/>
+<circle cx="265" cy="76.41" r="3" class="c-ink stroke-none"/>
+<circle cx="307.99" cy="119.4" r="3" class="c-ink stroke-none"/>
+<circle cx="265" cy="162.39" r="3" class="c-ink stroke-none"/>
+<circle cx="222.01" cy="119.4" r="3" class="c-ink stroke-none"/>
+<line x1="261" y1="70" x2="250" y2="70" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="261" y1="76.41" x2="250" y2="76.41" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="253" y1="70" x2="253" y2="76.41" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="250" y1="72" x2="256" y2="68" class="c-dim fill-none" stroke-width="1"/>
+<line x1="250" y1="78.41" x2="256" y2="74.41" class="c-dim fill-none" stroke-width="1"/>
+<text x="265" y="44" class="c-ink t-m t-b stroke-none" text-anchor="middle">12시 배치</text>
+<text x="265" y="61" class="c-bad t-s stroke-none" text-anchor="middle">윗 나사: 윗변에서 6.8mm</text>
+<line x1="258" y1="69.41" x2="272" y2="83.41" class="c-bad fill-none" stroke-width="2.5"/>
+<line x1="258" y1="83.41" x2="272" y2="69.41" class="c-bad fill-none" stroke-width="2.5"/>
+<text x="180" y="196" class="c-mute t-s stroke-none" text-anchor="middle">판 두께 12mm보다 가까우면 쪼개지기 쉬움 (약 10mm 안)</text>
+<rect x="60" y="250" width="48" height="150" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="57.5" y="280" width="2.5" height="90" class="c-ink" stroke-width="0"/>
+<rect x="45.5" y="280" width="12" height="90" class="c-ink" stroke-width="1" fill-opacity="0.25"/>
+<rect x="60" y="320" width="40" height="10" class="c-paper stroke-none"/>
+<rect x="60" y="320" width="40" height="10" class="c-mute fill-none" stroke-width="0.6" stroke-dasharray="2 2"/>
+<rect x="39.5" y="316" width="6" height="18" class="c-ink" stroke-width="0"/>
+<polygon points="44,321 96,321 100,325 96,329 44,329" class="c-ink" stroke-width="0" fill-opacity="0.9"/>
+<line x1="64" y1="319" x2="67" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<line x1="70" y1="319" x2="73" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<line x1="76" y1="319" x2="79" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<line x1="82" y1="319" x2="85" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<line x1="88" y1="319" x2="91" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<line x1="94" y1="319" x2="97" y2="331" class="c-paper fill-none" stroke-width="1"/>
+<text x="90" y="236" class="c-ink t-m t-b stroke-none" text-anchor="middle">파일럿 홀 + 목나사</text>
+<line x1="60" y1="402" x2="60" y2="417" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="108" y1="402" x2="108" y2="417" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="63" y1="414" x2="105" y2="414" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="108,414 103.54,416.27 103.54,411.73" class="c-dim stroke-none"/>
+<polygon points="60,414 64.46,411.73 64.46,416.27" class="c-dim stroke-none"/>
+<text x="112" y="418" class="c-dim t-s stroke-none">배플 12</text>
+<rect x="230" y="250" width="48" height="150" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="227.5" y="280" width="2.5" height="90" class="c-ink" stroke-width="0"/>
+<rect x="215.5" y="280" width="12" height="90" class="c-ink" stroke-width="1" fill-opacity="0.25"/>
+<rect x="230" y="316" width="40" height="18" class="c-mute" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="209.5" y="316" width="6" height="18" class="c-ink" stroke-width="0"/>
+<rect x="214" y="321" width="54" height="8" class="c-ink" stroke-width="0" fill-opacity="0.9"/>
+<text x="260" y="236" class="c-ink t-m t-b stroke-none" text-anchor="middle">인서트 너트 + 볼트</text>
+<line x1="230" y1="402" x2="230" y2="417" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="278" y1="402" x2="278" y2="417" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="233" y1="414" x2="275" y2="414" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="278,414 273.54,416.27 273.54,411.73" class="c-dim stroke-none"/>
+<polygon points="230,414 234.46,411.73 234.46,416.27" class="c-dim stroke-none"/>
+<text x="282" y="418" class="c-dim t-s stroke-none">배플 12</text>
+<text x="20" y="448" class="c-ink t-s stroke-none">플랜지</text>
+<line x1="48" y1="444" x2="62" y2="380" class="c-ink fill-none" stroke-width="0.5"/>
+<text x="20" y="466" class="c-ink t-s stroke-none">가스켓(검은 띠)</text>
+<line x1="108" y1="462" x2="117" y2="330" class="c-ink fill-none" stroke-width="0.5"/>
+<text x="20" y="492" class="c-mute t-s stroke-none">M4 목나사면 파일럿 홀 φ2.5~3 먼저 뚫기</text>
+<text x="20" y="509" class="c-mute t-s stroke-none">떼었다 붙일 일이 많으면 인서트 너트</text>
+<path d="M 468.2 84 L 585.2 84 L 585.2 115.2 L 450 115.2 L 450 102.2 A 18.2 18.2 0 0 1 468.2 84 Z" class="c-board" stroke-width="0.8" fill-opacity="0.55"/>
+<rect x="450" y="115.2" width="31.2" height="85.8" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="447.5" y="104.8" width="2.5" height="96.2" class="c-ink" stroke-width="0"/>
+<rect x="439.7" y="104.8" width="7.8" height="96.2" class="c-ink" stroke-width="1" fill-opacity="0.25"/>
+<line x1="438.2" y1="84" x2="421.2" y2="84" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="438.2" y1="104.8" x2="421.2" y2="104.8" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="424.2" y1="87" x2="424.2" y2="101.8" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="424.2,104.8 421.93,100.34 426.47,100.34" class="c-dim stroke-none"/>
+<polygon points="424.2,84 426.47,88.46 421.93,88.46" class="c-dim stroke-none"/>
+<text x="420.2" y="98.4" class="c-dim t-s stroke-none" text-anchor="end">8</text>
+<line x1="587.2" y1="84" x2="600.2" y2="84" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="587.2" y1="115.2" x2="600.2" y2="115.2" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="597.2" y1="87" x2="597.2" y2="112.2" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="597.2,115.2 594.93,110.74 599.47,110.74" class="c-dim stroke-none"/>
+<polygon points="597.2,84 599.47,88.46 594.93,88.46" class="c-dim stroke-none"/>
+<text x="601.2" y="103.6" class="c-dim t-s stroke-none">천판 12</text>
+<circle cx="449" cy="107.8" r="6" class="c-bad fill-none" stroke-width="2"/>
+<line x1="500" y1="134" x2="516" y2="150" class="c-bad fill-none" stroke-width="3"/>
+<line x1="500" y1="150" x2="516" y2="134" class="c-bad fill-none" stroke-width="3"/>
+<text x="410" y="48" class="c-ink t-m t-b stroke-none">(가) 플랜지가 천판에 걸칠 때</text>
+<text x="410" y="223" class="c-bad t-s stroke-none">라운드 금지 (프로그램이</text>
+<text x="410" y="240" class="c-bad t-s stroke-none">정보로 표시) — 플랜지 밑 틈</text>
+<path d="M 476 330 L 585.2 330 L 585.2 361.2 L 450 361.2 L 450 356 A 26 26 0 0 1 476 330 Z" class="c-board" stroke-width="0.8" fill-opacity="0.55"/>
+<rect x="450" y="361.2" width="31.2" height="85.8" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="447.5" y="366.4" width="2.5" height="80.6" class="c-ink" stroke-width="0"/>
+<rect x="439.7" y="366.4" width="7.8" height="80.6" class="c-ink" stroke-width="1" fill-opacity="0.25"/>
+<line x1="438.2" y1="330" x2="421.2" y2="330" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="438.2" y1="366.4" x2="421.2" y2="366.4" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="424.2" y1="333" x2="424.2" y2="363.4" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="424.2,366.4 421.93,361.94 426.47,361.94" class="c-dim stroke-none"/>
+<polygon points="424.2,330 426.47,334.46 421.93,334.46" class="c-dim stroke-none"/>
+<text x="420.2" y="352.2" class="c-dim t-s stroke-none" text-anchor="end">14</text>
+<line x1="587.2" y1="330" x2="600.2" y2="330" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="587.2" y1="361.2" x2="600.2" y2="361.2" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="597.2" y1="333" x2="597.2" y2="358.2" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="597.2,361.2 594.93,356.74 599.47,356.74" class="c-dim stroke-none"/>
+<polygon points="597.2,330 599.47,334.46 594.93,334.46" class="c-dim stroke-none"/>
+<text x="601.2" y="349.6" class="c-dim t-s stroke-none">천판 12</text>
+<polyline points="500,392 508,400 524,382" class="c-ok fill-none" stroke-width="3" stroke-linejoin="round"/>
+<text x="410" y="294" class="c-ink t-m t-b stroke-none">(나) 부록 A 예제: 윗단 14mm</text>
+<text x="410" y="469" class="c-ok t-s stroke-none">천판(0~12) 아래 배플에만 놓임</text>
+<text x="410" y="486" class="c-ok t-s stroke-none">여유 2mm → 작은 라운드(R10 이하)만</text>
+<text x="400" y="26" class="c-mute t-s stroke-none">치수 mm, 바깥 위면 기준 · 왼쪽 = 앞</text>
+<text x="10" y="26" class="c-ink t-l t-b stroke-none">나사 배치 (정면)</text>
+<text x="10" y="216" class="c-ink t-l t-b stroke-none">고정 방식 (단면)</text>
+<text x="710" y="552" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님) — 숫자는 설계 프로그램 기본값</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-4 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-4.</span> 유닛 장착 상세</figcaption></figure><figure class="figure" id="fig-16-5"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" class="fig" role="img" aria-labelledby="t-16-5">
+<title id="t-16-5">그림 16-5. 유닛 테: 얹기 / 턱 가공 / 이중 배플 (단면)</title>
+<rect x="86" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="86" y="116" width="24" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="86" y="300" width="24" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="84" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="76" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="78,146 112.3,200 112.3,240 78,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="112.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="16" y="50" class="c-ink t-m t-b stroke-none">① 얹기 (프로그램 기본)</text>
+<line x1="42" y1="78" x2="71.57" y2="116.53" class="c-bad fill-none" stroke-width="2"/>
+<polygon points="75,121 66.52,116.95 73.29,111.76" class="c-bad stroke-none"/>
+<text x="16" y="74" class="c-bad t-s t-b stroke-none">단차 → 고음 회절</text>
+<rect x="326" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<polygon points="326,116 350,116 350,140 336,140 336,119 326,119" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<polygon points="336,300 350,300 350,336 326,336 326,321 336,321" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="334" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="326" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="328,146 362.3,200 362.3,240 328,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="362.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="256" y="50" class="c-ink t-m t-b stroke-none">② 턱 가공</text>
+<line x1="328" y1="117.5" x2="298" y2="79" class="c-warn fill-none" stroke-width="1.2"/>
+<circle cx="328" cy="117.5" r="2.5" class="c-warn stroke-none"/>
+<text x="256" y="74" class="c-warn t-s t-b stroke-none">턱 위 배플 약 2mm (부록 A)</text>
+<line x1="326" y1="338" x2="326" y2="351" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="336" y1="338" x2="336" y2="351" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="326" y1="348" x2="336" y2="348" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="324" y1="351" x2="328" y2="345" class="c-dim fill-none" stroke-width="1"/>
+<line x1="334" y1="351" x2="338" y2="345" class="c-dim fill-none" stroke-width="1"/>
+<text x="340" y="352" class="c-dim t-s stroke-none">턱 깊이</text>
+<text x="266" y="370" class="c-warn t-s stroke-none">자석 여유 65 → 60mm (턱 깊이만큼 줄어듦)</text>
+<rect x="566" y="92" width="92" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="566" y="116" width="24" height="24" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="566" y="300" width="24" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.35"/>
+<rect x="554" y="92" width="12" height="27" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="554" y="321" width="12" height="15" class="c-board" stroke-width="0.8" fill-opacity="0.6"/>
+<rect x="564" y="120" width="2" height="200" class="c-ink" stroke-width="0"/>
+<rect x="556" y="120" width="8" height="200" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<polygon points="558,146 592.3,200 592.3,240 558,294" class="c-ink" stroke-width="1" fill-opacity="0.1"/>
+<rect x="592.3" y="188" width="29.7" height="64" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="496" y="50" class="c-ink t-m t-b stroke-none">③ 이중 배플</text>
+<text x="550" y="358" class="c-ink t-s stroke-none">앞판 구멍 φ101</text>
+<text x="550" y="374" class="c-ink t-s stroke-none">원래 배플 구멍 φ80</text>
+<line x1="554" y1="82" x2="566" y2="82" class="c-dim fill-none" stroke-width="0.8"/>
+<line x1="552" y1="85" x2="556" y2="79" class="c-dim fill-none" stroke-width="1"/>
+<line x1="564" y1="85" x2="568" y2="79" class="c-dim fill-none" stroke-width="1"/>
+<text x="550" y="76" class="c-ink t-s stroke-none" text-anchor="end">앞판</text>
+<text x="496" y="400" class="c-ink t-s stroke-none">외형 깊이 + 앞판 두께</text>
+<text x="496" y="417" class="c-ink t-s stroke-none">개구 자리도 앞판에서 비움</text>
+<text x="496" y="434" class="c-ink t-s stroke-none">자석 여유 그대로</text>
+<text x="16" y="400" class="c-mute t-s stroke-none">유닛 위치 계산의 기준</text>
+<text x="16" y="417" class="c-mute t-s stroke-none">(부록 A: 플랜지 윗단 14mm)</text>
+<text x="10" y="24" class="c-mute t-s stroke-none">같은 축척 · 배플 12 · 구멍 φ80 · 테 φ100 · 테·가스켓 두께는 개략</text>
+<text x="470" y="24" class="c-ok t-m t-b stroke-none">부록 A 예제는 ③ 권장</text>
+<line x1="90" y1="520" x2="600" y2="520" class="c-grid fill-none" stroke-width="1"/>
+<line x1="90" y1="460" x2="90" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="90" y="534" class="c-mute t-s stroke-none" text-anchor="middle">3k</text>
+<line x1="227.32" y1="460" x2="227.32" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="227.32" y="534" class="c-mute t-s stroke-none" text-anchor="middle">5k</text>
+<line x1="413.66" y1="460" x2="413.66" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="413.66" y="534" class="c-mute t-s stroke-none" text-anchor="middle">10k</text>
+<line x1="600" y1="460" x2="600" y2="520" class="c-grid fill-none" stroke-width="0.6"/>
+<text x="600" y="534" class="c-mute t-s stroke-none" text-anchor="middle">20k</text>
+<polyline points="90,486 94.25,489.01 98.5,491.53 102.75,493.14 107,493.65 111.25,493.13 115.5,491.89 119.75,490.36 124,489.03 128.25,488.29 132.5,488.31 136.75,489.04 141,490.19 145.25,491.33 149.5,491.96 153.75,491.71 158,490.37 162.25,488 166.5,484.92 170.75,481.6 175,478.62 179.25,476.46 183.5,475.46 187.75,475.67 192,476.92 196.25,478.8 200.5,480.83 204.75,482.53 209,483.58 213.25,483.88 217.5,483.58 221.75,483 226,482.62 230.25,482.85 234.5,483.99 238.75,486.11 243,489 247.25,492.27 251.5,495.36 255.75,497.74 260,498.99 264.25,498.91 268.5,497.56 272.75,495.27 277,492.51 281.25,489.81 285.5,487.61 289.75,486.18 294,485.53 298.25,485.44 302.5,485.53 306.75,485.36 311,484.56 315.25,482.95 319.5,480.59 323.75,477.77 328,474.97 332.25,472.72 336.5,471.52 340.75,471.66 345,473.2 349.25,475.9 353.5,479.34 357.75,482.97 362,486.24 366.25,488.76 370.5,490.35 374.75,491.08 379,491.25 383.25,491.26 387.5,491.53 391.75,492.37 396,493.86 400.25,495.83 404.5,497.94 408.75,499.68 413,500.55 417.25,500.18 421.5,498.41 425.75,495.36 430,491.39 434.25,487.04 438.5,482.9 442.75,479.49 447,477.12 451.25,475.88 455.5,475.58 459.75,475.87 464,476.3 468.25,476.48 472.5,476.18 476.75,475.39 481,474.33 485.25,473.41 489.5,473.1 493.75,473.82 498,475.81 502.25,479.06 506.5,483.31 510.75,488.06 515,492.72 519.25,496.71 523.5,499.57 527.75,501.1 532,501.34 536.25,500.6 540.5,499.3 544.75,497.92 549,496.81 553.25,496.17 557.5,495.92 561.75,495.8 566,495.4 570.25,494.3 574.5,492.19 578.75,488.96 583,484.78 587.25,480.03 591.5,475.29 595.75,471.16 600,468.17" class="c-mute fill-none" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="90,486 94.25,486.15 98.5,486.3 102.75,486.45 107,486.59 111.25,486.73 115.5,486.87 119.75,487 124,487.13 128.25,487.25 132.5,487.36 136.75,487.47 141,487.57 145.25,487.66 149.5,487.73 153.75,487.8 158,487.86 162.25,487.91 166.5,487.95 170.75,487.98 175,487.99 179.25,488 183.5,487.99 187.75,487.98 192,487.95 196.25,487.91 200.5,487.86 204.75,487.8 209,487.73 213.25,487.65 217.5,487.56 221.75,487.46 226,487.35 230.25,487.24 234.5,487.12 238.75,486.99 243,486.85 247.25,486.72 251.5,486.57 255.75,486.43 260,486.28 264.25,486.13 268.5,485.98 272.75,485.83 277,485.68 281.25,485.54 285.5,485.39 289.75,485.25 294,485.11 298.25,484.98 302.5,484.86 306.75,484.74 311,484.62 315.25,484.52 319.5,484.42 323.75,484.34 328,484.26 332.25,484.19 336.5,484.13 340.75,484.08 345,484.04 349.25,484.02 353.5,484 357.75,484 362,484.01 366.25,484.03 370.5,484.06 374.75,484.1 379,484.15 383.25,484.21 387.5,484.28 391.75,484.36 396,484.45 400.25,484.55 404.5,484.66 408.75,484.78 413,484.9 417.25,485.03 421.5,485.16 425.75,485.3 430,485.44 434.25,485.59 438.5,485.73 442.75,485.88 447,486.03 451.25,486.18 455.5,486.33 459.75,486.48 464,486.62 468.25,486.76 472.5,486.9 476.75,487.03 481,487.16 485.25,487.28 489.5,487.39 493.75,487.49 498,487.59 502.25,487.67 506.5,487.75 510.75,487.82 515,487.88 519.25,487.92 523.5,487.96 527.75,487.98 532,488 536.25,488 540.5,487.99 544.75,487.97 549,487.94 553.25,487.9 557.5,487.85 561.75,487.78 566,487.71 570.25,487.63 574.5,487.53 578.75,487.43 583,487.33 587.25,487.21 591.5,487.09 595.75,486.96 600,486.82" class="c-rear fill-none" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="608" y="476" class="c-mute t-s stroke-none">얹기: 들쭉날쭉</text>
+<text x="608" y="494" class="c-rear t-s t-b stroke-none">매립: 평탄</text>
+<text x="90" y="450" class="c-ink t-m t-b stroke-none">풀레인지 = 트위터와 같은 조건 (3kHz 위)</text>
+<text x="84" y="494" class="c-mute t-s stroke-none" text-anchor="end">dB</text>
+<text x="710" y="550" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님)</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-5 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-5.</span> 유닛 테: 얹기 / 턱 가공 / 이중 배플 (단면)</figcaption></figure><figure class="figure" id="fig-16-6"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" class="fig" role="img" aria-labelledby="t-16-6">
+<title id="t-16-6">그림 16-6. 유닛 구멍 뒤쪽 45° 면취 (단면)</title>
+<rect x="156" y="126" width="150" height="186" class="c-chamber stroke-none"/>
+<rect x="120" y="90" width="186" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="120" y="126" width="36" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="105" y="132" width="12" height="180" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<rect x="117" y="132" width="3" height="180" class="c-ink" stroke-width="0"/>
+<line x1="117" y1="138" x2="180" y2="246" class="c-ink fill-none" stroke-width="3"/>
+<line x1="111" y1="174" x2="159" y2="294" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="5 3"/>
+<rect x="174" y="246" width="45" height="66" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="30" y="58" class="c-ink t-m t-b stroke-none">전: 구멍 가장자리가 직각</text>
+<line x1="138" y1="189" x2="173.42" y2="167.2" class="c-rear fill-none" stroke-width="1.2"/>
+<polygon points="177,165 173.35,170.98 170.02,165.56" class="c-rear stroke-none"/>
+<text x="302" y="334" class="c-rear t-s t-b stroke-none" text-anchor="end">통로 좁음</text>
+<rect x="506" y="126" width="150" height="186" class="c-chamber stroke-none"/>
+<rect x="470" y="90" width="186" height="36" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<polygon points="470,126 506,126 506,141 485,162 470,162" class="c-board" stroke-width="0.8" fill-opacity="0.5"/>
+<rect x="455" y="132" width="12" height="180" class="c-ink" stroke-width="1" fill-opacity="0.3"/>
+<rect x="467" y="132" width="3" height="180" class="c-ink" stroke-width="0"/>
+<line x1="467" y1="138" x2="530" y2="246" class="c-ink fill-none" stroke-width="3"/>
+<line x1="461" y1="174" x2="509" y2="294" class="c-ink fill-none" stroke-width="1.6" stroke-dasharray="5 3"/>
+<rect x="524" y="246" width="45" height="66" class="c-ink" stroke-width="0.5" fill-opacity="0.75"/>
+<text x="380" y="58" class="c-ink t-m t-b stroke-none">후: 배플 뒷면 구멍 둘레 45° 면취</text>
+<line x1="482" y1="192" x2="530.01" y2="159.99" class="c-rear fill-none" stroke-width="4.5"/>
+<polygon points="536,156 530.13,166.46 524.08,157.4" class="c-rear stroke-none"/>
+<text x="652" y="334" class="c-rear t-s t-b stroke-none" text-anchor="end">통로 넓어짐</text>
+<line x1="508" y1="141" x2="523" y2="141" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="487" y1="162" x2="523" y2="162" class="c-dim fill-none" stroke-width="0.7"/>
+<line x1="520" y1="144" x2="520" y2="159" class="c-dim fill-none" stroke-width="0.8"/>
+<polygon points="520,162 517.73,157.54 522.27,157.54" class="c-dim stroke-none"/>
+<polygon points="520,141 522.27,145.46 517.73,145.46" class="c-dim stroke-none"/>
+<text x="524" y="155.5" class="c-dim t-s stroke-none">7</text>
+<text x="330" y="356" class="c-dim t-s stroke-none">면취 깊이 7mm = 판 두께의 절반~2/3 (12mm면 6~8)</text>
+<text x="99" y="162" class="c-ink t-s stroke-none" text-anchor="end">테</text>
+<text x="138" y="80" class="c-ink t-s stroke-none" text-anchor="middle">천판</text>
+<text x="99" y="138" class="c-ink t-s stroke-none" text-anchor="end">배플 12</text>
+<text x="228" y="156" class="c-ink t-m t-b stroke-none">공기실</text>
+<text x="144" y="334" class="c-ink t-s stroke-none">프레임 다리</text>
+<text x="105" y="352" class="c-mute t-s stroke-none">점선 = 콘 뒷면</text>
+<circle cx="640" cy="412" r="42" class="c-board" stroke-width="0.8" fill-opacity="0.18"/>
+<circle cx="640" cy="412" r="30" class="c-chamber" stroke-width="0.8"/>
+<rect x="658.46" y="430.46" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(45 665.4558441227157 437.4558441227157)"/>
+<rect x="607.54" y="430.46" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(135 614.5441558772843 437.4558441227157)"/>
+<rect x="607.54" y="379.54" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(225 614.5441558772843 386.5441558772843)"/>
+<rect x="658.46" y="379.54" width="14" height="14" class="c-board" stroke-width="0.6" fill-opacity="0.65" transform="rotate(315 665.4558441227157 386.5441558772843)"/>
+<text x="586" y="394" class="c-ink t-s t-b stroke-none" text-anchor="end">뒤(공기실 쪽)에서 본 모습</text>
+<text x="586" y="412" class="c-ink t-s stroke-none" text-anchor="end">옅은 띠 = 45° 면취</text>
+<text x="586" y="430" class="c-ink t-s stroke-none" text-anchor="end">진한 네모 = 남긴 나사 자리</text>
+<text x="30" y="408" class="c-ink t-m t-b stroke-none">공기실 쪽(배플 뒷면)만 면취</text>
+<text x="30" y="428" class="c-ink t-m t-b stroke-none">콘 뒤 공기 → 공기실 통로 확보</text>
+<text x="10" y="24" class="c-mute t-s stroke-none">왼쪽 = 앞 · 구멍 φ80, 위쪽 단면만 확대 (구멍 윗끝: 바깥 위면에서 24mm)</text>
+<text x="710" y="462" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님)</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-6 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-6.</span> 유닛 구멍 뒤쪽 45° 면취 (단면)</figcaption></figure><figure class="figure" id="fig-16-7"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 482" class="fig" role="img" aria-labelledby="t-16-7 d-16-7">
+<title id="t-16-7">그림 16-7. 배플 모서리와 그릴 틀</title>
+<desc id="d-16-7">상자 앞 옆 모서리는 라운드나 45° 모따기, 천판 앞 모서리는 프로그램이 플랜지 걸침을 표시하면 제외. 그릴 틀은 안쪽을 모따기하고, 3~6kHz 딥 사례가 있으므로 측정·튜닝 때는 그릴을 뗀다.</desc>
+<polygon points="110,132 195.9,46.1 301.5,46.1 215.6,132" class="c-paper stroke-none"/>
+<polygon points="215.6,132 301.5,46.1 301.5,281 215.6,367" class="c-grid stroke-none"/>
+<rect x="110" y="132" width="105.6" height="235" class="c-paper stroke-none"/>
+<polygon points="110,132 195.9,46.1 301.5,46.1 215.6,132" class="c-ink fill-none" stroke-width="1.2"/>
+<polygon points="215.6,132 301.5,46.1 301.5,281 215.6,367" class="c-ink fill-none" stroke-width="1.2"/>
+<rect x="110" y="132" width="105.6" height="235" class="c-ink fill-none" stroke-width="1.2"/>
+<circle cx="162.8" cy="174.2" r="33" class="c-ink fill-none" stroke-width="1.4"/>
+<circle cx="162.8" cy="174.2" r="23.8" class="c-ink fill-none" stroke-width="1"/>
+<circle cx="162.8" cy="174.2" r="5.9" class="c-ink fill-none" stroke-width="1"/>
+<rect x="117.9" y="300.3" width="89.8" height="58.7" class="c-rear stroke-none" fill-opacity="0.35"/>
+<text x="162.8" y="334" class="c-rear t-s t-b" text-anchor="middle">개구</text>
+<line x1="110" y1="135" x2="110" y2="367" class="c-accent fill-none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="215.6" y1="135" x2="215.6" y2="367" class="c-accent fill-none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="106" y1="282" x2="84" y2="282" class="c-ink fill-none" stroke-width="1"/>
+<text x="80" y="278" class="c-ink t-m t-b" text-anchor="end"><tspan x="80" dy="0">옆 모서리</tspan><tspan x="80" dy="19">라운드 또는</tspan><tspan x="80" dy="19">모따기</tspan></text>
+<line x1="113" y1="132" x2="212.6" y2="132" class="c-warn fill-none" stroke-width="4" stroke-dasharray="6 4"/>
+<line x1="162.8" y1="129" x2="90" y2="72" class="c-ink fill-none" stroke-width="1"/>
+<text x="16" y="22" class="c-warn t-s"><tspan x="16" dy="0">천판 앞 모서리: 프로그램이</tspan><tspan x="16" dy="16">&quot;플랜지 걸침&quot;을 표시하면 제외</tspan><tspan x="16" dy="16">(부록 A 예제는 R10 이하로 작게만)</tspan></text>
+<text x="162.8" y="391" class="c-mute t-s" text-anchor="middle">앞에서 본 상자</text>
+<rect x="316" y="40" width="194" height="208" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="326" y="62" class="c-ink t-m t-b">(가) 라운드</text>
+<path d="M344 130 V96 H378" class="c-mute fill-none" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M344 130 A34 34 0 0 1 378 96 H384.8 V211.6 H344 Z" class="c-board stroke-none"/>
+<rect x="384.8" y="96" width="120" height="40.8" class="c-board stroke-none"/>
+<line x1="384.8" y1="96" x2="384.8" y2="136.8" class="c-paper fill-none" stroke-width="1.2"/>
+<text x="444.8" y="154.8" class="c-mute t-s" text-anchor="middle">배플</text>
+<text x="364.4" y="227.6" class="c-mute t-s" text-anchor="middle">측판</text>
+<line x1="464" y1="90" x2="464" y2="75" class="c-mute fill-none" stroke-width="1.2" /><polygon points="464,70 466.9,76 461.1,76" class="c-mute stroke-none"/>
+<text x="472" y="82" class="c-mute t-s">앞</text>
+<line x1="353.9" y1="105.9" x2="339.9" y2="135.9" class="c-ink fill-none" stroke-width="1"/>
+<text x="326" y="156" class="c-ink t-l t-b">R</text>
+<rect x="520" y="40" width="194" height="208" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="530" y="62" class="c-ink t-m t-b">(나) 모따기 45°</text>
+<path d="M548 130 V96 H582" class="c-mute fill-none" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M548 130 L582 96 H588.8 V211.6 H548 Z" class="c-board stroke-none"/>
+<rect x="588.8" y="96" width="120" height="40.8" class="c-board stroke-none"/>
+<line x1="588.8" y1="96" x2="588.8" y2="136.8" class="c-paper fill-none" stroke-width="1.2"/>
+<text x="648.8" y="154.8" class="c-mute t-s" text-anchor="middle">배플</text>
+<text x="568.4" y="227.6" class="c-mute t-s" text-anchor="middle">측판</text>
+<line x1="668" y1="90" x2="668" y2="75" class="c-mute fill-none" stroke-width="1.2" /><polygon points="668,70 670.9,76 665.1,76" class="c-mute stroke-none"/>
+<text x="676" y="82" class="c-mute t-s">앞</text>
+<text x="526" y="111.3" class="c-ink t-m t-b">45°</text>
+<rect x="316" y="262" width="194" height="208" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="326" y="284" class="c-ink t-m t-b">(다) 그릴 틀 단면</text>
+<rect x="338" y="394" width="160" height="32.6" class="c-board stroke-none"/>
+<text x="458" y="416" class="c-paper t-s" text-anchor="middle">배플</text>
+<polygon points="338,354 360,354 400,394 338,394" class="c-ink stroke-none" fill-opacity="0.55"/>
+<line x1="338" y1="350" x2="498" y2="350" class="c-ink fill-none" stroke-width="1.4" stroke-dasharray="2 3"/>
+<text x="498" y="344" class="c-mute t-s" text-anchor="end">그릴 천</text>
+<line x1="384" y1="374" x2="416" y2="324" class="c-ink fill-none" stroke-width="1"/>
+<text x="420" y="322" class="c-ink t-s t-b">안쪽 모따기</text>
+<text x="344" y="344" class="c-ink t-s t-b">틀</text>
+<line x1="488" y1="374" x2="443" y2="374" class="c-mute fill-none" stroke-width="1.2" /><polygon points="438,374 444,371.1 444,376.9" class="c-mute stroke-none"/>
+<text x="458" y="368" class="c-mute t-s" text-anchor="middle">유닛 쪽</text>
+<text x="326" y="454" class="c-mute t-s">위에서 본 단면</text>
+<rect x="520" y="262" width="194" height="208" class="c-ink fill-none" stroke-width="1" rx="8" stroke-opacity="0.4"/>
+<text x="530" y="284" class="c-ink t-m t-b">그릴 틀도 모서리</text>
+<text x="532" y="316" class="c-ink t-m"><tspan x="532" dy="0">3~6kHz 딥 사례</tspan><tspan x="532" dy="20">(최대 약 4dB) [28]</tspan></text>
+<rect x="532" y="370" width="170" height="72" class="c-warn fill-none" stroke-width="1.6" rx="8"/>
+<text x="544" y="400" class="c-warn t-m t-b"><tspan x="544" dy="0">측정·튜닝 때는</tspan><tspan x="544" dy="20">그릴 제거</tspan></text>
+<text x="16" y="470" class="tag">개념도(실측 아님) — 모서리 확대는 위에서 본 단면</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 16-7 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 16-7.</span> 배플 모서리와 그릴 틀</figcaption></figure></section><section class="chapter lvl-basic" id="ch17"><h2><span class="ch-no">17장</span> 흔한 실수 <span class="lv lv-basic" title="난이도">입문</span></h2><div class="summary"><p><strong class="summary-label">한 줄 요약</strong> 유닛이 안 들어가는 상자, 맞지 않는 유닛, 과한 흡음재, 새는 이음매가 가장 흔한 실패입니다.</p></div><div class="table-wrap cols-4" role="region" aria-label="표" tabindex="0"><table><thead><tr><th scope="col">실수</th><th scope="col">결과</th><th scope="col">예방</th><th scope="col">근거</th></tr></thead><tbody><tr><td>유닛 치수를 추정값으로 설계</td><td>프레임이 내폭보다 크거나 자석이 공기실 뒷벽에 닿음</td><td>데이터시트 실측값(프레임 외경, 구멍, 깊이) 사용. 프로그램의 &quot;추정&quot; 칸은 실물로 확인</td><td><a class="cite" href="sources.html#s-2" title="참고 자료 2">[2]</a><a class="cite" href="sources.html#s-14" title="참고 자료 14">[14]</a></td></tr><tr><td>Qts가 높은 유닛을 작은 공기실 BH에 사용</td><td>공진 피크</td><td>저Qts 유닛, 프로그램 Qtc_ch 점검</td><td><a class="cite" href="sources.html#s-9" title="참고 자료 9">[9]</a>, <a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a></td></tr><tr><td>fx를 300Hz 이상으로 설계</td><td>목소리 대역이 혼에서 나와 거슬림</td><td>fx 150~300Hz</td><td><a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a><a class="cite" href="sources.html#s-9" title="참고 자료 9">[9]</a></td></tr><tr><td>공기실이 너무 작고 SR ≤ 0.5</td><td>배압, 앞쪽 저음 감소, 왜곡</td><td>SR 0.7~0.9 부근</td><td><a class="cite" href="sources.html#s-1" title="참고 자료 1">[1]</a><a class="cite" href="sources.html#s-9" title="참고 자료 9">[9]</a></td></tr><tr><td>흡음재 과다</td><td>피크·딥은 줄지만 과도 응답 저하, 혼 효과 감소</td><td>얇게 시작해 조금씩</td><td><a class="cite" href="sources.html#s-15" title="참고 자료 15">[15]</a></td></tr><tr><td>꺾임부 R 가공으로 용적 크게 감소</td><td>(DDBH) 덕트 동작점 이동</td><td>설계 단계에서 반영</td><td><a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a></td></tr><tr><td>f¼이나 카탈로그 &quot;컷오프&quot;를 실제 저역 한계로 기대</td><td>기대보다 얕은 저음</td><td>6·8·<a class="xref" href="part2.html#ch9" title="9장 개구 크기 — 진짜 혼이 되려면">9장</a> 참고</td><td>6·8·<a class="xref" href="part2.html#ch9" title="9장 개구 크기 — 진짜 혼이 되려면">9장</a></td></tr><tr><td>이음매 틈</td><td>저음 손실</td><td>연속 본드·필렛</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>합판에 나사를 바로 여러 번 박음</td><td>나사 자리 뜯김, 유닛 고정 불량</td><td>파일럿 홀·인서트 너트</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>나사를 배플 윗변 가까이(12시 방향)</td><td>판 가장자리 쪼개짐</td><td>유닛을 45° 돌려 장착</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>플랜지가 천판에 걸치는데 천판 앞 모서리 라운드</td><td>유닛 플랜지가 떠서 틈</td><td>프로그램이 &quot;플랜지 걸침&quot;을 표시하면 앞 모서리는 각지게</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>유닛 구멍 뒤쪽(공기실 쪽)을 면취하지 않음</td><td>콘 뒤 통로가 좁아져 공기실·스로트가 설계대로 동작하지 않음</td><td>배플 뒷면 구멍 둘레 45° 면취</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a>, <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.193~194]</a></td></tr><tr><td>그릴을 단 채 측정·튜닝</td><td>3~6kHz 딥을 유닛 탓으로 오해</td><td>측정 때 그릴 제거</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a>, <a class="cite" href="sources.html#s-28" title="참고 자료 28">[28 p.188~192]</a></td></tr><tr><td>공기실 뒷벽을 공기실 바닥(P3)보다 먼저 붙임</td><td>뒷벽 높이·위치가 어긋나 스로트 높이가 틀어짐</td><td>P3 → 뒷벽 → P1 순서</td><td><a class="xref" href="#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a>, <a class="xref" href="appendix-a.html">부록 A</a></td></tr><tr><td>초저역을 큰 음량으로</td><td>콘 진폭 한계 초과, 유닛 손상</td><td>서브소닉 필터</td><td><a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a></td></tr></tbody></table></div><figure class="figure" id="fig-17-1"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 615" class="fig" role="img" aria-labelledby="t-17-1 d-17-1">
+<title id="t-17-1">그림 17-1. 실수 체크리스트 카드</title>
+<desc id="d-17-1">흔한 실수를 막는 15가지 점검 항목을 설계할 때, 만들 때, 마무리·측정 세 묶음으로 나눈 인쇄용 체크리스트.</desc>
+<text x="36" y="40" class="c-ink t-l t-b">BH 제작 실수 방지 체크리스트</text>
+<text x="684" y="40" class="c-mute t-m" text-anchor="end">이름 ____________  날짜 ________</text>
+<line x1="30" y1="56" x2="690" y2="56" class="c-ink fill-none" stroke-width="1"/>
+<text x="36" y="84" class="c-accent t-m t-b">설계할 때</text>
+<rect x="38" y="94" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="108" class="c-ink t-m">1. 유닛 치수는 데이터시트 실측값(프레임 외경·구멍·깊이), &quot;추정&quot; 칸은 실물로 확인</text>
+<text x="684" y="108" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="117" x2="684" y2="117" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="123" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="137" class="c-ink t-m">2. 저Qts 유닛을 고르고 프로그램의 Qtc_ch 점검 확인</text>
+<text x="684" y="137" class="c-mute t-s" text-anchor="end">10장</text>
+<line x1="68" y1="146" x2="684" y2="146" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="152" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="166" class="c-ink t-m">3. fx 150~300Hz 안으로 설계</text>
+<text x="684" y="166" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="175" x2="684" y2="175" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="181" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="195" class="c-ink t-m">4. 조리개율 SR 0.7~0.9 부근 (공기실을 너무 작게 하지 않기)</text>
+<text x="684" y="195" class="c-mute t-s" text-anchor="end">설계</text>
+<line x1="68" y1="204" x2="684" y2="204" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="210" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="224" class="c-ink t-m">5. 흡음재는 얇게 시작해 조금씩</text>
+<text x="684" y="224" class="c-mute t-s" text-anchor="end">18장</text>
+<line x1="68" y1="233" x2="684" y2="233" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="239" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="253" class="c-ink t-m">6. (DDBH) 꺾임부 R 가공으로 줄어드는 용적은 설계 단계에서 반영</text>
+<text x="684" y="253" class="c-mute t-s" text-anchor="end">13장</text>
+<line x1="68" y1="262" x2="684" y2="262" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="268" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="282" class="c-ink t-m">7. f¼·카탈로그 &quot;컷오프&quot;를 실제 저역 한계로 기대하지 않기</text>
+<text x="684" y="282" class="c-mute t-s" text-anchor="end">6·8·9장</text>
+<text x="36" y="311" class="c-accent t-m t-b">만들 때</text>
+<rect x="38" y="321" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="335" class="c-ink t-m">8. 모든 이음에 연속 본드, 안쪽 모서리 필렛</text>
+<text x="684" y="335" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="344" x2="684" y2="344" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="350" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="364" class="c-ink t-m">9. 나사 자리는 파일럿 홀 또는 인서트 너트</text>
+<text x="684" y="364" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="373" x2="684" y2="373" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="379" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="393" class="c-ink t-m">10. 유닛을 45° 돌려 장착 (나사를 배플 윗변에서 떨어지게)</text>
+<text x="684" y="393" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="402" x2="684" y2="402" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="408" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="422" class="c-ink t-m">11. &quot;플랜지 걸침&quot; 표시가 나오면 천판 앞 모서리는 각지게</text>
+<text x="684" y="422" class="c-mute t-s" text-anchor="end">16장</text>
+<line x1="68" y1="431" x2="684" y2="431" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="437" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="451" class="c-ink t-m">12. 배플 뒷면(공기실 쪽) 구멍 둘레 45° 면취</text>
+<text x="684" y="451" class="c-mute t-s" text-anchor="end">16장</text>
+<text x="36" y="480" class="c-accent t-m t-b">마무리·측정</text>
+<rect x="38" y="490" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="504" class="c-ink t-m">13. 측정·튜닝 때는 그릴 제거</text>
+<text x="684" y="504" class="c-mute t-s" text-anchor="end">16·22장</text>
+<line x1="68" y1="513" x2="684" y2="513" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="519" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="533" class="c-ink t-m">14. P3 → 공기실 뒷벽 → P1 순서로 접착</text>
+<text x="684" y="533" class="c-mute t-s" text-anchor="end">부록 A</text>
+<line x1="68" y1="542" x2="684" y2="542" class="c-grid fill-none" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="38" y="548" width="17" height="17" class="c-ink fill-none" stroke-width="1.6" rx="2"/>
+<text x="68" y="562" class="c-ink t-m">15. 초저역 큰 음량에는 서브소닉 필터</text>
+<text x="684" y="562" class="c-mute t-s" text-anchor="end">10장</text>
+<text x="36" y="593" class="c-mute t-s">한 번에 하나만 바꾸고 기록합니다. 근거는 17장 표의 &quot;근거&quot; 열.</text>
+<rect x="16" y="8" width="688" height="597" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 17-1 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 17-1.</span> 실수 체크리스트 카드</figcaption></figure></section>
+<div class="path-next" hidden></div>
+<nav class="pager" aria-label="앞뒤 페이지">
+  <a class="pager-prev" href="part3.html" rel="prev"><span>이전</span>3부 설계</a>
+  <a class="pager-next" href="part5.html" rel="next"><span>다음</span>5부 튜닝</a>
+</nav>
+</main>
+</div>
+<footer class="sf">
+  <div class="sf-in">
+    <p class="sf-name">백로디드 혼 교실 <span>— 백로디드 혼 이해하고 만들기</span></p>
+    <p><strong>그림과 출처.</strong> 이 사이트의 그림은 spc.jpn.org, Fostex 자료, 나가오카 테츠오의 책 등 원 자료의 그림을 가져다 쓰지 않고, 원고의 설명을 바탕으로 새로 그렸습니다. 수치와 설명의 근거는 본문에 [번호]로 달았고 전체 목록은 <a href="sources.html">참고 자료</a>에 있습니다. 원 자료의 저작권은 각 저작자에게 있습니다.</p>
+    <p><strong>주요 참고 자료.</strong> <a class="ext" href="http://spc.jpn.org/" rel="noopener">spc.jpn.org (Enjoy Speaker Craft)</a> · <a class="ext" href="https://www.diyloudspeakers.jp/" rel="noopener">diyloudspeakers.jp (나가오카 음도 데이터)</a> · <a class="ext" href="http://www.minor-audio.com/" rel="noopener">minor-audio</a> · <a class="ext" href="https://www.fostex.jp/" rel="noopener">Fostex</a></p>
+    <p class="sf-small">(계산)·(근사)·(이상 계산) 표시는 출처의 주장이 아니라 이 사이트가 계산한 값입니다. 설계 프로그램의 값은 출발점이며, 실제 소리는 유닛·마감·설치에 따라 달라지니 들어 보며 조절하세요.</p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

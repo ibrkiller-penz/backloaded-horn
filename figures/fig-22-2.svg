@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" class="fig" role="img" aria-labelledby="t-22-2 d-22-2">
+<title id="t-22-2">그림 22-2. 측정 흐름도</title>
+<desc id="d-22-2">유닛 근접 측정과 개구 근접 측정을 REW Trace Arithmetic으로 위상까지 포함해 합치고, 1m 측정과 비교한 뒤 흡음재·덕트를 조정하고 다시 측정하는 반복 순서.</desc>
+<text x="16" y="26" class="c-ink t-m t-b">준비: 그릴 떼기 · 측정 마이크 + 오디오 인터페이스 + REW</text>
+<rect x="16" y="46" width="196" height="76" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="36" cy="70" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="36" y="74.5" class="c-ink t-s t-b" text-anchor="middle">1</text>
+<text x="54" y="75" class="c-ink t-m t-b">근접 측정 (유닛)</text>
+<text x="30" y="100" class="c-mute t-m">콘 바로 앞 1~2cm</text>
+<rect x="16" y="140" width="196" height="76" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="36" cy="164" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="36" y="168.5" class="c-ink t-s t-b" text-anchor="middle">2</text>
+<text x="54" y="169" class="c-ink t-m t-b">근접 측정 (개구)</text>
+<text x="30" y="194" class="c-mute t-m">개구 바로 앞 1~2cm</text>
+<rect x="262" y="86" width="206" height="96" class="c-accent fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="282" cy="110" r="11" class="c-accent fill-none" stroke-width="1.6"/><text x="282" y="114.5" class="c-accent t-s t-b" text-anchor="middle">3</text>
+<text x="300" y="115" class="c-ink t-m t-b">REW 합치기</text>
+<text x="276" y="140" class="c-mute t-m"><tspan x="276" dy="0">Trace Arithmetic</tspan><tspan x="276" dy="19">위상 포함 합산/병합 [23]</tspan></text>
+<rect x="518" y="86" width="186" height="96" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="538" cy="110" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="538" y="114.5" class="c-ink t-s t-b" text-anchor="middle">4</text>
+<text x="556" y="115" class="c-ink t-m t-b">1m 측정과 비교</text>
+<text x="532" y="140" class="c-mute t-m"><tspan x="532" dy="0">청취축 1m</tspan><tspan x="532" dy="19">(비교의 기준)</tspan></text>
+<rect x="518" y="254" width="186" height="96" class="c-rear fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="538" cy="278" r="11" class="c-rear fill-none" stroke-width="1.6"/><text x="538" y="282.5" class="c-rear t-s t-b" text-anchor="middle">5</text>
+<text x="556" y="283" class="c-ink t-m t-b">조정</text>
+<text x="532" y="308" class="c-mute t-m"><tspan x="532" dy="0">흡음재·덕트</tspan><tspan x="532" dy="19">한 번에 하나만</tspan></text>
+<rect x="262" y="254" width="206" height="96" class="c-ink fill-none" stroke-width="1.8" rx="10"/>
+<circle cx="282" cy="278" r="11" class="c-ink fill-none" stroke-width="1.6"/><text x="282" y="282.5" class="c-ink t-s t-b" text-anchor="middle">6</text>
+<text x="300" y="283" class="c-ink t-m t-b">다시 측정</text>
+<text x="276" y="308" class="c-mute t-m"><tspan x="276" dy="0">같은 위치·같은 음량</tspan><tspan x="276" dy="19">전후 비교 기록</tspan></text>
+<line x1="212" y1="84" x2="250.8" y2="112.7" class="c-ink fill-none" stroke-width="2" /><polygon points="258,118 247.1,115.9 252.8,108.2" class="c-ink stroke-none"/>
+<line x1="212" y1="178" x2="250.3" y2="154.7" class="c-ink fill-none" stroke-width="2" /><polygon points="258,150 252,159.3 247,151.1" class="c-ink stroke-none"/>
+<text x="235" y="140" class="c-ink t-l t-b" text-anchor="middle">+</text>
+<line x1="468" y1="134" x2="505" y2="134" class="c-ink fill-none" stroke-width="2" /><polygon points="514,134 504,138.8 504,129.2" class="c-ink stroke-none"/>
+<line x1="611" y1="182" x2="611" y2="241" class="c-ink fill-none" stroke-width="2" /><polygon points="611,250 606.2,240 615.8,240" class="c-ink stroke-none"/>
+<line x1="518" y1="302" x2="481" y2="302" class="c-ink fill-none" stroke-width="2" /><polygon points="472,302 482,297.2 482,306.8" class="c-ink stroke-none"/>
+<path d="M262 302 H114 V220" class="c-ink fill-none" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="114,220 118.8,230 109.2,230" class="c-ink stroke-none"/>
+<text x="124" y="296" class="c-ink t-m t-b">반복</text>
+<text x="16" y="380" class="c-mute t-s">근접 측정은 저음 공진 위치 확인용, 판단은 1m 측정 기준 (22장). 배면 개구는 1m 측정만.</text>
+<text x="16" y="398" class="c-mute t-s">임피던스 곡선(저역 두 피크 사이 골 = f1 단서)도 조정 전후에 함께 비교합니다.</text>
+</svg>

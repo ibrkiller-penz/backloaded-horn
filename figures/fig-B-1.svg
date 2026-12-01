@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 734" class="fig" role="img" aria-labelledby="t-B-1 d-B-1">
+<title id="t-B-1">그림 B-1. 화면 안내도</title>
+<desc id="d-B-1">설계 프로그램 화면: 왼쪽 입력(유닛·T/S, 방식, 상자와 판재), 오른쪽 결과(핵심 수치 카드, 점검 목록, 측면 단면도, 정면도, 칸 표·그래프, 재단표·금긋기 표), 머리글에 인쇄 버튼.</desc>
+<rect x="16" y="10" width="688" height="520" class="c-ink fill-none" stroke-width="1.6" rx="10"/>
+<rect x="16" y="10" width="688" height="36" class="c-grid stroke-none" rx="10"/>
+<rect x="16" y="30" width="688" height="16" class="c-grid stroke-none"/>
+<text x="30" y="34" class="c-ink t-m t-b">백로디드 혼 설계기</text>
+<rect x="520" y="18" width="108" height="22" class="c-ink fill-none" stroke-width="1" rx="11"/>
+<text x="574" y="33" class="c-ink t-s" text-anchor="middle">설계 링크 복사</text>
+<rect x="640" y="18" width="52" height="22" class="c-ink fill-none" stroke-width="1" rx="11"/>
+<text x="666" y="33" class="c-ink t-s" text-anchor="middle">인쇄</text>
+<rect x="26" y="56" width="190" height="196" class="c-paper stroke-none"/>
+<rect x="26" y="56" width="190" height="196" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="50" y="76" class="c-ink t-s t-b">1. 유닛</text>
+<rect x="36" y="84" width="170" height="20" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="42" y="98" class="c-ink t-s">MarkAudio Alpair5 v2  ▾</text>
+<text x="36" y="127" class="c-mute t-s">프레임 외경</text>
+<rect x="122" y="114" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="127" class="c-ink t-s" text-anchor="end">100</text>
+<text x="36" y="151" class="c-mute t-s">배플 구멍</text>
+<rect x="122" y="138" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="151" class="c-ink t-s" text-anchor="end">80</text>
+<rect x="174" y="139" width="32" height="16" class="c-warn fill-none" stroke-width="1.2" rx="8"/>
+<text x="190" y="151" class="c-warn t-s t-b" text-anchor="middle">추정</text>
+<text x="36" y="175" class="c-mute t-s">유닛 깊이</text>
+<rect x="122" y="162" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="175" class="c-ink t-s" text-anchor="end">33</text>
+<text x="36" y="202" class="c-ink t-s">▸ 유닛 T/S 값 (fs, Qts, Vas …)</text>
+<text x="36" y="226" class="c-ink t-s t-b">2. 방식과 혼</text>
+<rect x="36" y="232" width="80" height="16" class="c-accent fill-none" stroke-width="1.2" rx="3"/>
+<text x="76" y="244" class="c-ink t-s t-b" text-anchor="middle">BH</text>
+<rect x="116" y="232" width="80" height="16" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="156" y="244" class="c-ink t-s" text-anchor="middle">DDBH</text>
+<rect x="26" y="260" width="190" height="110" class="c-paper stroke-none"/>
+<rect x="26" y="260" width="190" height="110" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="36" y="280" class="c-ink t-s">칸 수 N 6 · K칸 1.4</text>
+<text x="36" y="300" class="c-ink t-s">조리개율 0.8 · 공기실 1.0</text>
+<text x="36" y="324" class="c-ink t-s t-b">3. 상자와 판재</text>
+<text x="36" y="346" class="c-mute t-s">판 두께</text>
+<rect x="88" y="333" width="48" height="18" class="c-accent fill-none" stroke-width="1.6" rx="3"/>
+<text x="130" y="346" class="c-ink t-s t-b" text-anchor="end">12</text>
+<text x="142" y="346" class="c-mute t-s">mm</text>
+<text x="36" y="364" class="c-ink t-s">외형 W 160 · D 자동</text>
+<rect x="26" y="378" width="190" height="40" class="c-paper stroke-none"/>
+<rect x="26" y="378" width="190" height="40" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="36" y="402" class="c-mute t-s">처음 값으로</text>
+<rect x="228" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="228" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="236" y="72" class="c-mute t-s">혼 크로스오버 fx</text>
+<text x="236" y="94" class="c-ink t-m t-b">204 Hz</text>
+<text x="236" y="111" class="c-mute t-s">물리 꺾임 112Hz</text>
+<rect x="346" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="346" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="354" y="72" class="c-mute t-s">혼 길이</text>
+<text x="354" y="94" class="c-ink t-m t-b">1.50 m</text>
+<rect x="464" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="464" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="472" y="72" class="c-mute t-s">개구</text>
+<text x="472" y="94" class="c-ink t-m t-b">121 cm²</text>
+<rect x="582" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="582" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="590" y="72" class="c-mute t-s">무게 (1개)</text>
+<text x="590" y="94" class="c-ink t-m t-b">4.3 kg</text>
+<text x="590" y="111" class="c-mute t-s">1조 8.6 kg</text>
+<rect x="228" y="126" width="466" height="92" class="c-paper stroke-none"/>
+<rect x="228" y="126" width="466" height="92" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="144" class="c-ink t-s t-b">점검</text>
+<rect x="238" y="152" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,159 251.1,162.6 257.4,155" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="163" class="c-ink t-s">유닛이 상자 폭 안에 들어가는가  100 / 136 mm</text>
+<rect x="238" y="168" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,175 251.1,178.6 257.4,171" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="179" class="c-ink t-s">배플 구멍 크기  구멍 φ80 (위 띠 12 mm · 아래 5 mm)</text>
+<rect x="238" y="184" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,191 251.1,194.6 257.4,187" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="195" class="c-ink t-s">유닛 자석과 공기실 뒷벽 간격  65 mm 여유</text>
+<rect x="238" y="200" width="4" height="13" class="c-mute stroke-none"/>
+<text x="262" y="211" class="c-ink t-s">고정 나사 위치  나사 원 φ90.5 · 45° 배치 권장</text>
+<rect x="228" y="226" width="300" height="142" class="c-paper stroke-none"/>
+<rect x="228" y="226" width="300" height="142" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="244" class="c-ink t-s t-b">측면 단면도</text>
+<rect x="370.3" y="252" width="66" height="5.6" class="c-rear stroke-none" fill-opacity="0.14"/><rect x="374.3" y="261.5" width="62" height="7.6" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="374.3" y="273.1" width="62" height="10.9" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="342" y="287.9" width="94.4" height="15.2" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="342" y="307.1" width="94.4" height="21.1" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="342" y="332.2" width="94.4" height="29.4" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="429.7" y="257.6" width="6.6" height="4" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="342" y="269.1" width="41.6" height="4" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="423.1" y="284" width="13.2" height="4" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="342" y="303.1" width="18.2" height="4" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="410.9" y="328.2" width="25.4" height="4" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="342" y="252" width="28.4" height="32" class="c-chamber stroke-none"/><rect x="338" y="248" width="102.3" height="4" class="c-board stroke-none"/><rect x="338" y="361.5" width="102.3" height="4" class="c-board stroke-none"/><rect x="338" y="252" width="4" height="80.2" class="c-board stroke-none"/><rect x="436.3" y="252" width="4" height="109.6" class="c-board stroke-none"/><rect x="370.3" y="257.6" width="4" height="26.4" class="c-board stroke-none"/><rect x="374.3" y="257.6" width="55.4" height="4" class="c-board stroke-none"/><rect x="383.5" y="269.1" width="52.8" height="4" class="c-board stroke-none"/><rect x="342" y="284" width="81.2" height="4" class="c-board stroke-none"/><rect x="360.1" y="303.1" width="76.2" height="4" class="c-board stroke-none"/><rect x="342" y="328.2" width="69" height="4" class="c-board stroke-none"/><rect x="336" y="252.6" width="2" height="33" class="c-ink stroke-none" fill-opacity="0.75"/><polyline points="338,256.3 344.8,264.8 344.8,273.4 338,282" class="c-ink fill-none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="344.8" y="263.8" width="4.1" height="10.6" class="c-ink stroke-none" fill-opacity="0.75"/>
+<polyline points="370.3,254.8 433,254.8 433,265.3 378.9,265.3 378.9,278.5 429.7,278.5 429.7,295.5 351,295.5 351,317.6 423.6,317.6 423.6,346.8 338,346.8" class="c-rear fill-none" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="536" y="226" width="158" height="142" class="c-paper stroke-none"/>
+<rect x="536" y="226" width="158" height="142" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="558" y="244" class="c-ink t-s t-b">정면도</text>
+<rect x="588" y="250" width="52.8" height="117.5" class="c-ink fill-none" stroke-width="1"/>
+<circle cx="614.4" cy="271.1" r="13.2" class="c-ink fill-none" stroke-width="1"/>
+<circle cx="614.4" cy="271.1" r="16.5" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="625" cy="281.7" r="1.4" class="c-ink stroke-none"/>
+<circle cx="603.8" cy="281.7" r="1.4" class="c-ink stroke-none"/>
+<circle cx="603.8" cy="260.6" r="1.4" class="c-ink stroke-none"/>
+<circle cx="625" cy="260.6" r="1.4" class="c-ink stroke-none"/>
+<rect x="592" y="334.2" width="44.9" height="29.4" class="c-rear stroke-none" fill-opacity="0.5"/>
+<text x="648" y="290" class="c-mute t-s"><tspan x="648" dy="0">나사 원</tspan><tspan x="648" dy="14">45°</tspan></text>
+<rect x="228" y="376" width="230" height="66" class="c-paper stroke-none"/>
+<rect x="228" y="376" width="230" height="66" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="394" class="c-ink t-s t-b">혼 단면적 변화 · 칸 표</text>
+<rect x="242" y="430.2" width="30" height="5.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="274" y="428.2" width="30" height="7.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="306" y="424.8" width="30" height="11.2" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="338" y="420.4" width="30" height="15.6" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="370" y="414.2" width="30" height="21.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="402" y="405.7" width="30" height="30.3" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="466" y="376" width="228" height="66" class="c-paper stroke-none"/>
+<rect x="466" y="376" width="228" height="66" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="488" y="394" class="c-ink t-s t-b">재단표(비고) · 금긋기 표</text>
+<line x1="476" y1="406" x2="682" y2="406" class="c-grid fill-none" stroke-width="2"/>
+<line x1="476" y1="417" x2="682" y2="417" class="c-grid fill-none" stroke-width="2"/>
+<line x1="476" y1="428" x2="682" y2="428" class="c-grid fill-none" stroke-width="2"/>
+<rect x="228" y="450" width="466" height="30" class="c-paper stroke-none"/>
+<rect x="228" y="450" width="466" height="30" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="238" y="470" class="c-mute t-s">판재 배치도 (참고용) · 계산식 보기</text>
+<circle cx="30" cy="66" r="13" class="c-paper stroke-none"/>
+<circle cx="30" cy="66" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="30" y="71" class="c-accent t-m t-b" text-anchor="middle">1</text>
+<circle cx="214" cy="340" r="13" class="c-paper stroke-none"/>
+<circle cx="214" cy="340" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="214" y="345" class="c-accent t-m t-b" text-anchor="middle">1</text>
+<circle cx="340" cy="56" r="13" class="c-paper stroke-none"/>
+<circle cx="340" cy="56" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="340" y="61" class="c-accent t-m t-b" text-anchor="middle">2</text>
+<circle cx="230" cy="134" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="134" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="139" class="c-accent t-m t-b" text-anchor="middle">5</text>
+<circle cx="230" cy="234" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="234" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="239" class="c-accent t-m t-b" text-anchor="middle">3</text>
+<circle cx="538" cy="234" r="13" class="c-paper stroke-none"/>
+<circle cx="538" cy="234" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="538" y="239" class="c-accent t-m t-b" text-anchor="middle">4</text>
+<circle cx="230" cy="384" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="384" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="389" class="c-accent t-m t-b" text-anchor="middle">6</text>
+<circle cx="468" cy="384" r="13" class="c-paper stroke-none"/>
+<circle cx="468" cy="384" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="468" y="389" class="c-accent t-m t-b" text-anchor="middle">7</text>
+<circle cx="704" cy="29" r="13" class="c-paper stroke-none"/>
+<circle cx="704" cy="29" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="704" y="34" class="c-accent t-m t-b" text-anchor="middle">7</text>
+<circle cx="30" cy="551" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="555" class="c-accent t-s t-b" text-anchor="middle">1</text>
+<text x="48" y="556" class="c-ink t-m">유닛·T/S 입력: 고르면 치수 자동, &quot;추정&quot; 칸만 실물 확인. 판 두께는 실측값</text>
+<circle cx="30" cy="575" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="579" class="c-accent t-s t-b" text-anchor="middle">2</text>
+<text x="48" y="580" class="c-ink t-m">핵심 수치 카드: fx와 작은 글씨 물리 꺾임, 혼 길이, 무게</text>
+<circle cx="30" cy="599" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="603" class="c-accent t-s t-b" text-anchor="middle">3</text>
+<text x="48" y="604" class="c-ink t-m">측면 단면도: 칸막이·공기실·혼 경로(점선)</text>
+<circle cx="30" cy="623" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="627" class="c-accent t-s t-b" text-anchor="middle">4</text>
+<text x="48" y="628" class="c-ink t-m">정면도: 구멍 위치, 나사 원, 45° 회전 안내</text>
+<circle cx="30" cy="647" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="651" class="c-accent t-s t-b" text-anchor="middle">5</text>
+<text x="48" y="652" class="c-ink t-m">점검 목록: 색과 표시로 판정 (그림 B-2)</text>
+<circle cx="30" cy="671" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="675" class="c-accent t-s t-b" text-anchor="middle">6</text>
+<text x="48" y="676" class="c-ink t-m">칸 표·단면적 그래프: 칸 높이와 넓어지는 모습</text>
+<circle cx="30" cy="695" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="699" class="c-accent t-s t-b" text-anchor="middle">7</text>
+<text x="48" y="700" class="c-ink t-m">재단표(비고)·금긋기 표 → 머리글의 인쇄 버튼</text>
+<text x="704" y="724" class="tag" text-anchor="end">실제 화면을 단순화한 모형 · 숫자는 기본값(Alpair5 v2)</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" class="fig" role="img" aria-labelledby="t-14-1">
+<title id="t-14-1">그림 14-1. 스태거드 구조 개념도</title>
+<rect x="206" y="37" width="260" height="51" class="c-rear-light stroke-none" fill-opacity="0.55"/>
+<rect x="206" y="88" width="260" height="43" class="c-rear-light stroke-none" fill-opacity="0.4"/>
+<rect x="276" y="131" width="190" height="37" class="c-rear-light stroke-none" fill-opacity="0.3"/>
+<rect x="276" y="168" width="190" height="37" class="c-rear stroke-none" fill-opacity="0.18"/>
+<rect x="206" y="205" width="260" height="45" class="c-rear stroke-none" fill-opacity="0.24"/>
+<rect x="206" y="250" width="260" height="53" class="c-rear stroke-none" fill-opacity="0.3"/>
+<rect x="206" y="303" width="260" height="63" class="c-rear stroke-none" fill-opacity="0.36"/>
+<rect x="206" y="366" width="260" height="68" class="c-rear stroke-none" fill-opacity="0.42"/>
+<rect x="206" y="131" width="70" height="67" class="c-chamber stroke-none" fill-opacity="1"/>
+<rect x="199" y="30" width="274" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="199" y="434" width="274" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="199" y="37" width="7" height="103" class="c-board" stroke-width="0.5"/>
+<rect x="199" y="190" width="7" height="244" class="c-board" stroke-width="0.5"/>
+<rect x="466" y="81" width="7" height="285" class="c-board" stroke-width="0.5"/>
+<rect x="238" y="81" width="228" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="206" y="124" width="232" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="276" y="161" width="190" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="276" y="141" width="7" height="47" class="c-board" stroke-width="0.5"/>
+<rect x="206" y="198" width="232" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="238" y="243" width="228" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="206" y="296" width="224" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="246" y="359" width="220" height="7" class="c-board" stroke-width="0.5"/>
+<rect x="195" y="134.5" width="4" height="60" class="c-ink" stroke-width="0.4"/>
+<polygon points="199,138.5 220,156.5 220,172.5 199,190.5" class="c-ink" stroke-width="1" fill-opacity="0.15"/>
+<rect x="220" y="154.5" width="14" height="20" class="c-ink" stroke-width="0.4" fill-opacity="0.8"/>
+<polyline points="262,136 288,136 288,146 452,146 452,106 222,106 222,59 504.07,59" class="c-rear fill-none" stroke-width="2.4" stroke-dasharray="10 5" stroke-linejoin="round"/>
+<polygon points="510,59 501.2,63.49 501.2,54.51" class="c-rear stroke-none"/>
+<polyline points="262,193 288,193 288,183 452,183 452,224 222,224 222,273 448,273 448,331 226,331 226,400 503.93,400" class="c-rear fill-none" stroke-width="2.6" stroke-dasharray="2 4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="510,400 500.98,404.59 500.98,395.41" class="c-rear stroke-none"/>
+<text x="518" y="100" class="c-ink t-m t-b stroke-none">혼 A: L_A</text>
+<text x="518" y="117" class="c-mute t-s stroke-none">짧은 혼 (3칸)</text>
+<line x1="518" y1="129" x2="558" y2="129" class="c-rear fill-none" stroke-width="2.4" stroke-dasharray="10 5"/>
+<text x="518" y="340" class="c-ink t-m t-b stroke-none">혼 B: L_B</text>
+<text x="518" y="357" class="c-mute t-s stroke-none">긴 혼 (5칸)</text>
+<line x1="518" y1="369" x2="558" y2="369" class="c-rear fill-none" stroke-width="2.6" stroke-dasharray="2 4" stroke-linecap="round"/>
+<text x="518" y="220" class="c-ink t-l t-b stroke-none">L_A : L_B</text>
+<text x="518" y="242" class="c-ink t-l t-b stroke-none">= 3 : 5</text>
+<text x="518" y="262" class="c-mute t-s stroke-none">(spc 경험칙 예)</text>
+<text x="186" y="124.5" class="c-ink t-m t-b stroke-none" text-anchor="end">유닛</text>
+<text x="186" y="214.5" class="c-ink t-m t-b stroke-none" text-anchor="end">공기실 하나</text>
+<text x="186" y="230.5" class="c-ink t-s stroke-none" text-anchor="end">스로트 둘로 갈라짐</text>
+<line x1="188" y1="210.5" x2="236" y2="184.5" class="c-ink fill-none" stroke-width="0.6"/>
+<text x="186" y="140" class="c-mute t-s stroke-none" text-anchor="end">스로트 A ↗</text>
+<line x1="188" y1="136" x2="278" y2="136" class="c-ink fill-none" stroke-width="0.5" stroke-dasharray="2 2"/>
+<text x="186" y="290" class="c-mute t-s stroke-none" text-anchor="end">스로트 B: 공기실 뒷벽</text>
+<text x="186" y="306" class="c-mute t-s stroke-none" text-anchor="end">아래 틈 → 혼 B</text>
+<text x="186" y="30" class="c-mute t-s stroke-none" text-anchor="end">← 앞 (배플)</text>
+<text x="10" y="472" class="c-ink t-s stroke-none">혼 A는 위 개구, 혼 B는 아래 개구로 각자 나감 · 옅은 주황 = 혼 A, 진한 주황 = 혼 B</text>
+<text x="710" y="20" class="tag t-s stroke-none" text-anchor="end">개념도(실측 아님) · 일반화 배치</text>
+</svg>

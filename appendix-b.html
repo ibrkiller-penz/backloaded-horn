@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부록 B 설계 프로그램 사용법 — 백로디드 혼 교실</title>
+<meta name="description" content="유닛을 고르고(또는 Sd 입력) 판 두께와 외형을 정하면, 단면도·핵심 수치·점검 색·재단표가 바로 나옵니다.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%2228%22%20height%3D%2226%22%20rx%3D%225%22%20fill%3D%22%2347301f%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2211%22%20r%3D%223.4%22%20fill%3D%22%23d8b07c%22%2F%3E%3Cpath%20d%3D%22M15%209h10M15%209v5h10M10%2018h15v6H8%22%20fill%3D%22none%22%20stroke%3D%22%23d8b07c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<script>window.SiteWidgets = window.SiteWidgets || {};</script>
+<script type="application/json" id="site-data">{"page":"appendix-b","paths":{"make":[{"href":"part1.html","label":"1부 입문 (1~4장)","key":"part1"},{"href":"part3.html#ch11","label":"11장 용어·기호 규칙","key":"part3"},{"href":"appendix-a.html","label":"부록 A 따라 하기 예제","key":"appendix-a"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"}],"theory":[{"href":"part1.html","label":"1부 입문","key":"part1"},{"href":"part2.html","label":"2부 원리","key":"part2"},{"href":"part3.html","label":"3부 설계","key":"part3"},{"href":"part4.html","label":"4부 제작","key":"part4"},{"href":"part5.html","label":"5부 튜닝·측정","key":"part5"},{"href":"part6.html","label":"6부 제안 구성 (꼬리관 혼)","key":"part6"}]}}</script>
+</head>
+<body class="page-appendix-b" data-page="appendix-b">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="sh">
+  <div class="sh-row">
+    <a class="sh-brand" href="index.html"><svg class="sh-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="10" cy="11" r="3.4" fill="currentColor"/><path d="M15 9h10M15 9v5h10M10 18h15v6H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="sh-name">백로디드 혼 교실</span><span class="sh-short">BH 교실</span></a>
+    <div class="sh-path" role="group" aria-label="읽는 길">
+      <span class="sh-path-label">읽는 길</span>
+      <button type="button" data-path="make" aria-pressed="false">바로 만들기</button>
+      <button type="button" data-path="theory" aria-pressed="false">원리부터</button>
+    </div>
+    <a class="sh-designer" href="designer.html">설계 프로그램</a>
+  </div>
+  <nav class="sh-parts" aria-label="파트 이동"><div class="sh-parts-in"><a href="index.html">처음</a><a href="part1.html">1부 입문</a><a href="part2.html">2부 원리</a><a href="part3.html">3부 설계</a><a href="part4.html">4부 제작</a><a href="part5.html">5부 튜닝</a><a href="part6.html">6부 제안</a><a href="appendix-a.html">부록 A 예제</a><a href="appendix-b.html" aria-current="page">부록 B 사용법</a><a href="glossary.html">용어집</a><a href="history.html">역사</a><a href="sources.html">참고 자료</a></div></nav>
+</header>
+<div class="page has-toc">
+<aside class="toc-wrap" aria-label="이 페이지 차례">
+  <details class="toc" open>
+    <summary><span class="toc-title">차례</span><span class="toc-now" aria-live="polite"></span></summary>
+    <ol><li><a href="#s-b-1">B.1 흐름</a></li><li><a href="#s-b-2">B.2 입력과 관련 장</a></li><li><a href="#s-b-3">B.3 점검 항목과 근거</a></li></ol>
+  </details>
+</aside>
+<main id="main" class="prose" tabindex="-1">
+<header class="page-head"><p class="kicker">부록 B 사용법</p><h1>부록 B 설계 프로그램 사용법 <span class="lv lv-basic" title="난이도">입문</span></h1></header>
+<div class="summary"><p><strong class="summary-label">한 줄 요약</strong> 유닛을 고르고(또는 Sd 입력) 판 두께와 외형을 정하면, 단면도·핵심 수치·점검 색·재단표가 바로 나옵니다.</p></div><section class="chapter" id="s-b-1"><h2>B.1 흐름 </h2><ol><li>유닛 선택 → Sd, 유닛 치수(프레임 외경, 배플 구멍, 유닛 깊이, 나사 원 PCD), T/S 값이 데이터시트 값으로 자동으로 들어갑니다. 데이터시트에 없는 항목에는 &quot;추정&quot; 표시가 붙으니, 그 칸만 실물이나 데이터시트로 확인해 고치세요. 목록에 없는 유닛을 직접 입력할 때는 세 치수를 모두 넣고, T/S는 넣으면 관련 점검이 켜집니다.</li><li>판 두께: 캘리퍼로 잰 실측값(예: 11.7mm)을 직접 입력합니다. 칸 높이·금긋기·재단 치수가 실측 두께로 계산됩니다.</li><li>방식(BH/DDBH), 칸 수 N, K칸, 조리개율, 공기실 배율, 외형 W, D(비워 두면 자동 탐색).</li><li>결과 확인: 핵심 수치 카드(무게 포함), 측면 단면도, 정면도(구멍 위치와 나사 원 표시, 45° 회전 안내), 칸 표, 단면적 그래프.</li><li>점검 색 확인 → 필요하면 입력 수정.</li><li>재단표(비고: 구멍 위치 등)·판재 배치도·금긋기 표 → 인쇄 버튼.</li></ol></section><section class="chapter" id="s-b-2"><h2>B.2 입력과 관련 장 </h2><div class="table-wrap" role="region" aria-label="표" tabindex="0"><table><thead><tr><th scope="col">입력</th><th scope="col">바꾸면</th><th scope="col">관련 장</th></tr></thead><tbody><tr><td>조리개율</td><td>스로트 면적, fx</td><td><a class="xref" href="part2.html#ch5" title="5장 공기실과 스로트 — 혼 앞의 거름망">5장</a>, <a class="xref" href="part3.html#ch12" title="12장 설계식 정리 — spc·나가오카·Fostex 대조">12장</a></td></tr><tr><td>공기실 배율</td><td>Va, fx, 공기실 안 공진</td><td><a class="xref" href="part2.html#ch5" title="5장 공기실과 스로트 — 혼 앞의 거름망">5장</a>, <a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a>, <a class="xref" href="part5.html#ch18" title="18장 흡음재">18장</a></td></tr><tr><td>N, K칸</td><td>칸 높이, 외형 높이, 혼 길이, 개구</td><td><a class="xref" href="part2.html#ch8" title="8장 혼 이론과 컷오프 — 혼은 왜 넓어지나">8장</a>, <a class="xref" href="part3.html#ch12" title="12장 설계식 정리 — spc·나가오카·Fostex 대조">12장</a></td></tr><tr><td>W, D</td><td>내폭(칸 높이), 칸 길이(혼 길이)</td><td><a class="xref" href="part3.html#ch12" title="12장 설계식 정리 — spc·나가오카·Fostex 대조">12장</a></td></tr><tr><td>판 두께(실측 입력 가능)</td><td>칸 높이, 금긋기, 판 공진, 무게, 구멍 위 띠</td><td><a class="xref" href="part4.html#ch15" title="15장 재료·도구·판 두께·재단 의뢰">15장</a></td></tr><tr><td>유닛 치수(프레임, 구멍, 깊이, PCD)</td><td>구멍 위치, 자석 여유, 플랜지 걸침, 정면도 나사 원</td><td><a class="xref" href="part4.html#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>T/S (fs, Qts, Vas)</td><td>구동력 구분, SR 참고값 1/(5Qts), fc_ch·Qtc_ch</td><td><a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a></td></tr><tr><td>SPL, Xmax</td><td>참고 기록용(현재 계산에 쓰지 않음). 서브소닉 필터는 <a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a>, 슈퍼트위터 레벨은 <a class="xref" href="part5.html#ch21" title="21장 슈퍼트위터 병용">21장</a> 참고</td><td><a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a>, <a class="xref" href="part5.html#ch21" title="21장 슈퍼트위터 병용">21장</a></td></tr><tr><td>방식 DDBH</td><td>덕트 면적·길이, 덕트 카드의 속도비 Sd/Ad, 외형 용적 판정</td><td><a class="xref" href="part3.html#ch13" title="13장 DDBH (댐프 덕트 백로디드 혼)">13장</a></td></tr></tbody></table></div></section><section class="chapter" id="s-b-3"><h2>B.3 점검 항목과 근거 </h2><div class="table-wrap cols-4" role="region" aria-label="표" tabindex="0"><table><thead><tr><th scope="col">점검</th><th scope="col">기준</th><th scope="col">색</th><th scope="col">근거</th></tr></thead><tbody><tr><td>프레임 ≤ 내폭</td><td>넘으면</td><td>빨강</td><td><a class="xref" href="part4.html#ch17" title="17장 흔한 실수">17장</a></td></tr><tr><td>배플 구멍 크기</td><td>내폭보다 크면 빨강, 프레임 이상이면 주황</td><td>빨강/주황</td><td><a class="xref" href="part4.html#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>플랜지 윗면 넘침</td><td>플랜지가 외형 윗면 밖으로 나가면(규칙상 생기지 않는 안전장치)</td><td>빨강</td><td><a class="xref" href="part4.html#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>플랜지 천판 걸침</td><td>플랜지 윗단이 천판 두께보다 위 → &quot;천판 앞 모서리 라운드 금지&quot;</td><td>정보</td><td><a class="xref" href="part4.html#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>자석과 공기실 뒷벽</td><td>겹치면 빨강, 여유 5mm 미만이면 주황, 유닛 깊이가 추정값이면 주황</td><td>빨강/주황</td><td><a class="xref" href="part4.html#ch17" title="17장 흔한 실수">17장</a></td></tr><tr><td>판재 크기</td><td>부품이 판재 규격보다 크면</td><td>빨강</td><td>제작성</td></tr><tr><td>칸 통로 길이</td><td>30mm 미만</td><td>빨강</td><td>제작성</td></tr><tr><td>스로트 높이 h1</td><td>10mm 미만</td><td>주황</td><td>제작성</td></tr><tr><td>fx</td><td>150~300Hz 밖</td><td>주황</td><td>spc DDBH <a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a>, 나가오카 <a class="cite" href="sources.html#s-8" title="참고 자료 8">[8]</a><a class="cite" href="sources.html#s-9" title="참고 자료 9">[9]</a></td></tr><tr><td>조리개율 × 공기실 조합</td><td>조리개율 &lt; 0.7 그리고 공기실 배율 &lt; 0.9</td><td>주황</td><td><a class="cite" href="sources.html#s-9" title="참고 자료 9">[9]</a>(출처는 SR ≤ 0.5 + 작은 공기실을 경고. 프로그램은 이보다 보수적으로 잡음)</td></tr><tr><td>혼 길이</td><td>유닛 크기별(spc) / DDBH 1.0~2.0m 밖</td><td>주황</td><td><a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a><a class="cite" href="sources.html#s-4" title="참고 자료 4">[4]</a></td></tr><tr><td>개구/스로트 (BH)</td><td>1.2m 5배 ~ 2.6m 8배 ± 1.5 밖</td><td>주황</td><td>spc <a class="cite" href="sources.html#s-2" title="참고 자료 2">[2]</a></td></tr><tr><td>개구 (DDBH)</td><td>Sd × 3.0~6.0 밖</td><td>주황</td><td><a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a></td></tr><tr><td>외형 용적 (DDBH)</td><td>최적 Sd × 2/3 × ∛(t/15)의 × 0.85 ~ × 1.15 밖</td><td>주황</td><td><a class="cite" href="sources.html#s-3" title="참고 자료 3">[3]</a></td></tr><tr><td>덕트 들어감 (DDBH)</td><td>덕트가 마지막 칸에 들어가지 않으면</td><td>빨강</td><td><a class="xref" href="part3.html#ch13" title="13장 DDBH (댐프 덕트 백로디드 혼)">13장</a></td></tr><tr><td>판 공진</td><td>가장 큰 무지지 구간의 추정 공진 &lt; fx × 2. 칸막이는 한 변 자유단으로 계산. 문구는 판 두께에 따라 &quot;보강목 또는 15~18mm 판&quot; / &quot;보강목&quot;</td><td>주황</td><td><a class="xref" href="part4.html#ch15" title="15장 재료·도구·판 두께·재단 의뢰">15장</a> (근사·추정)</td></tr><tr><td>공기실 안 공진 Qtc_ch</td><td>1.2 이하 정보, 1.2 초과 주황(&quot;fx 부근 피크 가능 — 공기실을 키우거나 저Qts 유닛&quot;). 공기실 완전 밀폐 가정의 상한 지표</td><td>정보/주황</td><td><a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a> (근사)</td></tr><tr><td>고정 나사 위치</td><td>나사 원(PCD)과 45° 배치 권장, 12시·6시 나사가 배플 윗변·공기실 바닥 이음에 가까운지 표시</td><td>참고(정보)</td><td><a class="xref" href="part4.html#ch16" title="16장 마킹·접착 순서·기밀·유닛 장착·마감·안전">16장</a></td></tr><tr><td>구동력 (Qts)</td><td>0.3 미만 강함 / 0.3~0.55 보통이면 좋음(초록), 0.55 초과 약함(&quot;BH에 불리할 수 있음&quot;)이면 정보</td><td>좋음/정보</td><td><a class="xref" href="part2.html#ch10" title="10장 스피커 공학 기초 — T/S 파라미터와 백로디드 혼">10장</a> (경험적 구분)</td></tr><tr><td>공기실 실효 용적</td><td>유닛 부피를 뺀 값</td><td>정보</td><td><a class="cite" href="sources.html#s-2" title="참고 자료 2">[2]</a> &quot;무시해도 됨&quot;</td></tr><tr><td>공기실 모양</td><td>칸 5개 이상일 때 공기실 형태 안내</td><td>정보</td><td><a class="xref" href="part3.html#ch12" title="12장 설계식 정리 — spc·나가오카·Fostex 대조">12장</a></td></tr></tbody></table></div><ul><li>덕트 속도비 Sd/Ad는 점검 항목이 아니라 DDBH 덕트 카드에 작은 글씨로 표시됩니다(예: 기본값 &quot;공기 속도 ≤ 콘 속도 × 0.67&quot;, <a class="xref" href="part3.html#ch13" title="13장 DDBH (댐프 덕트 백로디드 혼)">13장</a>).</li><li>무게는 점검이 아니라 핵심 수치 카드·재단표에 표시됩니다(<a class="xref" href="part4.html#ch15" title="15장 재료·도구·판 두께·재단 의뢰">15장</a>, 근사).</li><li>주파수 출력 라벨: f¼(spc 경험칙), fc_flare(확대율 이론), f_mouth(자유 공간/바닥 위), fx(혼 크로스오버)와 물리 꺾임(RC), fc_ch(공기실 안 공진, 상한 지표). 어느 것도 &quot;저역 한계&quot;가 아닙니다(6·8·<a class="xref" href="part2.html#ch9" title="9장 개구 크기 — 진짜 혼이 되려면">9장</a>).</li></ul><figure class="figure" id="fig-B-1"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 734" class="fig" role="img" aria-labelledby="t-B-1 d-B-1">
+<title id="t-B-1">그림 B-1. 화면 안내도</title>
+<desc id="d-B-1">설계 프로그램 화면: 왼쪽 입력(유닛·T/S, 방식, 상자와 판재), 오른쪽 결과(핵심 수치 카드, 점검 목록, 측면 단면도, 정면도, 칸 표·그래프, 재단표·금긋기 표), 머리글에 인쇄 버튼.</desc>
+<rect x="16" y="10" width="688" height="520" class="c-ink fill-none" stroke-width="1.6" rx="10"/>
+<rect x="16" y="10" width="688" height="36" class="c-grid stroke-none" rx="10"/>
+<rect x="16" y="30" width="688" height="16" class="c-grid stroke-none"/>
+<text x="30" y="34" class="c-ink t-m t-b">백로디드 혼 설계기</text>
+<rect x="520" y="18" width="108" height="22" class="c-ink fill-none" stroke-width="1" rx="11"/>
+<text x="574" y="33" class="c-ink t-s" text-anchor="middle">설계 링크 복사</text>
+<rect x="640" y="18" width="52" height="22" class="c-ink fill-none" stroke-width="1" rx="11"/>
+<text x="666" y="33" class="c-ink t-s" text-anchor="middle">인쇄</text>
+<rect x="26" y="56" width="190" height="196" class="c-paper stroke-none"/>
+<rect x="26" y="56" width="190" height="196" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="50" y="76" class="c-ink t-s t-b">1. 유닛</text>
+<rect x="36" y="84" width="170" height="20" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="42" y="98" class="c-ink t-s">MarkAudio Alpair5 v2  ▾</text>
+<text x="36" y="127" class="c-mute t-s">프레임 외경</text>
+<rect x="122" y="114" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="127" class="c-ink t-s" text-anchor="end">100</text>
+<text x="36" y="151" class="c-mute t-s">배플 구멍</text>
+<rect x="122" y="138" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="151" class="c-ink t-s" text-anchor="end">80</text>
+<rect x="174" y="139" width="32" height="16" class="c-warn fill-none" stroke-width="1.2" rx="8"/>
+<text x="190" y="151" class="c-warn t-s t-b" text-anchor="middle">추정</text>
+<text x="36" y="175" class="c-mute t-s">유닛 깊이</text>
+<rect x="122" y="162" width="48" height="18" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="164" y="175" class="c-ink t-s" text-anchor="end">33</text>
+<text x="36" y="202" class="c-ink t-s">▸ 유닛 T/S 값 (fs, Qts, Vas …)</text>
+<text x="36" y="226" class="c-ink t-s t-b">2. 방식과 혼</text>
+<rect x="36" y="232" width="80" height="16" class="c-accent fill-none" stroke-width="1.2" rx="3"/>
+<text x="76" y="244" class="c-ink t-s t-b" text-anchor="middle">BH</text>
+<rect x="116" y="232" width="80" height="16" class="c-ink fill-none" stroke-width="1" rx="3"/>
+<text x="156" y="244" class="c-ink t-s" text-anchor="middle">DDBH</text>
+<rect x="26" y="260" width="190" height="110" class="c-paper stroke-none"/>
+<rect x="26" y="260" width="190" height="110" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="36" y="280" class="c-ink t-s">칸 수 N 6 · K칸 1.4</text>
+<text x="36" y="300" class="c-ink t-s">조리개율 0.8 · 공기실 1.0</text>
+<text x="36" y="324" class="c-ink t-s t-b">3. 상자와 판재</text>
+<text x="36" y="346" class="c-mute t-s">판 두께</text>
+<rect x="88" y="333" width="48" height="18" class="c-accent fill-none" stroke-width="1.6" rx="3"/>
+<text x="130" y="346" class="c-ink t-s t-b" text-anchor="end">12</text>
+<text x="142" y="346" class="c-mute t-s">mm</text>
+<text x="36" y="364" class="c-ink t-s">외형 W 160 · D 자동</text>
+<rect x="26" y="378" width="190" height="40" class="c-paper stroke-none"/>
+<rect x="26" y="378" width="190" height="40" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="36" y="402" class="c-mute t-s">처음 값으로</text>
+<rect x="228" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="228" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="236" y="72" class="c-mute t-s">혼 크로스오버 fx</text>
+<text x="236" y="94" class="c-ink t-m t-b">204 Hz</text>
+<text x="236" y="111" class="c-mute t-s">물리 꺾임 112Hz</text>
+<rect x="346" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="346" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="354" y="72" class="c-mute t-s">혼 길이</text>
+<text x="354" y="94" class="c-ink t-m t-b">1.50 m</text>
+<rect x="464" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="464" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="472" y="72" class="c-mute t-s">개구</text>
+<text x="472" y="94" class="c-ink t-m t-b">121 cm²</text>
+<rect x="582" y="56" width="112" height="62" class="c-paper stroke-none"/>
+<rect x="582" y="56" width="112" height="62" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="590" y="72" class="c-mute t-s">무게 (1개)</text>
+<text x="590" y="94" class="c-ink t-m t-b">4.3 kg</text>
+<text x="590" y="111" class="c-mute t-s">1조 8.6 kg</text>
+<rect x="228" y="126" width="466" height="92" class="c-paper stroke-none"/>
+<rect x="228" y="126" width="466" height="92" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="144" class="c-ink t-s t-b">점검</text>
+<rect x="238" y="152" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,159 251.1,162.6 257.4,155" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="163" class="c-ink t-s">유닛이 상자 폭 안에 들어가는가  100 / 136 mm</text>
+<rect x="238" y="168" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,175 251.1,178.6 257.4,171" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="179" class="c-ink t-s">배플 구멍 크기  구멍 φ80 (위 띠 12 mm · 아래 5 mm)</text>
+<rect x="238" y="184" width="4" height="13" class="c-ok stroke-none"/>
+<polyline points="247.5,191 251.1,194.6 257.4,187" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="195" class="c-ink t-s">유닛 자석과 공기실 뒷벽 간격  65 mm 여유</text>
+<rect x="238" y="200" width="4" height="13" class="c-mute stroke-none"/>
+<text x="262" y="211" class="c-ink t-s">고정 나사 위치  나사 원 φ90.5 · 45° 배치 권장</text>
+<rect x="228" y="226" width="300" height="142" class="c-paper stroke-none"/>
+<rect x="228" y="226" width="300" height="142" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="244" class="c-ink t-s t-b">측면 단면도</text>
+<rect x="370.3" y="252" width="66" height="5.6" class="c-rear stroke-none" fill-opacity="0.14"/><rect x="374.3" y="261.5" width="62" height="7.6" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="374.3" y="273.1" width="62" height="10.9" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="342" y="287.9" width="94.4" height="15.2" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="342" y="307.1" width="94.4" height="21.1" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="342" y="332.2" width="94.4" height="29.4" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="429.7" y="257.6" width="6.6" height="4" class="c-rear stroke-none" fill-opacity="0.20"/><rect x="342" y="269.1" width="41.6" height="4" class="c-rear stroke-none" fill-opacity="0.26"/><rect x="423.1" y="284" width="13.2" height="4" class="c-rear stroke-none" fill-opacity="0.32"/><rect x="342" y="303.1" width="18.2" height="4" class="c-rear stroke-none" fill-opacity="0.38"/><rect x="410.9" y="328.2" width="25.4" height="4" class="c-rear stroke-none" fill-opacity="0.44"/><rect x="342" y="252" width="28.4" height="32" class="c-chamber stroke-none"/><rect x="338" y="248" width="102.3" height="4" class="c-board stroke-none"/><rect x="338" y="361.5" width="102.3" height="4" class="c-board stroke-none"/><rect x="338" y="252" width="4" height="80.2" class="c-board stroke-none"/><rect x="436.3" y="252" width="4" height="109.6" class="c-board stroke-none"/><rect x="370.3" y="257.6" width="4" height="26.4" class="c-board stroke-none"/><rect x="374.3" y="257.6" width="55.4" height="4" class="c-board stroke-none"/><rect x="383.5" y="269.1" width="52.8" height="4" class="c-board stroke-none"/><rect x="342" y="284" width="81.2" height="4" class="c-board stroke-none"/><rect x="360.1" y="303.1" width="76.2" height="4" class="c-board stroke-none"/><rect x="342" y="328.2" width="69" height="4" class="c-board stroke-none"/><rect x="336" y="252.6" width="2" height="33" class="c-ink stroke-none" fill-opacity="0.75"/><polyline points="338,256.3 344.8,264.8 344.8,273.4 338,282" class="c-ink fill-none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="344.8" y="263.8" width="4.1" height="10.6" class="c-ink stroke-none" fill-opacity="0.75"/>
+<polyline points="370.3,254.8 433,254.8 433,265.3 378.9,265.3 378.9,278.5 429.7,278.5 429.7,295.5 351,295.5 351,317.6 423.6,317.6 423.6,346.8 338,346.8" class="c-rear fill-none" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="536" y="226" width="158" height="142" class="c-paper stroke-none"/>
+<rect x="536" y="226" width="158" height="142" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="558" y="244" class="c-ink t-s t-b">정면도</text>
+<rect x="588" y="250" width="52.8" height="117.5" class="c-ink fill-none" stroke-width="1"/>
+<circle cx="614.4" cy="271.1" r="13.2" class="c-ink fill-none" stroke-width="1"/>
+<circle cx="614.4" cy="271.1" r="16.5" class="c-mute fill-none" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="625" cy="281.7" r="1.4" class="c-ink stroke-none"/>
+<circle cx="603.8" cy="281.7" r="1.4" class="c-ink stroke-none"/>
+<circle cx="603.8" cy="260.6" r="1.4" class="c-ink stroke-none"/>
+<circle cx="625" cy="260.6" r="1.4" class="c-ink stroke-none"/>
+<rect x="592" y="334.2" width="44.9" height="29.4" class="c-rear stroke-none" fill-opacity="0.5"/>
+<text x="648" y="290" class="c-mute t-s"><tspan x="648" dy="0">나사 원</tspan><tspan x="648" dy="14">45°</tspan></text>
+<rect x="228" y="376" width="230" height="66" class="c-paper stroke-none"/>
+<rect x="228" y="376" width="230" height="66" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="250" y="394" class="c-ink t-s t-b">혼 단면적 변화 · 칸 표</text>
+<rect x="242" y="430.2" width="30" height="5.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="274" y="428.2" width="30" height="7.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="306" y="424.8" width="30" height="11.2" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="338" y="420.4" width="30" height="15.6" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="370" y="414.2" width="30" height="21.8" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="402" y="405.7" width="30" height="30.3" class="c-rear stroke-none" fill-opacity="0.35"/>
+<rect x="466" y="376" width="228" height="66" class="c-paper stroke-none"/>
+<rect x="466" y="376" width="228" height="66" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="488" y="394" class="c-ink t-s t-b">재단표(비고) · 금긋기 표</text>
+<line x1="476" y1="406" x2="682" y2="406" class="c-grid fill-none" stroke-width="2"/>
+<line x1="476" y1="417" x2="682" y2="417" class="c-grid fill-none" stroke-width="2"/>
+<line x1="476" y1="428" x2="682" y2="428" class="c-grid fill-none" stroke-width="2"/>
+<rect x="228" y="450" width="466" height="30" class="c-paper stroke-none"/>
+<rect x="228" y="450" width="466" height="30" class="c-mute fill-none" stroke-width="1" rx="5" />
+<text x="238" y="470" class="c-mute t-s">판재 배치도 (참고용) · 계산식 보기</text>
+<circle cx="30" cy="66" r="13" class="c-paper stroke-none"/>
+<circle cx="30" cy="66" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="30" y="71" class="c-accent t-m t-b" text-anchor="middle">1</text>
+<circle cx="214" cy="340" r="13" class="c-paper stroke-none"/>
+<circle cx="214" cy="340" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="214" y="345" class="c-accent t-m t-b" text-anchor="middle">1</text>
+<circle cx="340" cy="56" r="13" class="c-paper stroke-none"/>
+<circle cx="340" cy="56" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="340" y="61" class="c-accent t-m t-b" text-anchor="middle">2</text>
+<circle cx="230" cy="134" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="134" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="139" class="c-accent t-m t-b" text-anchor="middle">5</text>
+<circle cx="230" cy="234" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="234" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="239" class="c-accent t-m t-b" text-anchor="middle">3</text>
+<circle cx="538" cy="234" r="13" class="c-paper stroke-none"/>
+<circle cx="538" cy="234" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="538" y="239" class="c-accent t-m t-b" text-anchor="middle">4</text>
+<circle cx="230" cy="384" r="13" class="c-paper stroke-none"/>
+<circle cx="230" cy="384" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="230" y="389" class="c-accent t-m t-b" text-anchor="middle">6</text>
+<circle cx="468" cy="384" r="13" class="c-paper stroke-none"/>
+<circle cx="468" cy="384" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="468" y="389" class="c-accent t-m t-b" text-anchor="middle">7</text>
+<circle cx="704" cy="29" r="13" class="c-paper stroke-none"/>
+<circle cx="704" cy="29" r="13" class="c-accent fill-none" stroke-width="2.2"/>
+<text x="704" y="34" class="c-accent t-m t-b" text-anchor="middle">7</text>
+<circle cx="30" cy="551" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="555" class="c-accent t-s t-b" text-anchor="middle">1</text>
+<text x="48" y="556" class="c-ink t-m">유닛·T/S 입력: 고르면 치수 자동, &quot;추정&quot; 칸만 실물 확인. 판 두께는 실측값</text>
+<circle cx="30" cy="575" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="579" class="c-accent t-s t-b" text-anchor="middle">2</text>
+<text x="48" y="580" class="c-ink t-m">핵심 수치 카드: fx와 작은 글씨 물리 꺾임, 혼 길이, 무게</text>
+<circle cx="30" cy="599" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="603" class="c-accent t-s t-b" text-anchor="middle">3</text>
+<text x="48" y="604" class="c-ink t-m">측면 단면도: 칸막이·공기실·혼 경로(점선)</text>
+<circle cx="30" cy="623" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="627" class="c-accent t-s t-b" text-anchor="middle">4</text>
+<text x="48" y="628" class="c-ink t-m">정면도: 구멍 위치, 나사 원, 45° 회전 안내</text>
+<circle cx="30" cy="647" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="651" class="c-accent t-s t-b" text-anchor="middle">5</text>
+<text x="48" y="652" class="c-ink t-m">점검 목록: 색과 표시로 판정 (그림 B-2)</text>
+<circle cx="30" cy="671" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="675" class="c-accent t-s t-b" text-anchor="middle">6</text>
+<text x="48" y="676" class="c-ink t-m">칸 표·단면적 그래프: 칸 높이와 넓어지는 모습</text>
+<circle cx="30" cy="695" r="10" class="c-accent fill-none" stroke-width="1.8"/>
+<text x="30" y="699" class="c-accent t-s t-b" text-anchor="middle">7</text>
+<text x="48" y="700" class="c-ink t-m">재단표(비고)·금긋기 표 → 머리글의 인쇄 버튼</text>
+<text x="704" y="724" class="tag" text-anchor="end">실제 화면을 단순화한 모형 · 숫자는 기본값(Alpair5 v2)</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 B-1 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 B-1.</span> 화면 안내도</figcaption></figure><figure class="figure" id="fig-B-2"><div class="fig-media" data-zoom><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" class="fig" role="img" aria-labelledby="t-B-2 d-B-2">
+<title id="t-B-2">그림 B-2. 점검 색의 뜻</title>
+<desc id="d-B-2">점검 색: 초록 = 근거 기준 안, 주황 = 기준 밖이지만 의도일 수 있거나 확인 필요, 빨강 = 만들 수 없거나 부품 간섭, 정보 = 판정 없이 참고 값. 공기실 안 공진과 판 공진에는 근사 꼬리표.</desc>
+<rect x="16" y="12" width="688" height="78" class="c-ink fill-none" stroke-width="1" rx="10" stroke-opacity="0.45"/>
+<rect x="16" y="12" width="8" height="78" class="c-ok stroke-none" rx="3"/>
+<circle cx="58" cy="51" r="18" class="c-ok fill-none" stroke-width="2.4"/>
+<polyline points="50,52 56.4,58.4 67.6,44.8" class="c-ok fill-none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="42" class="c-ok t-l t-b">초록</text>
+<text x="94" y="66" class="c-ink t-m">근거 기준 안</text>
+<text x="94" y="83" class="c-mute t-s">예: fx 204Hz (150~300Hz 안)</text>
+<rect x="16" y="100" width="688" height="78" class="c-ink fill-none" stroke-width="1" rx="10" stroke-opacity="0.45"/>
+<rect x="16" y="100" width="8" height="78" class="c-warn stroke-none" rx="3"/>
+<polygon points="58,120 78,154 38,154" class="c-warn fill-none" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="58" y="150" class="c-warn t-l t-b" text-anchor="middle">!</text>
+<text x="94" y="130" class="c-warn t-l t-b">주황</text>
+<text x="94" y="154" class="c-ink t-m">기준 밖이지만 의도일 수 있음, 또는 확인 필요</text>
+<text x="94" y="171" class="c-mute t-s">예: D 280mm로 줄이면 혼 길이 1.33m → 기준 밖</text>
+<rect x="16" y="188" width="688" height="78" class="c-ink fill-none" stroke-width="1" rx="10" stroke-opacity="0.45"/>
+<rect x="16" y="188" width="8" height="78" class="c-bad stroke-none" rx="3"/>
+<rect x="41" y="210" width="34" height="34" class="c-bad fill-none" stroke-width="2.4" rx="4"/>
+<line x1="50.5" y1="219.5" x2="65.5" y2="234.5" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="65.5" y1="219.5" x2="50.5" y2="234.5" class="c-bad fill-none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="218" class="c-bad t-l t-b">빨강</text>
+<text x="94" y="242" class="c-ink t-m">만들 수 없거나 부품이 서로 부딪힘</text>
+<text x="94" y="259" class="c-mute t-s">예: 프레임 외경 &gt; 내폭, 자석이 공기실 뒷벽에 겹침</text>
+<rect x="16" y="276" width="688" height="78" class="c-ink fill-none" stroke-width="1" rx="10" stroke-opacity="0.45"/>
+<rect x="16" y="276" width="8" height="78" class="c-mute stroke-none" rx="3"/>
+<circle cx="58" cy="315" r="18" class="c-mute fill-none" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="58" y="322" class="c-mute t-l t-b" text-anchor="middle">i</text>
+<text x="94" y="306" class="c-ink t-l t-b">정보 (색 없음)</text>
+<text x="94" y="330" class="c-ink t-m">판정 없이 참고 값만 표시</text>
+<text x="94" y="347" class="c-mute t-s">예: 공기실 실효 용적 1.08L</text>
+<rect x="16" y="370" width="52" height="22" class="c-accent fill-none" stroke-width="1.4" rx="11"/>
+<text x="42" y="386" class="c-accent t-s t-b" text-anchor="middle">근사</text>
+<text x="80" y="386" class="c-ink t-m"><tspan x="80" dy="0">꼬리표: 공기실 안 공진(Qtc_ch)과 판 공진은 단순화 모형의 근사 점검</tspan><tspan x="80" dy="20">→ 상한·추정 지표로 읽기</tspan></text>
+<text x="16" y="436" class="c-mute t-s">색만 보지 말고 표시(체크 · ! · × · i)와 글을 함께 읽으세요. 기준과 근거는 부록 B.3 표.</text>
+</svg></div><figcaption><span class="fig-tools"><span class="fig-swipe-hint" aria-hidden="true">← 밀어서 보기 →</span><button type="button" class="fig-zoom-btn" aria-label="그림 B-2 크게 보기">⤢ 크게</button></span><span class="fig-no">그림 B-2.</span> 점검 색의 뜻</figcaption></figure></section>
+<div class="path-next" hidden></div>
+<nav class="pager" aria-label="앞뒤 페이지">
+  <a class="pager-prev" href="appendix-a.html" rel="prev"><span>이전</span>부록 A 예제</a>
+  <a class="pager-next" href="glossary.html" rel="next"><span>다음</span>용어집</a>
+</nav>
+</main>
+</div>
+<footer class="sf">
+  <div class="sf-in">
+    <p class="sf-name">백로디드 혼 교실 <span>— 백로디드 혼 이해하고 만들기</span></p>
+    <p><strong>그림과 출처.</strong> 이 사이트의 그림은 spc.jpn.org, Fostex 자료, 나가오카 테츠오의 책 등 원 자료의 그림을 가져다 쓰지 않고, 원고의 설명을 바탕으로 새로 그렸습니다. 수치와 설명의 근거는 본문에 [번호]로 달았고 전체 목록은 <a href="sources.html">참고 자료</a>에 있습니다. 원 자료의 저작권은 각 저작자에게 있습니다.</p>
+    <p><strong>주요 참고 자료.</strong> <a class="ext" href="http://spc.jpn.org/" rel="noopener">spc.jpn.org (Enjoy Speaker Craft)</a> · <a class="ext" href="https://www.diyloudspeakers.jp/" rel="noopener">diyloudspeakers.jp (나가오카 음도 데이터)</a> · <a class="ext" href="http://www.minor-audio.com/" rel="noopener">minor-audio</a> · <a class="ext" href="https://www.fostex.jp/" rel="noopener">Fostex</a></p>
+    <p class="sf-small">(계산)·(근사)·(이상 계산) 표시는 출처의 주장이 아니라 이 사이트가 계산한 값입니다. 설계 프로그램의 값은 출발점이며, 실제 소리는 유닛·마감·설치에 따라 달라지니 들어 보며 조절하세요.</p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
